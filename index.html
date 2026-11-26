@@ -161,7 +161,7 @@ textarea {
   var MODE = qs.get("mode") === "alone" ? "alone" : "sentence";
   var KEY = "va:" + PAIR + ":" + CODE;
   var LEVELS = [["native", "Native"], ["fluent", "Fluent"], ["some", "Some"], ["none", "Not at all"]];
-  var DATA = null, byId = {}, order = [], ANSWERS = [], pos = 0, shownAt = 0;
+  var DATA = null, byId = {}, order = [], ANSWERS = [], pos = 0, shownAt = 0, inflight = {};
   var state = { profile: null, profileSent: false, answers: {}, sent: {} };
   function $(id) { return document.getElementById(id); }
 
@@ -183,7 +183,8 @@ textarea {
     if (!ENDPOINT) return Promise.resolve({ ok: true, preview: true });
     payload.code = CODE; payload.pair = PAIR;
     return fetch(ENDPOINT, {
-      method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload)
+      method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload),
+      keepalive: true
     }).then(function (r) { return r.json(); });
   }
   function rng(seed) {
@@ -268,22 +269,32 @@ textarea {
     $("finish").hidden = done < n;
     shownAt = performance.now();
   }
+  // Every answer is sent the moment it is given. A send that fails is retried with the next answer,
+  // when the page is opened again, and on the last screen.
   function send(id) {
-    var a = state.answers[id], stamp = a.ts;
-    return post({ type: "answer", item: id, answer: a.a, ms: a.ms, ts: a.ts, mode: MODE }).then(function (r) {
+    var a = state.answers[id], stamp = a.ts, tag = id + "|" + stamp;
+    if (inflight[tag]) return inflight[tag];
+    inflight[tag] = post({ type: "answer", item: id, answer: a.a, ms: a.ms, ts: a.ts, mode: MODE }).then(function (r) {
       if (r && r.ok && state.answers[id] && state.answers[id].ts === stamp) { state.sent[id] = true; save(); }
-    }).catch(function () { /* stays unsent; retried at the end */ });
+    }).catch(function () { /* stays unsent; retried later */ }).then(function () { delete inflight[tag]; });
+    return inflight[tag];
   }
   function sendProfile() {
-    return post({ type: "profile", know_r: state.profile.know_r, know_d: state.profile.know_d, mode: MODE })
+    if (inflight.profile) return inflight.profile;
+    inflight.profile = post({ type: "profile", know_r: state.profile.know_r, know_d: state.profile.know_d, mode: MODE })
       .then(function (r) { if (r && r.ok) { state.profileSent = true; save(); } })
-      .catch(function () { /* retried at the end */ });
+      .catch(function () { /* retried later */ }).then(function () { delete inflight.profile; });
+    return inflight.profile;
+  }
+  function retryUnsent() {
+    unsent().forEach(send);
+    if (state.profile && !state.profileSent) sendProfile();
   }
   function pick(key) {
     var id = order[pos];
     state.answers[id] = { a: key, ms: Math.round(performance.now() - shownAt), ts: new Date().toISOString() };
     delete state.sent[id];
-    save(); send(id);
+    save(); retryUnsent();
     var i, next = -1;
     for (i = pos + 1; i < order.length; i++) { if (!state.answers[order[i]]) { next = i; break; } }
     if (next === -1) { for (i = 0; i < order.length; i++) { if (!state.answers[order[i]]) { next = i; break; } } }
@@ -308,7 +319,7 @@ textarea {
   }
   function flush() {
     var jobs = unsent().map(send);
-    if (!state.profileSent) jobs.push(sendProfile());
+    if (state.profile && !state.profileSent) jobs.push(sendProfile());
     return Promise.all(jobs).then(updateDone);
   }
   function finish() { show("s-done"); $("done-msg").textContent = "Sending your answers…"; $("fallback").hidden = true; flush(); }
@@ -316,6 +327,7 @@ textarea {
     var i; pos = -1;
     for (i = 0; i < order.length; i++) { if (!state.answers[order[i]]) { pos = i; break; } }
     if (pos === -1) { pos = 0; finish(); return; }
+    retryUnsent();
     show("s-task"); render();
   }
 

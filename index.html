@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Word check</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root {
+  --bg: #f3f5fa; --surface: #ffffff; --ink: #16203a; --muted: #56617f; --line: #d6dbe8;
+  --accent: #1f4fa3; --accent-ink: #ffffff; --accent-soft: #e4ecfb; --mark: #ffd84d; --mark-ink: #16203a;
+  --warn: #9a3412;
+  --ui: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --text: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f131e; --surface: #181e2e; --ink: #e8ebf5; --muted: #9ba5c0; --line: #2c3550;
+    --accent: #86abf2; --accent-ink: #0e1422; --accent-soft: #1e2a47; --mark: #e6c033; --mark-ink: #131a2b;
+    --warn: #f0a070;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font-family: var(--ui); font-size: 15px; line-height: 1.5;
+  padding: 28px max(16px, env(safe-area-inset-right, 0px)) 56px max(16px, env(safe-area-inset-left, 0px));
+}
+.page { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+h1 { font-size: 26px; line-height: 1.15; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+h2 { font-size: 19px; margin: 0; font-weight: 600; }
+p { margin: 0; }
+.sub { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.notice { border-left: 3px solid var(--mark); padding: 2px 0 2px 12px; color: var(--muted); font-size: 14px; }
+.small { color: var(--muted); font-size: 13.5px; }
+.rules { margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 4px; max-width: 65ch; }
+.rules li::marker { color: var(--accent); }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px;
+  display: flex; flex-direction: column; gap: 18px; min-width: 0;
+}
+.meta { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s ease; }
+.sentence { font-family: var(--text); font-size: 20px; line-height: 1.6; overflow-wrap: anywhere; }
+.sentence mark, .lone {
+  background: var(--mark); color: var(--mark-ink); border-radius: 4px; padding: 1px 5px; font-weight: 600;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.lonewrap { text-align: center; padding: 18px 0; }
+.lone { font-family: var(--text); font-size: 34px; padding: 4px 14px; }
+.question { font-weight: 600; font-size: 16px; }
+.answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.answers button {
+  font: inherit; text-align: left; display: flex; gap: 10px; align-items: baseline; cursor: pointer;
+  padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+}
+.answers button:hover { border-color: var(--accent); }
+.answers button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.answers kbd {
+  font-family: var(--ui); font-size: 12px; min-width: 20px; text-align: center; padding: 0 5px;
+  border: 1px solid var(--line); border-radius: 4px; color: var(--muted); background: var(--surface);
+}
+.answers small { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.35; }
+.nav { display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap; }
+.btn {
+  font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--line);
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 500; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+legend { font-weight: 600; padding: 0; margin-bottom: 6px; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.opts label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+form { display: flex; flex-direction: column; gap: 18px; }
+.err { color: var(--warn); font-size: 14px; }
+textarea {
+  width: 100%; min-height: 120px; font: 12.5px/1.4 ui-monospace, Menlo, Consolas, monospace;
+  background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 10px;
+}
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 480px) { .card { padding: 16px; } .sentence { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1 id="title">Word check</h1>
+    <p class="sub" id="sub"></p>
+  </header>
+
+  <p class="notice" id="banner" hidden>Preview: answers stay in this browser and are not sent anywhere.</p>
+
+  <section class="card" id="s-load">
+    <p id="load-msg">Loading…</p>
+    <div class="row"><button type="button" class="btn" id="retry" hidden>Try again</button></div>
+  </section>
+
+  <section class="card" id="s-intro" hidden>
+    <p id="intro-text"></p>
+    <ul class="rules" id="rules"></ul>
+    <form id="profile" novalidate>
+      <fieldset>
+        <legend id="q-r"></legend>
+        <div class="opts" id="opts-r"></div>
+      </fieldset>
+      <fieldset>
+        <legend id="q-d"></legend>
+        <div class="opts" id="opts-d"></div>
+      </fieldset>
+      <p class="small">We store your answers, how long each one took, and the two answers above, under the code in your link. Nothing else is collected. You can stop at any time and continue later from the same link on the same device.</p>
+      <p class="err" id="profile-err" hidden>Please answer both questions.</p>
+      <div class="row"><button type="submit" class="btn primary">Start</button></div>
+    </form>
+  </section>
+
+  <section class="card" id="s-task" hidden>
+    <div class="meta"><span id="count"></span><span id="answered"></span></div>
+    <div class="bar"><i id="bar"></i></div>
+    <p class="sentence" id="sentence"></p>
+    <p class="lonewrap" id="lonewrap" hidden><span class="lone" id="lone"></span></p>
+    <p class="question" id="question"></p>
+    <div class="answers" id="answers"></div>
+    <div class="nav">
+      <button type="button" class="btn" id="prev">Back</button>
+      <button type="button" class="btn primary" id="finish" hidden>Finish</button>
+      <button type="button" class="btn" id="next">Next</button>
+    </div>
+  </section>
+
+  <section class="card" id="s-done" hidden>
+    <h2>Thank you</h2>
+    <p id="done-msg"></p>
+    <div id="fallback" hidden>
+      <form onsubmit="return false">
+        <p>Some answers could not be sent. Please copy the text below and send it to the person who invited you.</p>
+        <textarea id="dump" readonly aria-label="Your answers as text"></textarea>
+        <div class="row">
+          <button type="button" class="btn primary" id="copy">Copy</button>
+          <button type="button" class="btn" id="resend">Try sending again</button>
+        </div>
+      </form>
+    </div>
+    <div class="row"><button type="button" class="btn" id="review">Change an answer</button></div>
+  </section>
+</div>
+
+<script src="config.js"></script>
+<script>
+(function () {
+  "use strict";
+  var ENDPOINT = (window.ANNOTATION_ENDPOINT || "").trim();
+  var qs = new URLSearchParams(location.search);
+  var PAIR = (qs.get("pair") || "").toLowerCase();
+  var CODE = (qs.get("a") || "").trim().toUpperCase();
+  var MODE = qs.get("mode") === "alone" ? "alone" : "sentence";
+  var KEY = "va:" + PAIR + ":" + CODE;
+  var LEVELS = [["native", "Native"], ["fluent", "Fluent"], ["some", "Some"], ["none", "Not at all"]];
+  var DATA = null, byId = {}, order = [], ANSWERS = [], pos = 0, shownAt = 0;
+  var state = { profile: null, profileSent: false, answers: {}, sent: {} };
+  function $(id) { return document.getElementById(id); }
+
+  function show(id) {
+    ["s-load", "s-intro", "s-task", "s-done"].forEach(function (s) { $(s).hidden = s !== id; });
+  }
+  function fail(msg, canRetry) { show("s-load"); $("load-msg").textContent = msg; $("retry").hidden = !canRetry; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* storage unavailable */ } }
+  function load() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (s && s.answers) {
+        state.profile = s.profile || null; state.profileSent = !!s.profileSent;
+        state.answers = s.answers; state.sent = s.sent || {};
+      }
+    } catch (e) { /* start fresh */ }
+  }
+  function post(payload) {
+    if (!ENDPOINT) return Promise.resolve({ ok: true, preview: true });
+    payload.code = CODE; payload.pair = PAIR;
+    return fetch(ENDPOINT, {
+      method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload)
+    }).then(function (r) { return r.json(); });
+  }
+  function rng(seed) {
+    var h = 2166136261, i;
+    for (i = 0; i < seed.length; i++) { h ^= seed.charCodeAt(i); h = Math.imul(h, 16777619); }
+    var a = h >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function shuffled(ids, seed) {
+    var r = rng(seed), a = ids.slice(), i, j, t;
+    for (i = a.length - 1; i > 0; i--) { j = Math.floor(r() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function answeredCount() { return order.filter(function (id) { return state.answers[id]; }).length; }
+
+  function setupTexts() {
+    var R = DATA.r_name, D = DATA.d_name, n = DATA.items.length;
+    document.title = R + " word check";
+    $("title").textContent = R + " word check";
+    $("sub").textContent = R + " and " + D + ", " + n + " words";
+    $("banner").hidden = !!ENDPOINT;
+    $("intro-text").textContent = "Thank you for helping. You will see " + n + " words, each highlighted in a sentence, " +
+      "and say for each one whether it belongs to " + R + ", to " + D + ", or to both. There are no trick questions, " +
+      "and your first impression is what we want.";
+    var rules = [
+      "Judge the highlighted word and its spelling, not the sentence around it.",
+      "A " + R + " sentence can contain words that are just as normal in " + D + ". Mark those as normal in both."
+    ];
+    if (DATA.spelling_note) rules.push(DATA.spelling_note);
+    $("rules").textContent = "";
+    rules.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; $("rules").appendChild(li); });
+    $("q-r").textContent = "How well do you read " + R + "?";
+    $("q-d").textContent = "How well do you read " + D + "?";
+    [["opts-r", "know_r"], ["opts-d", "know_d"]].forEach(function (p) {
+      $(p[0]).textContent = "";
+      LEVELS.forEach(function (lv) {
+        var label = document.createElement("label"), input = document.createElement("input");
+        input.type = "radio"; input.name = p[1]; input.value = lv[0]; input.id = p[1] + "-" + lv[0];
+        label.append(input, document.createTextNode(lv[1]));
+        $(p[0]).appendChild(label);
+      });
+    });
+    ANSWERS = [
+      { key: "R", label: R + " only", hint: "You would not expect it in standard " + D },
+      { key: "D", label: D + " only", hint: "You would not expect it in " + R + " writing" },
+      { key: "B", label: "Normal in both", hint: "Same word, same spelling" },
+      { key: "N", label: "Name or foreign word", hint: "Belongs to neither" },
+      { key: "U", label: "Not sure", hint: "" }
+    ];
+    $("answers").textContent = "";
+    ANSWERS.forEach(function (a, i) {
+      var b = document.createElement("button"), k = document.createElement("kbd"), t = document.createElement("span");
+      b.type = "button"; b.id = "ans-" + a.key; b.setAttribute("aria-pressed", "false");
+      k.textContent = String(i + 1); t.textContent = a.label;
+      if (a.hint) { var s = document.createElement("small"); s.textContent = a.hint; t.appendChild(s); }
+      b.append(k, t);
+      b.addEventListener("click", function () { pick(a.key); });
+      $("answers").appendChild(b);
+    });
+    $("question").textContent = MODE === "alone" ? "Where does this word belong?" : "Where does the highlighted word belong?";
+  }
+
+  function render() {
+    var id = order[pos], it = byId[id], n = order.length, done = answeredCount();
+    $("count").textContent = "Word " + (pos + 1) + " of " + n;
+    $("answered").textContent = done + " answered";
+    $("bar").style.width = (100 * done / n) + "%";
+    var word = it.text.slice(it.start, it.end);
+    $("sentence").hidden = MODE === "alone"; $("lonewrap").hidden = MODE !== "alone";
+    var s = $("sentence"), m = document.createElement("mark");
+    s.textContent = ""; m.textContent = word;
+    s.append(it.text.slice(0, it.start), m, it.text.slice(it.end));
+    $("lone").textContent = word.toLowerCase();
+    var cur = state.answers[id] ? state.answers[id].a : null;
+    ANSWERS.forEach(function (a) { $("ans-" + a.key).setAttribute("aria-pressed", String(cur === a.key)); });
+    $("prev").disabled = pos === 0; $("next").disabled = pos === n - 1;
+    $("finish").hidden = done < n;
+    shownAt = performance.now();
+  }
+  function send(id) {
+    var a = state.answers[id], stamp = a.ts;
+    return post({ type: "answer", item: id, answer: a.a, ms: a.ms, ts: a.ts, mode: MODE }).then(function (r) {
+      if (r && r.ok && state.answers[id] && state.answers[id].ts === stamp) { state.sent[id] = true; save(); }
+    }).catch(function () { /* stays unsent; retried at the end */ });
+  }
+  function sendProfile() {
+    return post({ type: "profile", know_r: state.profile.know_r, know_d: state.profile.know_d, mode: MODE })
+      .then(function (r) { if (r && r.ok) { state.profileSent = true; save(); } })
+      .catch(function () { /* retried at the end */ });
+  }
+  function pick(key) {
+    var id = order[pos];
+    state.answers[id] = { a: key, ms: Math.round(performance.now() - shownAt), ts: new Date().toISOString() };
+    delete state.sent[id];
+    save(); send(id);
+    var i, next = -1;
+    for (i = pos + 1; i < order.length; i++) { if (!state.answers[order[i]]) { next = i; break; } }
+    if (next === -1) { for (i = 0; i < order.length; i++) { if (!state.answers[order[i]]) { next = i; break; } } }
+    if (next === -1) { finish(); return; }
+    pos = next; render();
+  }
+  function unsent() { return order.filter(function (id) { return state.answers[id] && !state.sent[id]; }); }
+  function updateDone() {
+    var n = order.length, left = unsent().length + (state.profileSent ? 0 : 1);
+    if (!ENDPOINT) {
+      $("done-msg").textContent = "Preview mode: your " + n + " answers were not sent.";
+      $("fallback").hidden = true; return;
+    }
+    if (left === 0) {
+      $("done-msg").textContent = "All " + n + " answers were received. You can close this page.";
+      $("fallback").hidden = true;
+    } else {
+      $("done-msg").textContent = "Your answers are saved in this browser.";
+      $("dump").value = JSON.stringify({ code: CODE, pair: PAIR, mode: MODE, profile: state.profile, answers: state.answers });
+      $("fallback").hidden = false;
+    }
+  }
+  function flush() {
+    var jobs = unsent().map(send);
+    if (!state.profileSent) jobs.push(sendProfile());
+    return Promise.all(jobs).then(updateDone);
+  }
+  function finish() { show("s-done"); $("done-msg").textContent = "Sending your answers…"; $("fallback").hidden = true; flush(); }
+  function startTask() {
+    var i; pos = -1;
+    for (i = 0; i < order.length; i++) { if (!state.answers[order[i]]) { pos = i; break; } }
+    if (pos === -1) { pos = 0; finish(); return; }
+    show("s-task"); render();
+  }
+
+  function init() {
+    if (!/^[a-z]{2,8}$/.test(PAIR) || !/^[A-Z0-9]{4,16}$/.test(CODE)) {
+      fail("This link is incomplete. Please use the full link you were sent.", false); return;
+    }
+    show("s-load"); $("load-msg").textContent = "Loading…"; $("retry").hidden = true;
+    fetch("data/" + PAIR + ".json", { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("data");
+      return r.json();
+    }).then(function (d) {
+      DATA = d; byId = {};
+      d.items.forEach(function (it) { byId[it.id] = it; });
+      return post({ type: "hello" }).then(function (h) {
+        if (!h || !h.ok) { fail("This link is not valid. Please check it with the person who invited you.", false); return; }
+        load();
+        order = shuffled(d.items.map(function (it) { return it.id; }), PAIR + ":" + CODE);
+        setupTexts();
+        if (!state.profile) show("s-intro"); else startTask();
+      }, function () { fail("The server could not be reached. Check your connection and try again.", true); });
+    }, function () { fail("The task could not be loaded. Check your connection and try again.", true); });
+  }
+
+  $("retry").addEventListener("click", init);
+  $("profile").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var r = document.querySelector('input[name="know_r"]:checked'), d = document.querySelector('input[name="know_d"]:checked');
+    $("profile-err").hidden = !!(r && d);
+    if (!r || !d) return;
+    state.profile = { know_r: r.value, know_d: d.value };
+    save(); sendProfile(); startTask();
+  });
+  $("prev").addEventListener("click", function () { if (pos > 0) { pos--; render(); } });
+  $("next").addEventListener("click", function () { if (pos < order.length - 1) { pos++; render(); } });
+  $("finish").addEventListener("click", finish);
+  $("review").addEventListener("click", function () { pos = 0; show("s-task"); render(); });
+  $("resend").addEventListener("click", function () { $("done-msg").textContent = "Sending your answers…"; flush(); });
+  $("copy").addEventListener("click", function () {
+    var t = $("dump");
+    function fallback() { t.focus(); t.select(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t.value).then(function () { $("copy").textContent = "Copied"; }, fallback);
+    } else { fallback(); }
+  });
+  document.addEventListener("keydown", function (e) {
+    if ($("s-task").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+    var n = "12345".indexOf(e.key);
+    if (n !== -1 && e.key.length === 1) { pick(ANSWERS[n].key); e.preventDefault(); }
+    else if (e.key === "ArrowLeft") $("prev").click();
+    else if (e.key === "ArrowRight") $("next").click();
+  });
+  init();
+})();
+</script>
+</body>
+</html>

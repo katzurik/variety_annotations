@@ -1,0 +1,552 @@
+{
+ "pair": "nno",
+ "r_name": "Nynorsk",
+ "d_name": "Bokmål",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "names_note": "Nynorsk and Bokmål here mean the two written standards of Norwegian as they are usually written today.",
+ "spelling_note": "Judge the word exactly as written.",
+ "items": [
+  {
+   "id": "nno-01",
+   "text": "Dr. Ehud Ur, professor i medisin ved Dalhousie-universitetet i Halifax, Nova Scotia, og styreleiar av den kliniske og vitskapelege avdelinga for den kanadiske diabetesforeininga åtvara om at forskinga framleis er på eit tidleg stadium.",
+   "start": 216,
+   "end": 219
+  },
+  {
+   "id": "nno-02",
+   "text": "Hunnene er vanligvis nært knyttet til hverandre, og er en stor familie av søstre og døtre.",
+   "start": 11,
+   "end": 20
+  },
+  {
+   "id": "nno-03",
+   "text": "Løvinnene er vanlegvis i slekt med kvarandre, og er ein stor familie med systrer og døtrer.",
+   "start": 13,
+   "end": 22
+  },
+  {
+   "id": "nno-04",
+   "text": "Vi er samde med USOCs utsegn om at våre idrettsutøvarar, klubbar og sporten deira sine interesser moglegvis vil dra meir nytte av å gå vidare med meiningsfulle endringar innan organisasjonen, enn desertifisering.",
+   "start": 76,
+   "end": 81
+  },
+  {
+   "id": "nno-05",
+   "text": "Helt siden den føderale regjeringen trådte inn for å overta finansieringen av Mersey sykehus i Devonport, Tasmania, har delstatsregjeringen og noen føderale parlamentsmedlemmer kritisert denne handlingen som et stunt i opptakten til det føderale valget som ble innkalt innen november.",
+   "start": 5,
+   "end": 10
+  },
+  {
+   "id": "nno-06",
+   "text": "Til felles med andre ekspertar er han skeptisk til om diabetikarar kan kurerast, då desse funna ikkje har nokon relevans til menneskje som allereie har diabetes type 1.",
+   "start": 81,
+   "end": 83
+  },
+  {
+   "id": "nno-07",
+   "text": "\"Vi vil forsøke å redusere karbondioksidutslipp per BNP-enhet med en betydelig margin innen 2020 fra 2005-nivået, sa Hu.",
+   "start": 86,
+   "end": 91
+  },
+  {
+   "id": "nno-08",
+   "text": "Tidlegare oppga Jamie Siminoff, Rings administrerande direktør, at firmaet vart oppretta når ringeklokka hans ikkje kunne høyrast frå verkstaden i garasjen hans.",
+   "start": 75,
+   "end": 79
+  },
+  {
+   "id": "nno-09",
+   "text": "Fjøra sin struktur ymta om at dei ikkje vart brukt i flyging, men heller for temperaturregulering eller visning. Forskarane ymta om at sjølv om at dette er halen til ein ung dinosaur viser prøvene vaksen fjørdrakt og ikkje dun frå ein fugleunge.",
+   "start": 135,
+   "end": 140
+  },
+  {
+   "id": "nno-10",
+   "text": "Ifølgje søksmålet blei ikkje sanitært avfall frå FN-leiren handtert på rett måte, slik at bakteriar spreidde seg til sideelva til Artibonite, ei av Haitis største elver.",
+   "start": 18,
+   "end": 22
+  },
+  {
+   "id": "nno-11",
+   "text": "Over fire millioner mennesker dro til Roma for å delta i begravelsen.",
+   "start": 10,
+   "end": 19
+  },
+  {
+   "id": "nno-12",
+   "text": "Gjennom 1960 talet jobba Brzezinski for John F. Kennedy som hans rådgjevar, og seinare for Lyndon B. Johnson administrasjonen.",
+   "start": 13,
+   "end": 18
+  },
+  {
+   "id": "nno-13",
+   "text": "Den siste kampen i serien vil finne sted i Ellis Park i Johannesburg neste uke, når Springboks spiller mot Australia.",
+   "start": 36,
+   "end": 40
+  },
+  {
+   "id": "nno-14",
+   "text": "Nyhetsnettstedet TMZ melder at fotografen stoppet kjøretøyet sitt på den andre siden av Sepulveda Boulevard og forsøkte å ta bilder av politistoppet før han krysset veien og fortsatte, og fikk politimannen i California Highway Patrol til å stoppe trafikken for å beordre ham tilbake, to ganger.",
+   "start": 287,
+   "end": 293
+  },
+  {
+   "id": "nno-15",
+   "text": "En bilbombe detonerte ved politiets hovedkvarter i Gaziantep, Tyrkia i går morges, drepte to politibetjenter og såret mer enn tjue andre mennesker.",
+   "start": 118,
+   "end": 121
+  },
+  {
+   "id": "nno-16",
+   "text": "Instituttet for rettferd og demokrati på Haiti refererer til uavhengige undersøkingar som ymtar om at ein nepalsk kontingent frå dei fredsbevarande styrkane bringa med seg sjukdommen til Haiti utan at dei visste om det.",
+   "start": 193,
+   "end": 197
+  },
+  {
+   "id": "nno-17",
+   "text": "«Vi har nå 4 måneder gamle mus som ikke er diabetiske, som var diabetiske før», la han til.",
+   "start": 35,
+   "end": 39
+  },
+  {
+   "id": "nno-18",
+   "text": "På måndag kom Sara Danius, fast sekretær i Nobelkomiteen for litteratur ved det svenske akademiet, med ei offentleg kunngjering under eit radioprogram på Sveriges Radio i Sverige at komiteen, som ikkje hadde vore i stand til å komme i direkte kontakt med Bob Dylan etter at han vann Nobelprisen i litteratur i 2016, hadde gjeve opp forsøket på å komme i kontakt med han.",
+   "start": 103,
+   "end": 105
+  },
+  {
+   "id": "nno-19",
+   "text": "På måndag kom Sara Danius, fast sekretær i Nobelkomiteen for litteratur ved det svenske akademiet, med ei offentleg kunngjering under eit radioprogram på Sveriges Radio i Sverige at komiteen, som ikkje hadde vore i stand til å komme i direkte kontakt med Bob Dylan etter at han vann Nobelprisen i litteratur i 2016, hadde gjeve opp forsøket på å komme i kontakt med han.",
+   "start": 208,
+   "end": 212
+  },
+  {
+   "id": "nno-20",
+   "text": "Deres disiplinerte forsvar, ballhåndteringsevner og utmerkede teamarbeid fikk dem til å skille seg ut, og det var tydelig at dette var laget man måtte slå.",
+   "start": 78,
+   "end": 81
+  },
+  {
+   "id": "nno-21",
+   "text": "USAs gymnastikkforbund og USOC har det samme målet — å gjøre gymnastikksporten og andre så trygge som mulig for at idrettsutøvere skal kunne følge drømmene sine i et trygt, positivt og myndiggjort miljø.",
+   "start": 55,
+   "end": 60
+  },
+  {
+   "id": "nno-22",
+   "text": "Medan ei eksperimentell vaksine verkar å vere i stand til å redusere dødstala til Ebola, er det ingen medisinar som fram til no har vist seg egna for å behandle eksisterande infeksjonar.",
+   "start": 41,
+   "end": 45
+  },
+  {
+   "id": "nno-23",
+   "text": "Han sette ikkje noko tal for kutta, men sa dei ville verte vurdert ut i frå Kina sitt økonomiske utbytte.",
+   "start": 53,
+   "end": 58
+  },
+  {
+   "id": "nno-24",
+   "text": "I PALM studien fungerte ZMapp som ein kontroll, som vil seie at forskarar brukte den som eit utgangspunkt og samanlikna dei tre andre behandlingane opp mot den.",
+   "start": 120,
+   "end": 123
+  },
+  {
+   "id": "nno-25",
+   "text": "Til felles med andre ekspertar er han skeptisk til om diabetikarar kan kurerast, då desse funna ikkje har nokon relevans til menneskje som allereie har diabetes type 1.",
+   "start": 106,
+   "end": 111
+  },
+  {
+   "id": "nno-26",
+   "text": "Akkurat som månen utøver et trekk på jorden og forårsaker tidevann, utøver også Melkeveien en styrke på Skytten-galaksen.",
+   "start": 37,
+   "end": 43
+  },
+  {
+   "id": "nno-27",
+   "text": "Siminoff sa at sala auka etter at han dukka opp på ein episode av Shark Tank i 2013, der panelet til programmet avslo å finansiere oppstarten.",
+   "start": 51,
+   "end": 54
+  },
+  {
+   "id": "nno-28",
+   "text": "Heilt sidan den føderale regjeringa trådde inn for å ta over finansiering av Mersey sjukehuset i Devonport, Tasmania, har den statlege regjeringa og nokre parlamanentsmedlem kritisert denne handlinga som eit stunt i opptakta til det føderale valet som vil finne stad innan november.",
+   "start": 149,
+   "end": 154
+  },
+  {
+   "id": "nno-29",
+   "text": "TV-rapporter viser at hvit røyk kommer fra anlegget.",
+   "start": 32,
+   "end": 38
+  },
+  {
+   "id": "nno-30",
+   "text": "Tidligere bemerket Rings administrerende direktør, Jamie Siminoff, at selskapet ble startet da dørklokken hans ikke kunne høres fra verkstedet i garasjen hans.",
+   "start": 128,
+   "end": 131
+  },
+  {
+   "id": "nno-31",
+   "text": "Fru Kirchner kunngjorde at hun hadde tenkt å stille som president ved det argentinske teatret, det samme stedet hun brukte til å starte 2005-kampanjen for senatet som medlem av delegasjonen i provinsen Buenos Aires.",
+   "start": 105,
+   "end": 111
+  },
+  {
+   "id": "nno-32",
+   "text": "To sanger fra filmen, Audition (The Fools Who Dream) og City of Stars, fikk nominasjoner for beste originale sang. Lionsgate studio mottok 26 nominasjoner — flere enn noe annet studio.",
+   "start": 71,
+   "end": 75
+  },
+  {
+   "id": "nno-33",
+   "text": "Fjorten skular i Hawaii, som ligg nært kystlinja, vart stengde heile onsdag tross i at åtvaringane vart lyfta.",
+   "start": 63,
+   "end": 68
+  },
+  {
+   "id": "nno-34",
+   "text": "Tidlegare oppga Jamie Siminoff, Rings administrerande direktør, at firmaet vart oppretta når ringeklokka hans ikkje kunne høyrast frå verkstaden i garasjen hans.",
+   "start": 130,
+   "end": 133
+  },
+  {
+   "id": "nno-35",
+   "text": "Sidan dinosaurfjøra ikkje har eit godt utvikla skaft, kalla eit rachis, men hadde andre eigenskapar av fjør — barbs og barbules — gjekk forskarane ut i frå at rachis mest sannsynleg var ei seinare evolusjonsutvikling enn desse andre eigenskapane.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "nno-36",
+   "text": "Medan ei eksperimentell vaksine verkar å vere i stand til å redusere dødstala til Ebola, er det ingen medisinar som fram til no har vist seg egna for å behandle eksisterande infeksjonar.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "nno-37",
+   "text": "I likhet med noen andre eksperter er han skeptisk til om diabetes kan helbredes, og bemerker at disse funnene ikke har noen relevans for personer som allerede har type 1-diabetes.",
+   "start": 13,
+   "end": 17
+  },
+  {
+   "id": "nno-38",
+   "text": "En bilbombe detonerte ved politiets hovedkvarter i Gaziantep, Tyrkia i går morges, drepte to politibetjenter og såret mer enn tjue andre mennesker.",
+   "start": 137,
+   "end": 146
+  },
+  {
+   "id": "nno-39",
+   "text": "Sammensetningen av disse krystallene samsvarer med de som finnes i urinen til berørte kjæledyr sammenlignet med infrarød spektroskopi (FTIR).",
+   "start": 58,
+   "end": 64
+  },
+  {
+   "id": "nno-40",
+   "text": "Tidligere bemerket Rings administrerende direktør, Jamie Siminoff, at selskapet ble startet da dørklokken hans ikke kunne høres fra verkstedet i garasjen hans.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "id": "nno-41",
+   "text": "Fleire store fjernsynsskjermar var installert på ulike punkt i Roma for at folk skulle kunne sjå seremonien.",
+   "start": 93,
+   "end": 96
+  },
+  {
+   "id": "nno-42",
+   "text": "I fleire andre land i Italia og resten av verda, særleg i Polen, vart det gjort liknande installasjonar, som vart sett av ei stor folkemengd.",
+   "start": 42,
+   "end": 47
+  },
+  {
+   "id": "nno-43",
+   "text": "Flere store TV-skjermer ble installert forskjellige steder i Roma for å la folket se seremonien.",
+   "start": 82,
+   "end": 84
+  },
+  {
+   "id": "nno-44",
+   "text": "To sanger fra filmen, Audition (The Fools Who Dream) og City of Stars, fikk nominasjoner for beste originale sang. Lionsgate studio mottok 26 nominasjoner — flere enn noe annet studio.",
+   "start": 157,
+   "end": 162
+  },
+  {
+   "id": "nno-45",
+   "text": "Danius sa, “Akkurat no gjer vi ingenting. Eg har ringt og sendt e-postar til hans næraste samarbeidspartnarar og har motteke svært vennlege svar. Dette er absolutt nok for no.",
+   "start": 23,
+   "end": 27
+  },
+  {
+   "id": "nno-46",
+   "text": "Fjærstrukturen antyder at de ikke ble brukt til å fly, men heller til temperaturregulering eller for å vise seg frem. Forskerne antydet at selv om dette er halen til en ung dinosaur, viser prøven en voksen fjærdrakt og ikke dun fra en kylling.",
+   "start": 139,
+   "end": 143
+  },
+  {
+   "id": "nno-47",
+   "text": "Politiet sa at liket så ut til å ha vært der i omtrent en dag.",
+   "start": 36,
+   "end": 40
+  },
+  {
+   "id": "nno-48",
+   "text": "På spørsmål om kommentar sa Miller: \"Mike snakker mye under høringen ... Jeg gjorde meg klar, så jeg hørte egentlig ikke hva han sa.\"",
+   "start": 50,
+   "end": 53
+  },
+  {
+   "id": "nno-49",
+   "text": "Når bedd om ein kommentar sa Miller, “Mike prata mykje under høyringa...Eg haldt på å gjere meg klar so eg høyrde eigentleg ikkje kva han sa.”",
+   "start": 49,
+   "end": 54
+  },
+  {
+   "id": "nno-50",
+   "text": "Fordi dinosaurfjærene ikke har et velutviklet skaft, kalt rachis, men andre funksjoner som fjær har - stråler og bistråler - påpekte forskerne at rachiene sannsynligvis var en senere evolusjonær utvikling enn disse andre funksjonene.",
+   "start": 176,
+   "end": 182
+  },
+  {
+   "id": "nno-51",
+   "text": "Vi er enige i USOCs uttalelse om at interessene til våre idrettsutøvere og klubber, og deres idrett, er bedre tjent med å gå videre med meningsfull endring i organisasjonen, snarere enn desertifisering.",
+   "start": 104,
+   "end": 109
+  },
+  {
+   "id": "nno-52",
+   "text": "Under dei finst det meir medium store kattar som et medium stort bytte, som rangerar frå harar til antilope og hjort.",
+   "start": 10,
+   "end": 15
+  },
+  {
+   "id": "nno-53",
+   "text": "Lovforslaget krever at voldelige videospill som selges i delstaten California skal være merket med et klistremerke der det står \"18\", og som gjør salg til mindreårige straffbart med en bot på $1000 for hvert lovbrudd.",
+   "start": 202,
+   "end": 207
+  },
+  {
+   "id": "nno-54",
+   "text": "USAs gymnastikkforbund og USOC har det same målet — å gjere gymnastikksporten, og andre, så trygge som mogleg for at idrettsutøvarar skal kunne følgje sine draumar i eit trygt, positivt og berettiga miljø.",
+   "start": 54,
+   "end": 59
+  },
+  {
+   "id": "nno-55",
+   "text": "Kirchner kunngjorde intensjonen sin om å stille som president på det argentiske teateret, den same staden som ho brukte til å byrje kampanjen sin for senatet som eit medlem av delegasjonen i provinsen Buenos Aires i 2005.",
+   "start": 110,
+   "end": 112
+  },
+  {
+   "id": "nno-56",
+   "text": "I PALM-studien fungerte ZMapp som en kontroll, noe som betyr at forskere brukte den som en grunnlinje og sammenlignet de tre andre behandlingene med den.",
+   "start": 47,
+   "end": 50
+  },
+  {
+   "id": "nno-57",
+   "text": "I 1989 hjelpte han til med å skape The Simpsons, saman med Brooks og Groening, og var ansvarleg for å tilsetje programmets første tekstforfattarar.",
+   "start": 49,
+   "end": 54
+  },
+  {
+   "id": "nno-58",
+   "text": "Fjorten skoler på Hawaii på eller nær kystlinjer ble stengt hele onsdag til tross for at advarslene ble løftet.",
+   "start": 60,
+   "end": 64
+  },
+  {
+   "id": "nno-59",
+   "text": "Når bedd om ein kommentar sa Miller, “Mike prata mykje under høyringa...Eg haldt på å gjere meg klar so eg høyrde eigentleg ikkje kva han sa.”",
+   "start": 130,
+   "end": 133
+  },
+  {
+   "id": "nno-60",
+   "text": "Varslingssenteret for tsunamiar i Stillehavet, Pacific Tsunami Warning Center, sa òg at det ikkje var noko teikn til ein tsunami.",
+   "start": 82,
+   "end": 84
+  },
+  {
+   "id": "nno-61",
+   "text": "De prøver fortsatt å bestemme akkurat hvor stor kollisjonen var og hvordan jorden vil bli påvirket.",
+   "start": 38,
+   "end": 42
+  },
+  {
+   "id": "nno-62",
+   "text": "I mange andre byer i Italia og i resten av verden, spesielt i Polen, ble det laget lignende oppsett som ble sett på av et stort antall mennesker.",
+   "start": 43,
+   "end": 49
+  },
+  {
+   "id": "nno-63",
+   "text": "Vi er enige i USOCs uttalelse om at interessene til våre idrettsutøvere og klubber, og deres idrett, er bedre tjent med å gå videre med meningsfull endring i organisasjonen, snarere enn desertifisering.",
+   "start": 87,
+   "end": 92
+  },
+  {
+   "id": "nno-64",
+   "text": "USAs gymnastikkforbund støttar ei sjølvstendig etterforsking som kan kaste lys over korleis eit misbruk av denne storleiken, skildra så modig av dei overlevande av Larry Nassar, kunne gå uoppdaga so lenge og omfamnar alle nødvendige og passande endringar.",
+   "start": 196,
+   "end": 198
+  },
+  {
+   "id": "nno-65",
+   "text": "Funnet gjev også innsikt i evolusjonen av fjør når det kjem til fuglar.",
+   "start": 55,
+   "end": 59
+  },
+  {
+   "id": "nno-66",
+   "text": "Vi er samde med USOCs utsegn om at våre idrettsutøvarar, klubbar og sporten deira sine interesser moglegvis vil dra meir nytte av å gå vidare med meiningsfulle endringar innan organisasjonen, enn desertifisering.",
+   "start": 116,
+   "end": 120
+  },
+  {
+   "id": "nno-67",
+   "text": "Kongressen begynte å finansiere uanstendighetsinitiativet i regnskapsåret 2005 og spesifiserte at FBI må vie ti agenter til voksenpornografi.",
+   "start": 11,
+   "end": 18
+  },
+  {
+   "id": "nno-68",
+   "text": "Danius sa: \"Akkurat nå gjør vi ingenting. Jeg har ringt og sendt e-post til hans nærmeste samarbeidspartner og mottatt veldig vennlige svar. For nå er det absolutt nok.\"",
+   "start": 23,
+   "end": 27
+  },
+  {
+   "id": "nno-69",
+   "text": "Fjorten skular i Hawaii, som ligg nært kystlinja, vart stengde heile onsdag tross i at åtvaringane vart lyfta.",
+   "start": 29,
+   "end": 33
+  },
+  {
+   "id": "nno-70",
+   "text": "USAs gymnastikkforbund og USOC har det samme målet — å gjøre gymnastikksporten og andre så trygge som mulig for at idrettsutøvere skal kunne følge drømmene sine i et trygt, positivt og myndiggjort miljø.",
+   "start": 39,
+   "end": 44
+  },
+  {
+   "id": "nno-71",
+   "text": "Murray tapte det første settet i en ekstra runde etter uavgjort etter at begge menn holdt hver eneste serve i settet.",
+   "start": 95,
+   "end": 101
+  },
+  {
+   "id": "nno-72",
+   "text": "Gjennom 1960-tallet jobbet Brzezinski for John F. Kennedy som hans rådgiver, og deretter for Lyndon B. Johnson-administrasjonen.",
+   "start": 13,
+   "end": 19
+  },
+  {
+   "id": "nno-73",
+   "text": "Han la til at \"de imidlertid ikke bør bli bedt om å påta seg forpliktelser som går utover deres utviklingsstadium, ansvar og evner.\"",
+   "start": 18,
+   "end": 28
+  },
+  {
+   "id": "nno-74",
+   "text": "Ingen store materielle eller menneskelege skadar har vorte rapportert om i Tonga, men det oppstod eit mellombels straumbrot, som i følgje rapporteringa hindra myndigheitene i Tonga frå å motta tsunamivarselet som vart sendt ut frå Stillehavet sitt tsunami-varslingssenter.",
+   "start": 53,
+   "end": 58
+  },
+  {
+   "id": "nno-75",
+   "text": "Tidligere bemerket Rings administrerende direktør, Jamie Siminoff, at selskapet ble startet da dørklokken hans ikke kunne høres fra verkstedet i garasjen hans.",
+   "start": 80,
+   "end": 83
+  },
+  {
+   "id": "nno-76",
+   "text": "Til felles med andre ekspertar er han skeptisk til om diabetikarar kan kurerast, då desse funna ikkje har nokon relevans til menneskje som allereie har diabetes type 1.",
+   "start": 125,
+   "end": 134
+  },
+  {
+   "id": "nno-77",
+   "text": "Dette stadfesta, ikkje berre at i alle fall nokon dinosaurar hadde fjør, en allereie utbreidd teori, men gjev detaljar som fossil generelt sett ikkje kan, som fargar og tredimensjonale arrangement.",
+   "start": 23,
+   "end": 28
+  },
+  {
+   "id": "nno-78",
+   "text": "Sidan dinosaurfjøra ikkje har eit godt utvikla skaft, kalla eit rachis, men hadde andre eigenskapar av fjør — barbs og barbules — gjekk forskarane ut i frå at rachis mest sannsynleg var ei seinare evolusjonsutvikling enn desse andre eigenskapane.",
+   "start": 54,
+   "end": 59
+  },
+  {
+   "id": "nno-79",
+   "text": "I likhet med noen andre eksperter er han skeptisk til om diabetes kan helbredes, og bemerker at disse funnene ikke har noen relevans for personer som allerede har type 1-diabetes.",
+   "start": 96,
+   "end": 101
+  },
+  {
+   "id": "nno-80",
+   "text": "Denne teorien sier at det meste av mørk materie rundt en galakse ligger rundt galaksen i en slags glorie, og er laget av mange små partikler.",
+   "start": 65,
+   "end": 71
+  },
+  {
+   "id": "nno-81",
+   "text": "To songar frå filmen, Audition (The Fools Who Dream) og City of Stars, mottok nominasjonar for beste originalsong. Lionsgate studio mottok 26 nominasjonar — meir enn noko anna studio.",
+   "start": 166,
+   "end": 170
+  },
+  {
+   "id": "nno-82",
+   "text": "Til felles med andre ekspertar er han skeptisk til om diabetikarar kan kurerast, då desse funna ikkje har nokon relevans til menneskje som allereie har diabetes type 1.",
+   "start": 84,
+   "end": 89
+  },
+  {
+   "id": "nno-83",
+   "text": "Historien presentert i den franske operaen, av Camille Saint-Saens, er om en kunstner \"hvis liv er diktert av en kjærlighet til narkotika og Japan.\"",
+   "start": 87,
+   "end": 91
+  },
+  {
+   "id": "nno-84",
+   "text": "“Vi har 4 månadar gamle mus som no er ikkje-diabetikarar, som tidlegare var diabetikarar” la han til.",
+   "start": 38,
+   "end": 43
+  },
+  {
+   "id": "nno-85",
+   "text": "USAs gymnastikkforbund og USOC har det samme målet — å gjøre gymnastikksporten og andre så trygge som mulig for at idrettsutøvere skal kunne følge drømmene sine i et trygt, positivt og myndiggjort miljø.",
+   "start": 102,
+   "end": 107
+  },
+  {
+   "id": "nno-86",
+   "text": "Under turen hans møtte Iwasaki på problem ved fleire høve.",
+   "start": 46,
+   "end": 52
+  },
+  {
+   "id": "nno-87",
+   "text": "Lysstyrken og rotasjonen brukes sammen for å bestemme en stjernes Rossby-nummer, som er relatert til plasmastrømning.",
+   "start": 32,
+   "end": 38
+  },
+  {
+   "id": "nno-88",
+   "text": "“Vi har 4 månadar gamle mus som no er ikkje-diabetikarar, som tidlegare var diabetikarar” la han til.",
+   "start": 62,
+   "end": 71
+  },
+  {
+   "id": "nno-89",
+   "text": "USAs gymnastikkforbund og USOC har det same målet — å gjere gymnastikksporten, og andre, så trygge som mogleg for at idrettsutøvarar skal kunne følgje sine draumar i eit trygt, positivt og berettiga miljø.",
+   "start": 144,
+   "end": 150
+  },
+  {
+   "id": "nno-90",
+   "text": "Lysstyrken og rotasjonen brukes sammen for å bestemme en stjernes Rossby-nummer, som er relatert til plasmastrømning.",
+   "start": 25,
+   "end": 31
+  }
+ ]
+}

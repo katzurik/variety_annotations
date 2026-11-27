@@ -1,0 +1,551 @@
+{
+ "pair": "ltg",
+ "r_name": "Latgalian",
+ "d_name": "Latvian",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Latgalian spelling varies between writers. If you recognise a word as Latgalian but would spell it a little differently, still count it as Latgalian.",
+ "items": [
+  {
+   "id": "ltg-01",
+   "text": "Franceja ir septeituo vaļsts Eiropys Savīneibā, kas cīš nu ituo virusa; piec Austrejis, Vuocejis, Slovenejis, Bulgarejis, Grīkejis i Italejis.",
+   "start": 22,
+   "end": 28
+  },
+  {
+   "id": "ltg-02",
+   "text": "Koč ari izaver, ka vīna eksperimentaluo vakcina spiej samozynuot miersteibu nu Ebolys virusa, leidz šam nav skaidri pīruodeits, ka zuolis var paleidzēt asūšys infekcejis uorsteišonai.",
+   "start": 94,
+   "end": 99
+  },
+  {
+   "id": "ltg-03",
+   "text": "Taipat kai nazkurī cyti eksperti, ari jis ir skeptisks par tū, voi diabets var byut uorstejams, pībylstūt, ka itī atkluojumi nav nūzeimeigi tim cylvākim, kurim jau ir pyrmuo tipa diabets.",
+   "start": 7,
+   "end": 10
+  },
+  {
+   "id": "ltg-04",
+   "text": "Kaut gan viena eksperimentālā vakcīna izrādās spējīga samazināt mirstību no Ebolas vīrusa, līdz šim nevienas zāles nav skaidri pierādījušas, ka var izārstēt esošo infekciju.",
+   "start": 91,
+   "end": 95
+  },
+  {
+   "id": "ltg-05",
+   "text": "Tā kā dinozauru spalvām nebija labi attīstīts kāts, ko sauc par stobru, taču ir pārējās spalvām piemītošās īpašībās, proti, stari un stariņi, tad pētnieki izdarīja secinājumus, ka stobrs, visticamāk, radās vēlākā evolūcijas attīstības fāzē nekā šīs īpašības.",
+   "start": 0,
+   "end": 2
+  },
+  {
+   "id": "ltg-06",
+   "text": "Dienā tie ir vēsāki nekā apkārtējā virsma un naktīs siltāki.",
+   "start": 6,
+   "end": 9
+  },
+  {
+   "id": "ltg-07",
+   "text": "Irakys izpietis grupa šudiņ 12 stuņdēs GTM prezentēja sovu ziņuojumu.",
+   "start": 54,
+   "end": 58
+  },
+  {
+   "id": "ltg-08",
+   "text": "Vīns antivīlu kokteiļs, \"Zmapp\", suokūtneji beja daudzsūlūšs itamā jūmā, tok oficialī pietejumi paruoda, ka smierts nūviersšonā tam ir mozuoks īgivums, nakai gaideits.",
+   "start": 152,
+   "end": 157
+  },
+  {
+   "id": "ltg-09",
+   "text": "Mums tagad ir 4 mēnešus vecas peles, kas nav diabēta slimnieces, bet kuras agrāk bija diabēta slimnieces, viņš piebilda.",
+   "start": 106,
+   "end": 110
+  },
+  {
+   "id": "ltg-10",
+   "text": "Daniusa sacīja: \"Šobrīd mēs nedarām neko. Es esmu zvanījusi un nosūtījusi viņa tuvākajam līdzstrādniekam e-pasta vēstules, un saņēmusi ļoti draudzīgas atbildes. Patriez ar to noteikti pietiek.\"",
+   "start": 74,
+   "end": 78
+  },
+  {
+   "id": "ltg-11",
+   "text": "Siminofs teica, ka pārdošanas apjomi pieauga pēc tam, kad viņš 2013. gadā piedalījās vienā realitātes seriāla „Shark Tank” sērijā, kurā šova speciālistu komanda finansējumu jaunuzņēmumam nepiešķīra.",
+   "start": 69,
+   "end": 73
+  },
+  {
+   "id": "ltg-12",
+   "text": "Viņi atklāja, ka Saule darbojas pēc tiem pašiem pamatprincipiem kā citas zvaigznes: tika atklāts, ka visu sistēmas zvaigžņu darbību nosaka to spožums, rotācija un nekas cits.",
+   "start": 0,
+   "end": 4
+  },
+  {
+   "id": "ltg-13",
+   "text": "\"Mums ir četrus mienešus vaca pele, kam niu nav, tok kuodreiz beja diabets,\" jis pībylda.",
+   "start": 49,
+   "end": 52
+  },
+  {
+   "id": "ltg-14",
+   "text": "Vakar Laplatā, piļsātā, kas atsarūn 50 kilometrus (31 jiudzi) nu Buenosairesys, pošreizejuo senatore i Argentinys pyrmuo lēdeja Kristina Fernandesa de Kiršnere paziņuoja par sovu kandidaturu prezidentis omotam.",
+   "start": 28,
+   "end": 35
+  },
+  {
+   "id": "ltg-15",
+   "text": "Zviedrijas Akadēmijas Nobela komitejas, kas piešķirt prēmijas literatūrā, ilggadējā sekretāre Sara Daniusa pirmdien Zviedrijas radio „Sveriges Radio” raidījumā publiski paziņoja, ka komiteja nav varējusi tieši sasniegt Bobu Dilanu saistībā ar 2016. gada Nobela prēmijas literatūrā iegūšanu un savus mēģinājumus viņu sasniegt vairs neturpinās.",
+   "start": 249,
+   "end": 253
+  },
+  {
+   "id": "ltg-16",
+   "text": "\"Mums ir četrus mienešus vaca pele, kam niu nav, tok kuodreiz beja diabets,\" jis pībylda.",
+   "start": 62,
+   "end": 66
+  },
+  {
+   "id": "ltg-17",
+   "text": "Kaut gan viena eksperimentālā vakcīna izrādās spējīga samazināt mirstību no Ebolas vīrusa, līdz šim nevienas zāles nav skaidri pierādījušas, ka var izārstēt esošo infekciju.",
+   "start": 9,
+   "end": 14
+  },
+  {
+   "id": "ltg-18",
+   "text": "Divys kinys dzīsmis \"Nūsaklausiešona\" (\"Duraki, kuri sapņoj\") i \"Zvaigžņu piļsāta\" sajēme nominacejis kai lobuokuos originaluos dzīsmis. Lionstage studeja sajēme 26 nominacejis —  vaira nakai sevkura cyta studeja.",
+   "start": 180,
+   "end": 185
+  },
+  {
+   "id": "ltg-19",
+   "text": "Itei teoreja soka, ka leluokuo daļa tymsuos materejis ap galaktiku atsarūn apleik galaktikai taidā kai halo i tei ir veiduota nu daudzu mozu daleņu.",
+   "start": 110,
+   "end": 113
+  },
+  {
+   "id": "ltg-20",
+   "text": "Spalvu struktūra liecina, ka tās netika izmantotas lidojumā, bet drīzāk temperatūras regulēšanai vai izrādīšanai. Pētnieki norādīja, ka, lai arī šī ir jauna dinozaura aste, paraugā redzams pieaugušo putnu apspalvojums, nevis mazulīša pūkas.",
+   "start": 29,
+   "end": 32
+  },
+  {
+   "id": "ltg-21",
+   "text": "Spolvu struktura līcynoj, ka tuos natyka izmontuotys liduojumā, tok temperaturys reguliešonai voi attāluošonai. Pietnīki pījēme, ka, koč ari itei ir jauna dinozaura aste, paraugā ir radzams pīauguša eipatņa apspolvuojums, navys cuoļa pūkys.",
+   "start": 29,
+   "end": 33
+  },
+  {
+   "id": "ltg-22",
+   "text": "Mes pīkreitam Olimpiskuos komitejis apgolvuojumam, ka myusu sportistu, klubu i tūs sporta veidu iņteresis var lobuok nūdrūsynuot, īmūt iz prīšku ar jāgpylnom izmaiņom myusu organizacejā, navys atceļūt sertifikatus.",
+   "start": 135,
+   "end": 137
+  },
+  {
+   "id": "ltg-23",
+   "text": "Tas ļaus tam būt atpakaļsaderīgam ar 802.11a, 802.11b un 802.11g, ja vien bāzes stacijai ir divi radioaparāti.",
+   "start": 69,
+   "end": 73
+  },
+  {
+   "id": "ltg-24",
+   "text": "Zviedrijas Akadēmijas Nobela komitejas, kas piešķirt prēmijas literatūrā, ilggadējā sekretāre Sara Daniusa pirmdien Zviedrijas radio „Sveriges Radio” raidījumā publiski paziņoja, ka komiteja nav varējusi tieši sasniegt Bobu Dilanu saistībā ar 2016. gada Nobela prēmijas literatūrā iegūšanu un savus mēģinājumus viņu sasniegt vairs neturpinās.",
+   "start": 311,
+   "end": 315
+  },
+  {
+   "id": "ltg-25",
+   "text": "Starptautiskās sankcijas nozīmē, ka jaunas lidmašīnas nevar iegādāties.",
+   "start": 25,
+   "end": 31
+  },
+  {
+   "id": "ltg-26",
+   "text": "Taipat kai nazkurī cyti eksperti, ari jis ir skeptisks par tū, voi diabets var byut uorstejams, pībylstūt, ka itī atkluojumi nav nūzeimeigi tim cylvākim, kurim jau ir pyrmuo tipa diabets.",
+   "start": 34,
+   "end": 37
+  },
+  {
+   "id": "ltg-27",
+   "text": "ASV Vingrošanas federācijai un USOC ir viens un tas pats mērķis - padarīt vingrošanu un citus sporta veidus pēc iespējas drošākus, lai sportisti varētu sekot saviem sapņiem drošā, pozitīvā un tiesīgā vidē.",
+   "start": 48,
+   "end": 51
+  },
+  {
+   "id": "ltg-28",
+   "text": "Daniusa saceja: \"Itūšaļt mes nadoram nikuo. Es asu zvanejuse i syutejuse e-postus juo tyvuokajim sadarbeibys partnerim i sajāmuse draudzeigys atbiļdis. Pagaidom ar tū piļneigi pīteik.\"",
+   "start": 8,
+   "end": 14
+  },
+  {
+   "id": "ltg-29",
+   "text": "Koč ari izaver, ka vīna eksperimentaluo vakcina spiej samozynuot miersteibu nu Ebolys virusa, leidz šam nav skaidri pīruodeits, ka zuolis var paleidzēt asūšys infekcejis uorsteišonai.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "ltg-30",
+   "text": "\"Tūs termiskuo uzvedeiba nav tik stabila kai Zemis lelajom olom, kuruos bīži teik uzturāta dīzgon namaineiga temperatura, tok tys atbylst dzilim caurumim zemē,\" saceja Glens Kušings nu Amerikys Savīnuotūs Vaļstu Geologejis dīnasta (USGS) Astrogeologejis grupys Zīmeļarizonys Universitatē, kas atsarūn Flagstafā, Arizonā.",
+   "start": 72,
+   "end": 76
+  },
+  {
+   "id": "ltg-31",
+   "text": "ASV Vyngruotuoju organizaceja atbolsta naatkareigu izmekliešonu, kas varātu atkluot, kai ļaunpruoteiga izmontuošona, kū tik drūsmeigi ir aprakstejs izdzeivuojušais Lerijs Nasārs, tik ilgi varēja palikt napamaneita, i īkļaun vysys napīcīšamuos i atbylstūšuos izmainis.",
+   "start": 69,
+   "end": 75
+  },
+  {
+   "id": "ltg-32",
+   "text": "Viens antivielu kokteilis „ZMapp” sākotnēji šķita daudzsološs problēmas risinājums, taču oficiālie pētījumi parādīja, ka tam ir zemāka iedarbība uz mirstības novēršanu nekā domāts.",
+   "start": 84,
+   "end": 88
+  },
+  {
+   "id": "ltg-33",
+   "text": "Kaut gan viena eksperimentālā vakcīna izrādās spējīga samazināt mirstību no Ebolas vīrusa, līdz šim nevienas zāles nav skaidri pierādījušas, ka var izārstēt esošo infekciju.",
+   "start": 73,
+   "end": 75
+  },
+  {
+   "id": "ltg-34",
+   "text": "Pyrma tuo \"Ring\" izpylddirektors Džeimijs Siminofs atzeimuoja, ka uzjāmums suocēs ar tū, ka juo garažys veikalā nabeja dzieržams juo durovu zvons.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "ltg-35",
+   "text": "Tas ne tikai apstiprina, ka vismaz dažiem dinozauriem bija spalvas, šī teorija jau bija plaši izplatīta, bet arī sniedz informāciju, ko fosilijas vispārīgi nevar, piemēram, krāsu un trīsdimensiju izvietojumu.",
+   "start": 68,
+   "end": 70
+  },
+  {
+   "id": "ltg-36",
+   "text": "Viens antivielu kokteilis „ZMapp” sākotnēji šķita daudzsološs problēmas risinājums, taču oficiālie pētījumi parādīja, ka tam ir zemāka iedarbība uz mirstības novēršanu nekā domāts.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "ltg-37",
+   "text": "Mātītes parasti ir cieši saistītas viena ar otru, esot liela māsu un meitu ģimene.",
+   "start": 8,
+   "end": 15
+  },
+  {
+   "id": "ltg-38",
+   "text": "Daudzās citās Itālijas pilsētās un pārējās pasaules valstīs, jo īpaši Polijā, rīkojās līdzīgi,  un translāciju vēroja liels daudzums cilvēku.",
+   "start": 64,
+   "end": 69
+  },
+  {
+   "id": "ltg-39",
+   "text": "Dažaiduos vītuos Rūmā tyka pastateiti leli televizejis ekrani, kab cylvāki varātu vāruot ceremoneju.",
+   "start": 67,
+   "end": 74
+  },
+  {
+   "id": "ltg-40",
+   "text": "Tok ruodīs, ka XDR-TB procents vysā tuberkulozis sliminīku grupā vys vēļ ir zams; 6000 nu kūpejūs 330 000 cylvāku, kas itūšaļt Dīnvydāfrikā ir inficāti.",
+   "start": 69,
+   "end": 72
+  },
+  {
+   "id": "ltg-41",
+   "text": "Es nazynu, voi jius tū saprūtat voi nā, bet leluokuo daļa preču nu Centralamerikys īguoja itamā vaļstī bez muitys nūdūkļa.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "ltg-42",
+   "text": "Tāpat kā daži citi speciālisti, viņš skeptiski raugās uz to, vai diabētu iespējams ārstēt, un norāda, ka šie pētījuma rezultāti nav saistīti ar cilvēkiem, kuri jau slimo ar 1. tipa cukura diabētu.",
+   "start": 6,
+   "end": 8
+  },
+  {
+   "id": "ltg-43",
+   "text": "Viņš kā nacionālās drošības padomnieks palīdzēja Kārteram diplomātiski risināt starptautiskus jautājumus, piemēram, noslēdzot Kempdeividas vienošanos 1978. gadā, normalizējot ASV un Ķīnas attiecības 1970.-to gadu beigās, risinot jautājumus saistībā ar Irānas revolūciju, kas noveda pie Irānas ķīlnieku krīzes 1979. gadā, kā arī saistībā ar Padomju Savienības iebrukumu 1979. gadā.",
+   "start": 106,
+   "end": 114
+  },
+  {
+   "id": "ltg-44",
+   "text": "Tas brīdina, ka neviens nevar garantēt, ka kāda konkrēta rīcība pašlaik varēs apturēt reliģisko karu, aizvien plašāko vardarbību un valsts ieslīgšanu haosā.",
+   "start": 132,
+   "end": 138
+  },
+  {
+   "id": "ltg-45",
+   "text": "Spūžums i rotaceja teik izmontuoti kūpā, kab nūsaceitu zvaigznis Rosbija skaitli, kas ir saisteits ar plazmys plyusmu.",
+   "start": 19,
+   "end": 23
+  },
+  {
+   "id": "ltg-46",
+   "text": "Siminofs saceja, ka jūs puordūšonys ruodeituoji uzalobuoja piec pasaruodeišonys \"Shark Tank\" epizodē 2013. godā, kur šova paneļs atsasaceja finansēt jaunuzjāmumu.",
+   "start": 59,
+   "end": 63
+  },
+  {
+   "id": "ltg-47",
+   "text": "Kod jis vaicuoja piec komentara, Millers saceja: \"Maiks nūsaklauseišonys laikā runoj daudz.. Es gataviejūs, deļtam eisti nadzierdeju, kū jis saceja.\"",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "ltg-48",
+   "text": "\"PALM\" izmieginuojumā \"Zmapp\" kolpuoja kai kontrole, tys nūzeimoj, ka zynuotnīki tū izmontuoja kai bazis lineju i saleidzynuoja ar tū treis cytys uorstiešonys metodis.",
+   "start": 53,
+   "end": 56
+  },
+  {
+   "id": "ltg-49",
+   "text": "Tys na viņ apstyprynoj, ka dažim dinozaurim beja spolvys, kas jau ir ploši izplateita teoreja, tok snādz informaceju, kuru fosilejis parosti navar, pīmāram, kruosu i treisdimensionalu izkuortuojumu.",
+   "start": 133,
+   "end": 140
+  },
+  {
+   "id": "ltg-50",
+   "text": "Tas ļaus tam būt atpakaļsaderīgam ar 802.11a, 802.11b un 802.11g, ja vien bāzes stacijai ir divi radioaparāti.",
+   "start": 13,
+   "end": 16
+  },
+  {
+   "id": "ltg-51",
+   "text": "ASV Vingrošanas federācijai un USOC ir viens un tas pats mērķis - padarīt vingrošanu un citus sporta veidus pēc iespējas drošākus, lai sportisti varētu sekot saviem sapņiem drošā, pozitīvā un tiesīgā vidē.",
+   "start": 145,
+   "end": 151
+  },
+  {
+   "id": "ltg-52",
+   "text": "Lai piedalītos bērēs, Romā ieradās vairāk nekā četri miljoni cilvēku.",
+   "start": 61,
+   "end": 68
+  },
+  {
+   "id": "ltg-53",
+   "text": "Pagājušā gadsimta sešdesmitajos gados Bžezinskis strādāja pie Džona Kenedija kā viņa padomnieks un pēc tam Lindona Džonsona administrācijā.",
+   "start": 58,
+   "end": 61
+  },
+  {
+   "id": "ltg-54",
+   "text": "Kod jis vaicuoja piec komentara, Millers saceja: \"Maiks nūsaklauseišonys laikā runoj daudz.. Es gataviejūs, deļtam eisti nadzierdeju, kū jis saceja.\"",
+   "start": 108,
+   "end": 114
+  },
+  {
+   "id": "ltg-55",
+   "text": "Deveitajā kvartalā, kur vīsuļvātrys Katrīna laikā beja plyudi pat 20 pādu augstumā, iudiņs niu ir vydukļa augstumā, partū ka tyvuokais dambs beja puorplyudynuots.",
+   "start": 116,
+   "end": 121
+  },
+  {
+   "id": "ltg-56",
+   "text": "Pirmā no tā 78 rekomendācijām ir, ka līdz šā gada beigām būtu jāpieņem jauna diplomātiskā iniciatīva, lai nostiprinātu Irākas robežas pret naidīgiem uzbrukumiem un atjaunotu diplomātiskās attiecības ar kaimiņvalstīm.",
+   "start": 57,
+   "end": 61
+  },
+  {
+   "id": "ltg-57",
+   "text": "Dalhuzī Universitātes, kas atrodas Helifeksā, Jaunskotijā, medicīnas profesors un Kanādas Diabēta asociācijas Klīniskā un zinātniskā departamenta priekšsēdētājs Dr. Ehuds Ūrs brīdināja, ka pētījums vēl ir tikai pašā sākuma stadijā.",
+   "start": 198,
+   "end": 201
+  },
+  {
+   "id": "ltg-58",
+   "text": "PALM pētījumā ZMapp bija kontroles līdzeklis, proti, zinātnieki to izmantoja kā sākotnējo rādītāju un salīdzināja trīs cita veida terapijas ar šo līdzekli.",
+   "start": 143,
+   "end": 145
+  },
+  {
+   "id": "ltg-59",
+   "text": "Mums tagad ir 4 mēnešus vecas peles, kas nav diabēta slimnieces, bet kuras agrāk bija diabēta slimnieces, viņš piebilda.",
+   "start": 81,
+   "end": 85
+  },
+  {
+   "id": "ltg-60",
+   "text": "Policeja saceja, ka itymā uzbrukumā jī tur aizdūmuos Daesh (ISIL) kaujinīkus.",
+   "start": 36,
+   "end": 38
+  },
+  {
+   "id": "ltg-61",
+   "text": "Taipat kai nazkurī cyti eksperti, ari jis ir skeptisks par tū, voi diabets var byut uorstejams, pībylstūt, ka itī atkluojumi nav nūzeimeigi tim cylvākim, kurim jau ir pyrmuo tipa diabets.",
+   "start": 63,
+   "end": 66
+  },
+  {
+   "id": "ltg-62",
+   "text": "Daniusa sacīja: \"Šobrīd mēs nedarām neko. Es esmu zvanījusi un nosūtījusi viņa tuvākajam līdzstrādniekam e-pasta vēstules, un saņēmusi ļoti draudzīgas atbildes. Patriez ar to noteikti pietiek.\"",
+   "start": 135,
+   "end": 139
+  },
+  {
+   "id": "ltg-63",
+   "text": "ASV Vyngruotuoju organizacejai i Olimpiskajai komitejai ir vīns mierkis — padareit vyngruošonu i cytus sporta veidus piec īspiejis drūsuokus, kab sportisti varātu sekuot sovim sapynim drūsā, pozitivā i spieceigā vidē.",
+   "start": 142,
+   "end": 145
+  },
+  {
+   "id": "ltg-64",
+   "text": "Jis nanūsaceja samazynuojuma apmāru, sokūt, ka tī tiks veikti, bolstūtīs iz Kīnys ekonomikys rezultatim.",
+   "start": 47,
+   "end": 49
+  },
+  {
+   "id": "ltg-65",
+   "text": "Policija paziņoja, ka par uzbrukuma izdarīšanu aizdomās tiek turēts cilvēks, kas tiek uzskatīts par organizācijas „Daesh” (ISIL) kaujinieku.",
+   "start": 56,
+   "end": 60
+  },
+  {
+   "id": "ltg-66",
+   "text": "Mes pīkreitam Olimpiskuos komitejis apgolvuojumam, ka myusu sportistu, klubu i tūs sporta veidu iņteresis var lobuok nūdrūsynuot, īmūt iz prīšku ar jāgpylnom izmaiņom myusu organizacejā, navys atceļūt sertifikatus.",
+   "start": 79,
+   "end": 82
+  },
+  {
+   "id": "ltg-67",
+   "text": "Pyrma tuo \"Ring\" izpylddirektors Džeimijs Siminofs atzeimuoja, ka uzjāmums suocēs ar tū, ka juo garažys veikalā nabeja dzieržams juo durovu zvons.",
+   "start": 6,
+   "end": 9
+  },
+  {
+   "id": "ltg-68",
+   "text": "Viņi joprojām mēģina noteikt, cik liela bija katastrofa un kā tas ietekmēs Zemi.",
+   "start": 5,
+   "end": 13
+  },
+  {
+   "id": "ltg-69",
+   "text": "Taipat kai nazkurī cyti eksperti, ari jis ir skeptisks par tū, voi diabets var byut uorstejams, pībylstūt, ka itī atkluojumi nav nūzeimeigi tim cylvākim, kurim jau ir pyrmuo tipa diabets.",
+   "start": 79,
+   "end": 83
+  },
+  {
+   "id": "ltg-70",
+   "text": "Viņu termiskās ekspluatācijas īpašības nav tik noturīgas kā lielajām alām uz Zemes, kas bieži uztur diezgan nemainīgu temperatūru, bet tas ir atbilstoši tam, ka tie ir dziļi caurumi zemē,\" sacīja Glens Kušings no Amerikas Savienoto Valstu Ģeoloģijas dienesta (USGS) astroloģijas darba grupas un Ziemeļu Arizonas universitātes, kas atrodas Flagstafā, Arizonā.",
+   "start": 88,
+   "end": 93
+  },
+  {
+   "id": "ltg-71",
+   "text": "Viņš kā nacionālās drošības padomnieks palīdzēja Kārteram diplomātiski risināt starptautiskus jautājumus, piemēram, noslēdzot Kempdeividas vienošanos 1978. gadā, normalizējot ASV un Ķīnas attiecības 1970.-to gadu beigās, risinot jautājumus saistībā ar Irānas revolūciju, kas noveda pie Irānas ķīlnieku krīzes 1979. gadā, kā arī saistībā ar Padomju Savienības iebrukumu 1979. gadā.",
+   "start": 208,
+   "end": 212
+  },
+  {
+   "id": "ltg-72",
+   "text": "29 godus vacuo Malara Balasubramaniana tyka atrosta Blūešā, Ohaio, prīškpiļsātā apmāram 15 jiudzis iz zīmeļu nu Sinsinati, guļūt iz zemis sūpluok ceļam T-kraklā i apakšveļā, kai ruodejuos, styprā medikamentozūs vīlu reibuma stuovūklī.",
+   "start": 80,
+   "end": 87
+  },
+  {
+   "id": "ltg-73",
+   "text": "Mums tagad ir 4 mēnešus vecas peles, kas nav diabēta slimnieces, bet kuras agrāk bija diabēta slimnieces, viņš piebilda.",
+   "start": 69,
+   "end": 74
+  },
+  {
+   "id": "ltg-74",
+   "text": "Viens antivielu kokteilis „ZMapp” sākotnēji šķita daudzsološs problēmas risinājums, taču oficiālie pētījumi parādīja, ka tam ir zemāka iedarbība uz mirstības novēršanu nekā domāts.",
+   "start": 168,
+   "end": 172
+  },
+  {
+   "id": "ltg-75",
+   "text": "ASV Vingrošanas federācija atbalsta neatkarīgu izmeklēšanu, kas var atklāt to, kā Lerija Nasara ļaunprātīgo pāridarījumu apmērs, ko upuri tik drosmīgi aprakstījuši, tik ilgi varēja netikt atklāts un aptver visas nepieciešamās un atbilstošās izmaiņas.",
+   "start": 129,
+   "end": 131
+  },
+  {
+   "id": "ltg-76",
+   "text": "ASV Vyngruotuoju organizaceja atbolsta naatkareigu izmekliešonu, kas varātu atkluot, kai ļaunpruoteiga izmontuošona, kū tik drūsmeigi ir aprakstejs izdzeivuojušais Lerijs Nasārs, tik ilgi varēja palikt napamaneita, i īkļaun vysys napīcīšamuos i atbylstūšuos izmainis.",
+   "start": 117,
+   "end": 119
+  },
+  {
+   "id": "ltg-77",
+   "text": "Kai NSA jis paleidzēja Kārteram diplomatiski kuortuot pasauļa vaicuojumus, pīmāram, Kempdeividys vīnuošonūs 1978. godā; ASV i Kīnys attīceibu normaliziešonu 20. gs. 70. godu beiguos; Iranys revoļuceju, kas nūvede pi Iranys kīlnīku krizis, 1979. godā; i Padūmu ībrukumu Afganistanā 1979. godā.",
+   "start": 54,
+   "end": 61
+  },
+  {
+   "id": "ltg-78",
+   "text": "Tāpat kā daži citi speciālisti, viņš skeptiski raugās uz to, vai diabētu iespējams ārstēt, un norāda, ka šie pētījuma rezultāti nav saistīti ar cilvēkiem, kuri jau slimo ar 1. tipa cukura diabētu.",
+   "start": 144,
+   "end": 153
+  },
+  {
+   "id": "ltg-79",
+   "text": "Otrdien pēc 25 minūšu ilgas tikšanās savā birojā ar Jaunās demokrātiskās partijas (NDP) vadītāju Džeku Leitonu premjerministrs Stīvens Hārpers piekrita valdības Likumu par tīru gaisu nosūtīt komitejai, kurā ietilpst visas partijas, lai tā to izskatītu pirms otrā lasījuma.",
+   "start": 252,
+   "end": 257
+  },
+  {
+   "id": "ltg-80",
+   "text": "Debates izraisīja diskusijas par izdevumiem palīdzības sniegšanai un atjaunošanai viesuļvētras \"Katrīna\" dēļ; daži fiskālie, konservatīvie cilvēki to ar humoru bija nodēvējuši par \"Buša Jaunorleānas darījumu.\"",
+   "start": 139,
+   "end": 146
+  },
+  {
+   "id": "ltg-81",
+   "text": "Dalhuzī Universitātes, kas atrodas Helifeksā, Jaunskotijā, medicīnas profesors un Kanādas Diabēta asociācijas Klīniskā un zinātniskā departamenta priekšsēdētājs Dr. Ehuds Ūrs brīdināja, ka pētījums vēl ir tikai pašā sākuma stadijā.",
+   "start": 27,
+   "end": 34
+  },
+  {
+   "id": "ltg-82",
+   "text": "Vakar nu reita Gaziantepā Turcejā policejis golvonajā mītnē tyka izsprydzynuota automašyna, nūgalynojūt divus policistus i īvaiņojūt vairuok nakai divdesmit cylvāku.",
+   "start": 157,
+   "end": 164
+  },
+  {
+   "id": "ltg-83",
+   "text": "\"Jis [Velss] mums maluoja jau nu poša suokuma. Pa pyrmam, reikojūtīs tai, it kai tys byutu juridisku īmaslu deļ. Pa ūtram, izalīkūt, ka jis klausuos myus, taišni leidz juo muokslys dziesšonai.\"",
+   "start": 108,
+   "end": 111
+  },
+  {
+   "id": "ltg-84",
+   "text": "Ziņuojums ir cīši kritisks pret gondreiž kotru niulinejuos izpyldvarys politikys aspektu attīceibā iz Iraku i mudynoj nakavejūši maineit vierzīni.",
+   "start": 13,
+   "end": 17
+  },
+  {
+   "id": "ltg-85",
+   "text": "Taipat kai nazkurī cyti eksperti, ari jis ir skeptisks par tū, voi diabets var byut uorstejams, pībylstūt, ka itī atkluojumi nav nūzeimeigi tim cylvākim, kurim jau ir pyrmuo tipa diabets.",
+   "start": 59,
+   "end": 61
+  },
+  {
+   "id": "ltg-86",
+   "text": "Viņš piebilda, ka \"viņiem tomēr nevar izvirzīt prasību uzņemties pienākumus, kuri neatbilst viņu attīstības posma, atbildības līmenim un iespējām.\"",
+   "start": 26,
+   "end": 31
+  },
+  {
+   "id": "ltg-87",
+   "text": "Vakar nu reita Gaziantepā Turcejā policejis golvonajā mītnē tyka izsprydzynuota automašyna, nūgalynojūt divus policistus i īvaiņojūt vairuok nakai divdesmit cylvāku.",
+   "start": 60,
+   "end": 64
+  },
+  {
+   "id": "ltg-88",
+   "text": "Divas filmas dziesmas — \"Audition (The Fools Who Dream)\" un \"City of Stars\" — saņēma nominācijas par labāko oriģināldziesmu. Studija \"Lionsgate\" saņēma 26 nominācijas — vairāk nekā jebkura cita studija.",
+   "start": 169,
+   "end": 175
+  },
+  {
+   "id": "ltg-89",
+   "text": "\"Mums ir četrus mienešus vaca pele, kam niu nav, tok kuodreiz beja diabets,\" jis pībylda.",
+   "start": 77,
+   "end": 80
+  },
+  {
+   "id": "ltg-90",
+   "text": "Siminofs saceja, ka jūs puordūšonys ruodeituoji uzalobuoja piec pasaruodeišonys \"Shark Tank\" epizodē 2013. godā, kur šova paneļs atsasaceja finansēt jaunuzjāmumu.",
+   "start": 107,
+   "end": 111
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "pair": "ast",
+ "r_name": "Asturian",
+ "d_name": "Spanish",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Judge the word exactly as written.",
+ "items": [
+  {
+   "id": "ast-01",
+   "text": "Danius declaró: «Actualmente no estamos haciendo nada. Llamé y envié correos electrónicos a su asistente más cercano y recibí contestaciones muy cordiales. Por el momento, eso es sin dudas suficiente».",
+   "start": 179,
+   "end": 182
+  },
+  {
+   "id": "ast-02",
+   "text": "Esto permitirá a los jugadores controlar las acciones y los movimientos en los videojuegos, a través del movimiento del dispositivo por el aire.",
+   "start": 94,
+   "end": 100
+  },
+  {
+   "id": "ast-03",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 137,
+   "end": 141
+  },
+  {
+   "id": "ast-04",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 142,
+   "end": 149
+  },
+  {
+   "id": "ast-05",
+   "text": "L'agua perpasa'l dique nuna seición de 100 pies d'anchu.",
+   "start": 23,
+   "end": 27
+  },
+  {
+   "id": "ast-06",
+   "text": "Además, tuvo participación en al grabado de billetes para muchos estados, siendo los ejemplos más recientes de su labor los retratos del primer ministro visibles en el anverso de los nuevos billetes de 5 y 100 dólares canadienses.",
+   "start": 58,
+   "end": 64
+  },
+  {
+   "id": "ast-07",
+   "text": "Tamién participó nel grabáu de billetes pa munchos países. Ente los exemplos d'hai poco del so trabayu tán los retratos de los primeros ministros na cara de los nuevos billetes canadianos de 5 dólares y 100 dólares.",
+   "start": 43,
+   "end": 50
+  },
+  {
+   "id": "ast-08",
+   "text": "Fueron dos las nominadas a mejor canción original: Audición (Los tontos que sueñan) y Ciudad de estrellas. El estudio Lionsgate fue nominado 26 veces, superando a cualquier otro estudio.",
+   "start": 86,
+   "end": 92
+  },
+  {
+   "id": "ast-09",
+   "text": "Ring tamién iguó una demanda con una compañía de seguridá competidora, l'ADT Corporation.",
+   "start": 5,
+   "end": 11
+  },
+  {
+   "id": "ast-10",
+   "text": "La estructura de les plumes suxer que nun s'emplegaben pa volar, sinón más bien pa regular la temperatura o p'amosales. Los investigadores suxeren que, anque esto seya'l rau d'un dinosauriu mozu, la muestra ye de plumaxe adultu y non d'una cría.",
+   "start": 234,
+   "end": 239
+  },
+  {
+   "id": "ast-11",
+   "text": "El llunes Sara Danius, secretaria permanente nel Comité del Nobel de Lliteratura de l'Academia Sueca, dio anuncia pública nun programa de radio na Sveriges Radio de Suecia que'l comité, incapaz de contautar direutamente con Bob Dylan tocante al Premiu Nobel de Lliteratura 2016, arrenunció a ponese en contautu con él.",
+   "start": 45,
+   "end": 48
+  },
+  {
+   "id": "ast-12",
+   "text": "El Teatro Argentino fue el lugar donde la señora Kirchner anunció su intención de candidatearse como presidenta; este es el mismo sitio donde inició su campaña para el senado en el año 2005, en representación de la provincia de Buenos Aires.",
+   "start": 124,
+   "end": 129
+  },
+  {
+   "id": "ast-13",
+   "text": "Danius declaró: «Actualmente no estamos haciendo nada. Llamé y envié correos electrónicos a su asistente más cercano y recibí contestaciones muy cordiales. Por el momento, eso es sin dudas suficiente».",
+   "start": 141,
+   "end": 144
+  },
+  {
+   "id": "ast-14",
+   "text": "La estructura de les plumes suxer que nun s'emplegaben pa volar, sinón más bien pa regular la temperatura o p'amosales. Los investigadores suxeren que, anque esto seya'l rau d'un dinosauriu mozu, la muestra ye de plumaxe adultu y non d'una cría.",
+   "start": 174,
+   "end": 178
+  },
+  {
+   "id": "ast-15",
+   "text": "Esto confirma que polo menos dellos dinosaurios teníen plumes, una teoría yá espardida; amás, tamién da detalles que nun tienen los fósiles, como'l color y la distribución tridimensional.",
+   "start": 29,
+   "end": 35
+  },
+  {
+   "id": "ast-16",
+   "text": "Na década de los años 60, Brzezinski trabayó como conseyeru pa John F. Kennedy y dempués pa l'alministración de Lyndon B. Jonhson.",
+   "start": 81,
+   "end": 88
+  },
+  {
+   "id": "ast-17",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 72,
+   "end": 77
+  },
+  {
+   "id": "ast-18",
+   "text": "Un coche bomba españó na comisaría de policía de Gaziantep, Turquía, ayeri pela mañana matando a dos policíes y dexando más d'otres venti persones firíes.",
+   "start": 138,
+   "end": 146
+  },
+  {
+   "id": "ast-19",
+   "text": "Las velocidades del estándar 802.11n son mucho más altas que las alcanzadas por los que lo precedieron, con un rendimiento teórico máximo de 600 Mbps.",
+   "start": 41,
+   "end": 46
+  },
+  {
+   "id": "ast-20",
+   "text": "Lo mesmo qu'otros espertos, ye escépticu sobre la cura de la diabetes y sorraya qu'estos resultaos nun son relevantes pa la xente que yá tien diabetes de tipu 1.",
+   "start": 28,
+   "end": 30
+  },
+  {
+   "id": "ast-21",
+   "text": "Debido al desborde del dique que está cerca del Noveno Distrito, el agua llega hasta la cintura actualmente en ese lugar, que ya había sufrido inundaciones de hasta 20 pies a causa del huracán Katrina.",
+   "start": 111,
+   "end": 114
+  },
+  {
+   "id": "ast-22",
+   "text": "La película, protagonizada por Ryan Gosling y Emma Stone, foi mentada en toles categoríes principales.",
+   "start": 58,
+   "end": 61
+  },
+  {
+   "id": "ast-23",
+   "text": "Primero, el CEO de Ring, Jamie Siminoff, solliñó que la compañía entamó cuando'l timbre de la puerta nun yera a oyese dende la so tienda nel garaxe.",
+   "start": 118,
+   "end": 123
+  },
+  {
+   "id": "ast-24",
+   "text": "En el ensayo PALM, la función de Zmapp fue de control, es decir, que los científicos lo utilizaron como base y compararon con él los otros tres tratamientos.",
+   "start": 39,
+   "end": 42
+  },
+  {
+   "id": "ast-25",
+   "text": "Coincidimos con la declaración de la USOC de que los intereses de los atletas, los clubes y sus deportes, pueden ser atendidos más apropiadamente si se avanza con cambios significativos dentro de nuestra organización, en lugar del retiro de las certificaciones.",
+   "start": 221,
+   "end": 226
+  },
+  {
+   "id": "ast-26",
+   "text": "Debido al desborde del dique que está cerca del Noveno Distrito, el agua llega hasta la cintura actualmente en ese lugar, que ya había sufrido inundaciones de hasta 20 pies a causa del huracán Katrina.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "id": "ast-27",
+   "text": "Duvall, que está casado y tiene dos hijos adultos, no causó una buena impresión a Miller, que fue a quien le relató la historia.",
+   "start": 106,
+   "end": 108
+  },
+  {
+   "id": "ast-28",
+   "text": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+   "start": 305,
+   "end": 308
+  },
+  {
+   "id": "ast-29",
+   "text": "La señora Kirchner dio anuncia de la so intención de presentase a la presidencia nel Teatru Argentina, el mesmu llugar qu'usó en 2005 pa entamar la so campaña pal senáu como miembru de la delegación de la provincia de Buenos Aires.",
+   "start": 112,
+   "end": 118
+  },
+  {
+   "id": "ast-30",
+   "text": "Afitáronse delles pantalles de televisión grandes en dellos llugares de Roma pa permitir a la xente ver la ceremonia.",
+   "start": 11,
+   "end": 17
+  },
+  {
+   "id": "ast-31",
+   "text": "“Anguaño tenemos mures de cuatro meses que nun son diabéticos y qu'avezaben selo,” añadió.",
+   "start": 43,
+   "end": 46
+  },
+  {
+   "id": "ast-32",
+   "text": "Hai reportaxes televisivos qu'amuesen fumu saliendo de la planta.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "ast-33",
+   "text": "La investigación todavía se ubica en su etapa inicial, conforme indicara el Dr. Ehud Ur, docente en la carrera de medicina de la Universidad de Dalhousie, en Halifax, Nueva Escocia, y director del departamento clínico y científico de la Asociación Canadiense de Diabetes.",
+   "start": 37,
+   "end": 39
+  },
+  {
+   "id": "ast-34",
+   "text": "La federación de ximnasia y el comité olímpicu de los Estaos Xuníos tienen el mesmu oxetivu— facer que'l deporte de la ximnasia y los otros deportes seyan lo más seguros que seya posible pa que los y les atletes puedan persiguir los sos suaños nun entornu seguru, positivu y empoderáu.",
+   "start": 93,
+   "end": 98
+  },
+  {
+   "id": "ast-35",
+   "text": "La señora Kirchner dio anuncia de la so intención de presentase a la presidencia nel Teatru Argentina, el mesmu llugar qu'usó en 2005 pa entamar la so campaña pal senáu como miembru de la delegación de la provincia de Buenos Aires.",
+   "start": 159,
+   "end": 162
+  },
+  {
+   "id": "ast-36",
+   "text": "El llunes Sara Danius, secretaria permanente nel Comité del Nobel de Lliteratura de l'Academia Sueca, dio anuncia pública nun programa de radio na Sveriges Radio de Suecia que'l comité, incapaz de contautar direutamente con Bob Dylan tocante al Premiu Nobel de Lliteratura 2016, arrenunció a ponese en contautu con él.",
+   "start": 172,
+   "end": 177
+  },
+  {
+   "id": "ast-37",
+   "text": "Lo mesmo qu'otros espertos, ye escépticu sobre la cura de la diabetes y sorraya qu'estos resultaos nun son relevantes pa la xente que yá tien diabetes de tipu 1.",
+   "start": 124,
+   "end": 129
+  },
+  {
+   "id": "ast-38",
+   "text": "No obstante, el conductor sufrió lesiones graves en su cabeza.",
+   "start": 3,
+   "end": 11
+  },
+  {
+   "id": "ast-39",
+   "text": "Hu incentivó a los estados en vías de desarrollo a «no volver al tradicional camino de contaminar primero y hacer limpieza después».",
+   "start": 108,
+   "end": 113
+  },
+  {
+   "id": "ast-40",
+   "text": "Siminoff declaró que las ventas se dispararon luego de su aparición en un episodio de Shark Tank en el año 2013, en el que el panel del programa televisivo se negó a financiar la puesta en marcha de la compañía.",
+   "start": 103,
+   "end": 106
+  },
+  {
+   "id": "ast-41",
+   "text": "En muchas otras ciudades italianas, así como en todo el mundo, en particular en Polonia, se llevaron a cabo montajes parecidos que vieron muchísimas personas.",
+   "start": 48,
+   "end": 52
+  },
+  {
+   "id": "ast-42",
+   "text": "Nes pruebes PALM, Zmapp sirvió de control, lo que quier dicir que los científicos emplegáronlu como puntu de referencia y compararon con él los otros tratamientos.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "ast-43",
+   "text": "Los científicos suxeren que, anque esti ye'l rabu d'un dinosauriu mozu, la muestra amuesa plumaxe adultu y non el propiu d'una cría.",
+   "start": 35,
+   "end": 39
+  },
+  {
+   "id": "ast-44",
+   "text": "Hu incentivó a los estados en vías de desarrollo a «no volver al tradicional camino de contaminar primero y hacer limpieza después».",
+   "start": 123,
+   "end": 130
+  },
+  {
+   "id": "ast-45",
+   "text": "Durante los años 60, Brzezinski trabajó para John F. Kennedy en el puesto de asesor y, posteriormente, para el gobierno de Lyndon B. Johnson.",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": "ast-46",
+   "text": "La federación de ximnasia sofita la carta del Comité Olímpicu de los Estaos Xuníos y ta d'acuerdu na necesidá absoluta de que la familia olímpica promueva un entornu seguru pa tolos nuestros atletes.",
+   "start": 176,
+   "end": 181
+  },
+  {
+   "id": "ast-47",
+   "text": "Le dio la bienvenida el vice primer ministro de Singapur, Wong Kan Seng, y debatió asuntos comerciales y de terrorismo con jefe de estado, Lee Hsien Loong.",
+   "start": 131,
+   "end": 137
+  },
+  {
+   "id": "ast-48",
+   "text": "Dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado, denominado raquis, pero sí presenta otros rasgos de las plumas (cerdas y bárbulas), los investigadores llegaron a la conclusión de que es probable que el raquis sea el resultado de un desarrollo evolutivo posterior de estas otras características.",
+   "start": 298,
+   "end": 303
+  },
+  {
+   "id": "ast-49",
+   "text": "Siminoff declaró que las ventas se dispararon luego de su aparición en un episodio de Shark Tank en el año 2013, en el que el panel del programa televisivo se negó a financiar la puesta en marcha de la compañía.",
+   "start": 46,
+   "end": 51
+  },
+  {
+   "id": "ast-50",
+   "text": "Zmapp, un combinado de anticuerpos, tuvo un prometedor resultado de campo al principio, pero estudios los formales demostraron que era menos beneficioso de lo que se esperaba para prevenir la muerte.",
+   "start": 131,
+   "end": 134
+  },
+  {
+   "id": "ast-51",
+   "text": "La calidad y el nivel de detalle de su labor son tan reconocidos que se ha vuelto uno de los pocos «nombres familiares» entre los filatelistas. Hay personas que se especializan en recopilar su obra.",
+   "start": 144,
+   "end": 147
+  },
+  {
+   "id": "ast-52",
+   "text": "La estructura de les plumes suxer que nun s'emplegaben pa volar, sinón más bien pa regular la temperatura o p'amosales. Los investigadores suxeren que, anque esto seya'l rau d'un dinosauriu mozu, la muestra ye de plumaxe adultu y non d'una cría.",
+   "start": 230,
+   "end": 233
+  },
+  {
+   "id": "ast-53",
+   "text": "Los científicos suxeren que, anque esti ye'l rabu d'un dinosauriu mozu, la muestra amuesa plumaxe adultu y non el propiu d'una cría.",
+   "start": 40,
+   "end": 44
+  },
+  {
+   "id": "ast-54",
+   "text": "USA Gymnastics respalda a una investigación independiente que puede esclarecer de qué modo el abuso de la proporción que los sobrevivientes de Larry Nassa describieron con tanto coraje pudo haber pasado sin ser visto por tanto tiempo y acepta cualquier cambio necesario y adecuado.",
+   "start": 227,
+   "end": 233
+  },
+  {
+   "id": "ast-55",
+   "text": "Anque una vacuna esperimental paez que ye capaz de reducir la mortalidá del ébola, hasta agora, nengún medicamentu pudo amosase apropiáu pa tratar la infeición esistente.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "ast-56",
+   "text": "De acuerdo a los informes, estaba en sus veintes. Bieber manifestó en un comunicado: «[si bien] no estuve presente ni directamente involucrado en este terrible accidente, mis pensamientos y plegarias están con los familiares de la víctima».",
+   "start": 200,
+   "end": 205
+  },
+  {
+   "id": "ast-57",
+   "text": "Contiene 78 recomendaciones, de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de Irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos.",
+   "start": 53,
+   "end": 56
+  },
+  {
+   "id": "ast-58",
+   "text": "Tamién participó nel grabáu de billetes pa munchos países. Ente los exemplos d'hai poco del so trabayu tán los retratos de los primeros ministros na cara de los nuevos billetes canadianos de 5 dólares y 100 dólares.",
+   "start": 103,
+   "end": 106
+  },
+  {
+   "id": "ast-59",
+   "text": "Cuanto más pequeñu'l númberu de Rossby, menos activa va tar la estrella en rellación coles inversiones magnétiques.",
+   "start": 56,
+   "end": 59
+  },
+  {
+   "id": "ast-60",
+   "text": "“El so comportamientu térmicu nun ye tan estable como'l de les grandes cueves de la Tierra, que caltienen davezu una temperatura constante. Sicasí, sí cuadra con que seyan grandes furacos en suelu,” comentó Glen Cushing del equipu d'astroxeoloxía del Serviciu Xeolóxicu d'Estaos Xuníos y de la universidá de Northern Arizona, asitiada en Flagstaff, Arizona.",
+   "start": 106,
+   "end": 112
+  },
+  {
+   "id": "ast-61",
+   "text": "Amestó que “nun habría, sicasí, solicitáse-yos que garraren obligaciones que van acullá del so estáu de desarrollu, responsabilidá y capacidaes.”",
+   "start": 24,
+   "end": 30
+  },
+  {
+   "id": "ast-62",
+   "text": "Lo mesmo qu'otros espertos, ye escépticu sobre la cura de la diabetes y sorraya qu'estos resultaos nun son relevantes pa la xente que yá tien diabetes de tipu 1.",
+   "start": 137,
+   "end": 141
+  },
+  {
+   "id": "ast-63",
+   "text": "Ring también llegó a un acuerdo en el litigio con la compañía de seguridad de la competencia, ADT Corporation.",
+   "start": 5,
+   "end": 12
+  },
+  {
+   "id": "ast-64",
+   "text": "Gosling y Stone fueron nominados como Mejor Actor y Mejor Actriz, respectivamente.",
+   "start": 38,
+   "end": 43
+  },
+  {
+   "id": "ast-65",
+   "text": "Danius dixo, “Nesti momentu nun tamos faciendo nada. Fici llamaes y mandé correos al so collaborador más cercanu y recibí respuestes peramistoses. Pel momentu, esto ye, ensin dulda, abondo”.",
+   "start": 85,
+   "end": 87
+  },
+  {
+   "id": "ast-66",
+   "text": "El Grupo de Estudio de Irak elevó hoy su informe a las 12:00 GMT.",
+   "start": 3,
+   "end": 8
+  },
+  {
+   "id": "ast-67",
+   "text": "En munches otres ciudaes d'Italia y del restu del mundu, sobre manera en Polonia, entamáronse proyecciones asemeyaes que fueron vistes por un gran númberu de persones.",
+   "start": 50,
+   "end": 55
+  },
+  {
+   "id": "ast-68",
+   "text": "Al pedirle un comentario, Miller dijo: «Mike habla mucho durante la audiencia… Estaba preparándome, así que en verdad no pude escuchar lo que decía».",
+   "start": 100,
+   "end": 103
+  },
+  {
+   "id": "ast-69",
+   "text": "Además de confirmar que al menos algunos dinosaurios eran plumíferos, una teoría ya generalizada, también ofrece datos específicos que los fósiles por lo general no ofrecen, como su color y su estructura tridimensional.",
+   "start": 33,
+   "end": 40
+  },
+  {
+   "id": "ast-70",
+   "text": "Duvall, que está casado y tiene dos hijos adultos, no causó una buena impresión a Miller, que fue a quien le relató la historia.",
+   "start": 12,
+   "end": 16
+  },
+  {
+   "id": "ast-71",
+   "text": "USA Gymnastics respalda la nota del Comité Olímpico de los Estados Unidos y reconoce que resulta imperioso que la familia olímpica fomente un entorno seguro para todos nuestros deportistas.",
+   "start": 162,
+   "end": 167
+  },
+  {
+   "id": "ast-72",
+   "text": "Los esfuercios pa buscar nel llugar del accidente atópense col mal tiempu y el terrén difícil.",
+   "start": 67,
+   "end": 73
+  },
+  {
+   "id": "ast-73",
+   "text": "L'efeutu que buscaba l'equipu taba causáu pola fuercia de marea ente la materia escuro de la galaxa y la materia escuro de la Vía Lláctea.",
+   "start": 64,
+   "end": 68
+  },
+  {
+   "id": "ast-74",
+   "text": "El doctor Ehud Ur, profesor de medicina na Universidá de Dalhousie en Halifax, Nueva Escocia y responsable del departamentu clínicu y científicu de la Canadian Diabetes Association, alvirtió que la investigación ta en fase preliminar.",
+   "start": 40,
+   "end": 42
+  },
+  {
+   "id": "ast-75",
+   "text": "Danius dixo, “Nesti momentu nun tamos faciendo nada. Fici llamaes y mandé correos al so collaborador más cercanu y recibí respuestes peramistoses. Pel momentu, esto ye, ensin dulda, abondo”.",
+   "start": 147,
+   "end": 150
+  },
+  {
+   "id": "ast-76",
+   "text": "Si bien existen informes que señalan que el número oficial de muertos es ocho y las autoridades han confirmado que cerca de 30 personas resultaron herida, aún se desconocen las cifras oficiales.",
+   "start": 8,
+   "end": 15
+  },
+  {
+   "id": "ast-77",
+   "text": "En la mañana de ayer, en Gaziantep, Turquía, un coche bomba mató a dos oficiales de policía e hirió a más de otras veinte personas.",
+   "start": 122,
+   "end": 130
+  },
+  {
+   "id": "ast-78",
+   "text": "El doctor Ehud Ur, profesor de medicina na Universidá de Dalhousie en Halifax, Nueva Escocia y responsable del departamentu clínicu y científicu de la Canadian Diabetes Association, alvirtió que la investigación ta en fase preliminar.",
+   "start": 212,
+   "end": 214
+  },
+  {
+   "id": "ast-79",
+   "text": "Con anterioridad, el director ejecutivo de Ring, Jamie Siminoff, mencionó que la compañía había iniciado a raíz de que el timbre de su entrada no podía oírse desde la tienda que tenía montada en su garaje.",
+   "start": 158,
+   "end": 163
+  },
+  {
+   "id": "ast-80",
+   "text": "Fueron dos las nominadas a mejor canción original: Audición (Los tontos que sueñan) y Ciudad de estrellas. El estudio Lionsgate fue nominado 26 veces, superando a cualquier otro estudio.",
+   "start": 173,
+   "end": 177
+  },
+  {
+   "id": "ast-81",
+   "text": "El Teatro Argentino fue el lugar donde la señora Kirchner anunció su intención de candidatearse como presidenta; este es el mismo sitio donde inició su campaña para el senado en el año 2005, en representación de la provincia de Buenos Aires.",
+   "start": 33,
+   "end": 38
+  },
+  {
+   "id": "ast-82",
+   "text": "Danius dixo, “Nesti momentu nun tamos faciendo nada. Fici llamaes y mandé correos al so collaborador más cercanu y recibí respuestes peramistoses. Pel momentu, esto ye, ensin dulda, abondo”.",
+   "start": 7,
+   "end": 11
+  },
+  {
+   "id": "ast-83",
+   "text": "L'anguaño senadora y primera ministra arxentina Cristina Fernéndez de Kirchner anunció la so candidatura presidencial ayeri pela tarde en La Plata, una ciudá a 50 quilómetros (31 milles) de Buenos Aires.",
+   "start": 152,
+   "end": 157
+  },
+  {
+   "id": "ast-84",
+   "text": "L'anunciu fízose dempués de que Trump falara per teléfonu col presidente turcu Recep Tayyip Erdoğan.",
+   "start": 45,
+   "end": 48
+  },
+  {
+   "id": "ast-85",
+   "text": "La federación de ximnasia y el comité olímpicu de los Estaos Xuníos tienen el mesmu oxetivu— facer que'l deporte de la ximnasia y los otros deportes seyan lo más seguros que seya posible pa que los y les atletes puedan persiguir los sos suaños nun entornu seguru, positivu y empoderáu.",
+   "start": 233,
+   "end": 236
+  },
+  {
+   "id": "ast-86",
+   "text": "Les otres nominaciones son Meyor película, director, fotografía, diseñu de vestuariu, montaxe, banda sonora, diseñu de producción, soníu, edición de soníu y guión orixinal.",
+   "start": 4,
+   "end": 9
+  },
+  {
+   "id": "ast-87",
+   "text": "Danius dixo, “Nesti momentu nun tamos faciendo nada. Fici llamaes y mandé correos al so collaborador más cercanu y recibí respuestes peramistoses. Pel momentu, esto ye, ensin dulda, abondo”.",
+   "start": 169,
+   "end": 174
+  },
+  {
+   "id": "ast-88",
+   "text": "Además de confirmar que al menos algunos dinosaurios eran plumíferos, una teoría ya generalizada, también ofrece datos específicos que los fósiles por lo general no ofrecen, como su color y su estructura tridimensional.",
+   "start": 154,
+   "end": 161
+  },
+  {
+   "id": "ast-89",
+   "text": "Nun fixó cuotes porque diz que van facese en rellación col rindimientu económicu de China.",
+   "start": 31,
+   "end": 34
+  },
+  {
+   "id": "ast-90",
+   "text": "El epicentro del sismo se localizó cerca de 20 km (15 mi) al nornoreste de Dillon y a casi 65 km (40 mi) al sur de Butte.",
+   "start": 86,
+   "end": 90
+  }
+ ]
+}

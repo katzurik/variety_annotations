@@ -211,8 +211,9 @@ textarea {
 
   function setupTexts() {
     var R = DATA.r_name, D = DATA.d_name, n = DATA.items.length;
-    document.title = R + " word check";
-    $("title").textContent = R + " word check";
+    var heading = R + "-" + D.replace(/\s*\(.*\)\s*$/, "") + " word check";
+    document.title = heading;
+    $("title").textContent = heading;
     $("sub").textContent = R + " and " + D + ", " + n + " words";
     $("banner").hidden = !!ENDPOINT;
     var alone = MODE === "alone";

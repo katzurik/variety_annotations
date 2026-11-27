@@ -1,0 +1,534 @@
+{
+ "pair": "vale",
+ "r_name": "Valencian",
+ "d_name": "Catalan (Catalonia)",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "names_note": "Valencian here means Valencian as it is usually written. Catalan (Catalonia) means the standard written in Catalonia.",
+ "spelling_note": "Spelling counts, including the direction of an accent (é or è). Judge the word exactly as written.",
+ "items": [
+  {
+   "id": "vale-01",
+   "text": "L'arma d'Uka va fallar mentre apuntava cap al cap del cinquè home. Schneider contínuament pateix, té ceguera a un ull, una part que del crani que li falta i una cara reconstruïda de titani.",
+   "start": 54,
+   "end": 60
+  },
+  {
+   "id": "vale-02",
+   "text": "Açò permetrà als jugadors controlar les accions i els moviments als videojocs movent el dispositiu en l'aire.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "vale-03",
+   "text": "Durant les visites als monestirs, les dones s'han de posar faldilles que cobreixin els genolls i també s'han de tapar les espatlles.",
+   "start": 73,
+   "end": 82
+  },
+  {
+   "id": "vale-04",
+   "text": "Per representar millor el flux del trànsit, s'han establit relacions entre les seues tres característiques principals: (1) cabal, (2) densitat i (3) velocitat.",
+   "start": 50,
+   "end": 58
+  },
+  {
+   "id": "vale-05",
+   "text": "Huhne i Pryce estan citats a comparéixer al Tribunal de Justícia de Westminster el 16 de febrer.",
+   "start": 29,
+   "end": 40
+  },
+  {
+   "id": "vale-06",
+   "text": "No ho sabem del tot cert, però pot haver tingut una llengua bifurcada. La seua dieta incloïa tortugues, peixos llargs, altres mosasaures, i pot ser que fins i tot haguera estat un canníbal.",
+   "start": 163,
+   "end": 170
+  },
+  {
+   "id": "vale-07",
+   "text": "El tigre, un atleta complet, pot escalar (tot i que no gaire bé), nadar, saltar grans distàncies i empényer amb 5 vegades la força d'un humà forçut.",
+   "start": 99,
+   "end": 107
+  },
+  {
+   "id": "vale-08",
+   "text": "El guanyador de la medalla d'or als Jocs Olímpics havia de nadar als 100 i 200 metres lliures i a tres relleus als Jocs de la Commonwealth, però la seua forma física ha quedat en dubte a causa de les seues queixes.",
+   "start": 59,
+   "end": 64
+  },
+  {
+   "id": "vale-09",
+   "text": "La setmana passada, el Ministeri d'Economia, Comerç i Indústria (METI) va anunciar que Apple havia informat d'altres 34 incidents relacionats amb el sobreescalfament, que l'empresa va titlar de \"no greus\".",
+   "start": 184,
+   "end": 190
+  },
+  {
+   "id": "vale-10",
+   "text": "Els ions d'hidrogen són protons als quals se'ls ha llevat els electrons (en tant que els àtoms d'hidrogen consisteixen en un protó i un electró).",
+   "start": 51,
+   "end": 57
+  },
+  {
+   "id": "vale-11",
+   "text": "Sancions internacionals han significat que no es pugui comprar un avió nou.",
+   "start": 49,
+   "end": 54
+  },
+  {
+   "id": "vale-12",
+   "text": "La majoria dels edificis a les vores del complex s'han reconstruït per a donar als turistes una millor idea de com van aparéixer originalment.",
+   "start": 119,
+   "end": 128
+  },
+  {
+   "id": "vale-13",
+   "text": "Pot ser que hi haja més mars lunars a la cara visible perquè l'escorça és més prima. Era més fàcil que la lava eixira a la superfície.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "vale-14",
+   "text": "L'or es pot treballar en tota mena de formes. Es pot moldejar en figures d'allò més petites.",
+   "start": 84,
+   "end": 91
+  },
+  {
+   "id": "vale-15",
+   "text": "A qui s'està culpant de propagar la malaltia que es va iniciar a prop del campament de la tropa és a les forces de pau de les Nacions Unides, que van arribar a Haití després del terratrèmol del 2010.",
+   "start": 178,
+   "end": 189
+  },
+  {
+   "id": "vale-16",
+   "text": "Potro va rebre tractament per la seua espatla en aquell moment, però pogué tornar al partit.",
+   "start": 33,
+   "end": 37
+  },
+  {
+   "id": "vale-17",
+   "text": "El Ministeri d'Economia, Comerç i Indústria japonès (METI) ha declarat que havia estat informat de 27 accidents relacionats amb els dispositius.",
+   "start": 44,
+   "end": 51
+  },
+  {
+   "id": "vale-18",
+   "text": "Quan un xicotet grup d'éssers vius (una població xicoteta) es separa del grup principal i original (per exemple, creuant una serralada o un riu, o bé emigren a una nova illa i no poden tornar enrere) sovint es trobaran en un entorn diferent del que tenien abans.",
+   "start": 49,
+   "end": 57
+  },
+  {
+   "id": "vale-19",
+   "text": "Vaig perdre la meva germana i la seva amiga, i de camí cap allà hi havia dues persones amb discapacitat en cadira de rodes, i la gent els saltava pel damunt i els empentava\", va dir Armand Versace.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "vale-20",
+   "text": "Tot i que això sol ser només un estereotip imprecís, la millor manera de portar-se bé a París és comportar-se com millor puguis, actuar com algú que sigui \"bien élevé\" (ben educat). Això farà que et puguis moure de manera molt més senzilla.",
+   "start": 121,
+   "end": 127
+  },
+  {
+   "id": "vale-21",
+   "text": "Les sortides temàtiques són una part important de qualsevol classe. Molt sovint, a una mestra li encantaria portar els seus alumnes a llocs als quals un viatge en bus no és una opció.",
+   "start": 4,
+   "end": 12
+  },
+  {
+   "id": "vale-22",
+   "text": "La majoria d'elles són platges de arena on nadar-hi és segur, i la majoria tenen ombra gràcies als arbres pohutukawa.",
+   "start": 34,
+   "end": 39
+  },
+  {
+   "id": "vale-23",
+   "text": "Hi ha la tradició de passar la nit de Pasqua fent la vetla en algun lloc a cel obert per veure eixir el sol.",
+   "start": 95,
+   "end": 100
+  },
+  {
+   "id": "vale-24",
+   "text": "Quatre esquiadores del grup femení d'assegudes no acabaren les seues curses, i 45 del total de 117 esquiadors de l'eslàlom gegant no aconseguiren classificar-se en la cursa.",
+   "start": 63,
+   "end": 68
+  },
+  {
+   "id": "vale-25",
+   "text": "La setmana passada, el Ministeri d'Economia, Comerç i Indústria (METI) va anunciar que Apple havia informat d'altres 34 incidents relacionats amb el sobreescalfament, que l'empresa va titllar de \"no greus\".",
+   "start": 184,
+   "end": 191
+  },
+  {
+   "id": "vale-26",
+   "text": "Pot ser que hi hagi més mars lunars a la cara visible perquè l'escorça és més prima. Era més fàcil que la lava sortís a la superfície.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "vale-27",
+   "text": "Si us plau, recordeu que bàsicament esteu visitant un cementiri de massa i un lloc amb un significat gairebé incalculable per a una part significativa de la població mundial.",
+   "start": 6,
+   "end": 10
+  },
+  {
+   "id": "vale-28",
+   "text": "Hi ha la tradició de passar la nit de Pasqua fent la vetlla en algun lloc a cel obert per veure sortir el sol.",
+   "start": 96,
+   "end": 102
+  },
+  {
+   "id": "vale-29",
+   "text": "M'emocionava de tot cor cada cop que ho assajàvem.",
+   "start": 29,
+   "end": 32
+  },
+  {
+   "id": "vale-30",
+   "text": "La majoria dels edificis a les vores del complex s'han reconstruït per a donar als turistes una millor idea de com van aparèixer originalment.",
+   "start": 119,
+   "end": 128
+  },
+  {
+   "id": "vale-31",
+   "text": "Cada matí, la gent ix en cotxe dels xicotets pobles rurals per a anar al seu lloc de treball i passen al costat d'altres el lloc de treball dels quals és el lloc que acaben de deixar.",
+   "start": 19,
+   "end": 21
+  },
+  {
+   "id": "vale-32",
+   "text": "Rebutja els homes amb fermesa, i no tingues por de defensar la teua posició (amb o sense diferències culturals, no està bé!).",
+   "start": 63,
+   "end": 67
+  },
+  {
+   "id": "vale-33",
+   "text": "Els recursos vegetals més fàcils d'aconseguir haurien estat les proteïnes que ens proporcionen les fulles i llegums, però tret que estiguin cuites, aquestes són difícils de digerir per primats com nosaltres els éssers humans.",
+   "start": 131,
+   "end": 139
+  },
+  {
+   "id": "vale-34",
+   "text": "La influència europea i el colonialisme s'iniciaren al segle XV, quan l'explorador portuguès Vasco da Gama va trobar la Ruta del Cap d'Europa a l'Índia.",
+   "start": 83,
+   "end": 92
+  },
+  {
+   "id": "vale-35",
+   "text": "El guanyador de la medalla d'or als Jocs Olímpics havia de nedar als 100 i 200 metres lliures i a tres relleus als Jocs de la Commonwealth, però la seva forma física ha quedat en dubte a causa de les seves queixes.",
+   "start": 59,
+   "end": 64
+  },
+  {
+   "id": "vale-36",
+   "text": "L'or es pot treballar en tota mena de formes. Es pot moldejar en figures d'allò més xicotetes.",
+   "start": 84,
+   "end": 93
+  },
+  {
+   "id": "vale-37",
+   "text": "Del Potro tenia l'avantatge en el segon set, però també aquí ha calgut un desempat després d'assolir el 6-6.",
+   "start": 56,
+   "end": 60
+  },
+  {
+   "id": "vale-38",
+   "text": "Per als australians, el concepte de tallat  és foraster. Un café curt és un café exprés, el caputxino ve ben carregat de nata (sense escuma), i el te se serveix sense llet.",
+   "start": 60,
+   "end": 64
+  },
+  {
+   "id": "vale-39",
+   "text": "Els ions d'hidrogen són protons als quals se'ls ha tret els electrons (en tant que els àtoms d'hidrogen consisteixen en un protó i un electró).",
+   "start": 51,
+   "end": 55
+  },
+  {
+   "id": "vale-40",
+   "text": "Cada matí, la gent surt en cotxe dels petits pobles rurals per a anar al seu lloc de treball i passen al costat d'altres el lloc de treball dels quals és el lloc que acaben de deixar.",
+   "start": 19,
+   "end": 23
+  },
+  {
+   "id": "vale-41",
+   "text": "El fiscal general, Kier Starmer QC, ha fet una declaració anunciant el processament tant de Huhne com de Pryce hui pel matí.",
+   "start": 111,
+   "end": 114
+  },
+  {
+   "id": "vale-42",
+   "text": "Quan un xicotet grup d'éssers vius (una població xicoteta) es separa del grup principal i original (per exemple, creuant una serralada o un riu, o bé emigren a una nova illa i no poden tornar enrere) sovint es trobaran en un entorn diferent del que tenien abans.",
+   "start": 8,
+   "end": 15
+  },
+  {
+   "id": "vale-43",
+   "text": "L'arma d'Uka va fallar mentre apuntava cap al cap del cinqué home. Schneider contínuament pateix, té ceguera a un ull, una part que del crani que li falta i una cara reconstruïda de titani.",
+   "start": 54,
+   "end": 60
+  },
+  {
+   "id": "vale-44",
+   "text": "L'esquiador polonès amb discapacitat visual Maciel Krezel i la guia Anna Ogarzynska van acabar tretzens al supergegant. El sud-coreà Jong Seork Park va acabar vint-i-quatrè al supergegant d'homes asseguts.",
+   "start": 12,
+   "end": 19
+  },
+  {
+   "id": "vale-45",
+   "text": "El Ministeri d'Economia, Comerç i Indústria japonés (METI) ha declarat que havia estat informat de 27 accidents relacionats amb els dispositius.",
+   "start": 44,
+   "end": 51
+  },
+  {
+   "id": "vale-46",
+   "text": "L'any 1884, Tesla es va mudar als Estats Units per acceptar una faena a l'Edison Company de Nova York.",
+   "start": 64,
+   "end": 69
+  },
+  {
+   "id": "vale-47",
+   "text": "El satèl·lit a l'espai rep la trucada i després la reflecteix de nou, quasi instantàniament.",
+   "start": 30,
+   "end": 37
+  },
+  {
+   "id": "vale-48",
+   "text": "Del Potro tenia l'avantatge en el segon set, però també ací ha calgut un desempat després d'assolir el 6-6.",
+   "start": 56,
+   "end": 59
+  },
+  {
+   "id": "vale-49",
+   "text": "El satèl·lit a l'espai rep la telefonada i després la reflecteix de nou, quasi instantàniament.",
+   "start": 30,
+   "end": 40
+  },
+  {
+   "id": "vale-50",
+   "text": "Igualment després de la Revolució, les ocupacions es van obrir a tots els homes que ho van sol·licitar permetent que els més ambiciosos i exitosos ho aconseguissin.",
+   "start": 150,
+   "end": 163
+  },
+  {
+   "id": "vale-51",
+   "text": "El 17 de setembre de 1939 les defenses poloneses ja havien estat penetrades i l'única esperança era retirar-se i reorganitzar-se al cap de pont romanés.",
+   "start": 144,
+   "end": 151
+  },
+  {
+   "id": "vale-52",
+   "text": "El tigre, un atleta complet, pot escalar (tot i que no gaire bé), nedar, saltar grans distàncies i empènyer amb 5 vegades la força d'un humà forçut.",
+   "start": 99,
+   "end": 107
+  },
+  {
+   "id": "vale-53",
+   "text": "Quan un petit grup d'éssers vius (una població petita) es separa del grup principal i original (per exemple, creuant una serralada o un riu, o bé emigren a una nova illa i no poden tornar enrere) sovint es trobaran en un entorn diferent del que tenien abans.",
+   "start": 47,
+   "end": 53
+  },
+  {
+   "id": "vale-54",
+   "text": "Açò és fàcil de fer utilitzant un despertador poc sorollós que faça que us consciencieu però que no us desperte completament.",
+   "start": 63,
+   "end": 67
+  },
+  {
+   "id": "vale-55",
+   "text": "Les eixides temàtiques són una part important de qualsevol classe. Molt sovint, a una mestra li encantaria portar els seus alumnes a llocs als quals un viatge en bus no és una opció.",
+   "start": 4,
+   "end": 11
+  },
+  {
+   "id": "vale-56",
+   "text": "Quan un petit grup d'éssers vius (una població petita) es separa del grup principal i original (per exemple, creuant una serralada o un riu, o bé emigren a una nova illa i no poden tornar enrere) sovint es trobaran en un entorn diferent del que tenien abans.",
+   "start": 8,
+   "end": 13
+  },
+  {
+   "id": "vale-57",
+   "text": "Durant les visites als monestirs, les dones s'han de posar faldilles que cobresquen els genolls i també s'han de tapar les espatlles.",
+   "start": 73,
+   "end": 83
+  },
+  {
+   "id": "vale-58",
+   "text": "Per favor, recordeu que bàsicament esteu visitant un cementeri de massa i un lloc amb un significat quasi incalculable per a una part significativa de la població mundial.",
+   "start": 4,
+   "end": 9
+  },
+  {
+   "id": "vale-59",
+   "text": "Les primeres informacions diuen que l'avió s'havia desviat de tornada a l'Afganistan després que li fos negat un aterratge d'emergència a Ürümqi.",
+   "start": 100,
+   "end": 103
+  },
+  {
+   "id": "vale-60",
+   "text": "Per als australians, el concepte de tallat  és foraster. Un cafè curt és un cafè exprés, el caputxino ve ben carregat de nata (sense escuma), i el te se serveix sense llet.",
+   "start": 60,
+   "end": 64
+  },
+  {
+   "id": "vale-61",
+   "text": "Finalment, hi ha molts de petits fèlids (inclosos els gats domèstics assilvestrats) que mengen les petites preses que són de lluny més abundants, com ara petits insectes, rosegadors, llangardaixos i ocells.",
+   "start": 26,
+   "end": 32
+  },
+  {
+   "id": "vale-62",
+   "text": "L'any 1884, Tesla es va mudar als Estats Units per acceptar una feina a l'Edison Company de Nova York.",
+   "start": 64,
+   "end": 69
+  },
+  {
+   "id": "vale-63",
+   "text": "Rebutja els homes amb fermesa, i no tinguis por de defensar la teva posició (amb o sense diferències culturals, no està bé!).",
+   "start": 63,
+   "end": 67
+  },
+  {
+   "id": "vale-64",
+   "text": "A qui s'està culpant de propagar la malaltia que es va iniciar a prop del campament de la tropa és a les forces de pau de les Nacions Unides, que van arribar a Haití després del terratrémol del 2010.",
+   "start": 178,
+   "end": 189
+  },
+  {
+   "id": "vale-65",
+   "text": "Els autobusos surten de l'estació d'autobusos interurbana (a l'altre costat del riu) durant tot el dia, tot i que la majoria, especialment els que es dirigeixen a l'est i a Jakar/Bumthang surten entre les 06:30 i les 07:30.",
+   "start": 14,
+   "end": 20
+  },
+  {
+   "id": "vale-66",
+   "text": "Els autobusos ixen de l'estació d'autobusos interurbana (a l'altre costat del riu) durant tot el dia, tot i que la majoria, especialment els que es dirigeixen a l'est i a Jakar/Bumthang ixen entre les 06:30 i les 07:30.",
+   "start": 14,
+   "end": 18
+  },
+  {
+   "id": "vale-67",
+   "text": "Això és fàcil de fer utilitzant un despertador poc sorollós que faci que us consciencieu però que no us desperti completament.",
+   "start": 64,
+   "end": 68
+  },
+  {
+   "id": "vale-68",
+   "text": "Tot i que açò sol ser només un estereotip imprecís, la millor manera de portar-se bé a París és comportar-se com millor pugues, actuar com algú que siga \"bien élevé\" (ben educat). Açò farà que et pugues moure de manera molt més senzilla.",
+   "start": 120,
+   "end": 126
+  },
+  {
+   "id": "vale-69",
+   "text": "El 34 % dels enquestats vol que la reina Isabel II sigui la darrera monarca d'Austràlia.",
+   "start": 51,
+   "end": 56
+  },
+  {
+   "id": "vale-70",
+   "text": "Vaig perdre la meua germana i la seua amiga, i de camí cap allà hi havia dues persones amb discapacitat en cadira de rodes, i la gent els saltava pel damunt i els empentava\", va dir Armand Versace.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "vale-71",
+   "text": "Israel exigeix una presència militar ininterrompuda a la vall durant deu anys un cop s'hagi signat un acord, mentre que l'AP només es compromet a acceptar-la durant cinc anys.",
+   "start": 85,
+   "end": 91
+  },
+  {
+   "id": "vale-72",
+   "text": "Per representar millor el flux del trànsit, s'han establert relacions entre les seves tres característiques principals: (1) cabal, (2) densitat i (3) velocitat.",
+   "start": 50,
+   "end": 59
+  },
+  {
+   "id": "vale-73",
+   "text": "L'esquiador polonés amb discapacitat visual Maciel Krezel i la guia Anna Ogarzynska van acabar tretzens al supergegant. El sud-coreà Jong Seork Park va acabar vint-i-quatré al supergegant d'homes asseguts.",
+   "start": 12,
+   "end": 19
+  },
+  {
+   "id": "vale-74",
+   "text": "La majoria d'elles són platges de sorra on nedar-hi és segur, i la majoria tenen ombra gràcies als arbres pohutukawa.",
+   "start": 34,
+   "end": 39
+  },
+  {
+   "id": "vale-75",
+   "text": "Els recursos vegetals més fàcils d'aconseguir haurien estat les proteïnes que ens proporcionen les fulles i llegums, però llevat que estiguen cuites, aquestes són difícils de digerir per primats com nosaltres els éssers humans.",
+   "start": 133,
+   "end": 141
+  },
+  {
+   "id": "vale-76",
+   "text": "Finalment, hi ha molts de xicotets fèlids (inclosos els gats domèstics assilvestrats) que mengen les xicotetes preses que són de lluny més abundants, com ara insectes xicotets, rosegadors, llangardaixos i ocells.",
+   "start": 26,
+   "end": 34
+  },
+  {
+   "id": "vale-77",
+   "text": "El fiscal general, Kier Starmer QC, ha fet una declaració anunciant el processament tant de Huhne com de Pryce avui pel matí.",
+   "start": 111,
+   "end": 115
+  },
+  {
+   "id": "vale-78",
+   "text": "El 17 de setembre de 1939 les defenses poloneses ja havien estat penetrades i l'única esperança era retirar-se i reorganitzar-se al cap de pont romanès.",
+   "start": 144,
+   "end": 151
+  },
+  {
+   "id": "vale-79",
+   "text": "La influència europea i el colonialisme s'iniciaren al segle XV, quan l'explorador portugués Vasco da Gama va trobar la Ruta del Cap d'Europa a l'Índia.",
+   "start": 83,
+   "end": 92
+  },
+  {
+   "id": "vale-80",
+   "text": "No ho sabem del tot cert, però pot haver tingut una llengua bifurcada. La seva dieta incloïa tortugues, peixos llargs, altres mosasaures, i pot ser que fins i tot hagués estat un canníbal.",
+   "start": 163,
+   "end": 169
+  },
+  {
+   "id": "vale-81",
+   "text": "Sancions internacionals han significat que no es puga comprar un avió nou.",
+   "start": 49,
+   "end": 53
+  },
+  {
+   "id": "vale-82",
+   "text": "Quatre esquiadores del grup femení d'assegudes no acabaren les seves curses, i 45 del total de 117 esquiadors de l'eslàlom gegant no aconseguiren classificar-se en la cursa.",
+   "start": 63,
+   "end": 68
+  },
+  {
+   "id": "vale-83",
+   "text": "El 34 % dels enquestats vol que la reina Isabel II siga la darrera monarca d'Austràlia.",
+   "start": 51,
+   "end": 55
+  },
+  {
+   "id": "vale-84",
+   "text": "Les ciutats de Harappa i Mohenjo-daro tenien un vàter a gairebé cada casa, connectat un sofisticat sistema d'aigües residuals.",
+   "start": 56,
+   "end": 63
+  },
+  {
+   "id": "vale-85",
+   "text": "Potro va rebre tractament per la seva espatlla en aquell moment, però pogué tornar al partit.",
+   "start": 33,
+   "end": 37
+  },
+  {
+   "id": "vale-86",
+   "text": "Huhne i Pryce estan citats a comparèixer al Tribunal de Justícia de Westminster el 16 de febrer.",
+   "start": 29,
+   "end": 40
+  },
+  {
+   "id": "vale-87",
+   "text": "Israel exigeix una presència militar ininterrompuda a la vall durant deu anys una vegada s'haja signat un acord, mentre que l'AP només es compromet a acceptar-la durant cinc anys.",
+   "start": 89,
+   "end": 95
+  }
+ ]
+}

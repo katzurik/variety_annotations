@@ -51,6 +51,9 @@ p { margin: 0; }
 }
 .lonewrap { text-align: center; padding: 18px 0; }
 .lone { font-family: var(--text); font-size: 34px; padding: 4px 14px; }
+.exrow { justify-content: center; }
+.sentence.example { font-size: 17px; color: var(--muted); }
+.sentence.example mark { color: var(--mark-ink); }
 .question { font-weight: 600; font-size: 16px; }
 .answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
 .answers button {
@@ -122,8 +125,9 @@ textarea {
   <section class="card" id="s-task" hidden>
     <div class="meta"><span id="count"></span><span id="answered"></span></div>
     <div class="bar"><i id="bar"></i></div>
-    <p class="sentence" id="sentence"></p>
     <p class="lonewrap" id="lonewrap" hidden><span class="lone" id="lone"></span></p>
+    <div class="row exrow" id="exrow" hidden><button type="button" class="btn" id="exbtn">Show an example sentence</button></div>
+    <p class="sentence" id="sentence"></p>
     <p class="question" id="question"></p>
     <div class="answers" id="answers"></div>
     <div class="nav">
@@ -158,10 +162,10 @@ textarea {
   var qs = new URLSearchParams(location.search);
   var PAIR = (qs.get("pair") || "").toLowerCase();
   var CODE = (qs.get("a") || "").trim().toUpperCase();
-  var MODE = qs.get("mode") === "alone" ? "alone" : "sentence";
+  var MODE = "sentence";
   var KEY = "va:" + PAIR + ":" + CODE;
   var LEVELS = [["native", "Native"], ["fluent", "Fluent"], ["some", "Some"], ["none", "Not at all"]];
-  var DATA = null, byId = {}, order = [], ANSWERS = [], pos = 0, shownAt = 0, inflight = {};
+  var DATA = null, byId = {}, order = [], ANSWERS = [], pos = 0, shownAt = 0, exShown = false, inflight = {};
   var state = { profile: null, profileSent: false, answers: {}, sent: {} };
   function $(id) { return document.getElementById(id); }
 
@@ -211,13 +215,21 @@ textarea {
     $("title").textContent = R + " word check";
     $("sub").textContent = R + " and " + D + ", " + n + " words";
     $("banner").hidden = !!ENDPOINT;
-    $("intro-text").textContent = "Thank you for helping. You will see " + n + " words, each highlighted in a sentence, " +
+    var alone = MODE === "alone";
+    $("intro-text").textContent = "Thank you for helping. You will see " + n + " words, " +
+      (alone ? "one at a time, " : "each highlighted in a sentence, ") +
       "and say for each one whether it belongs to " + R + ", to " + D + ", or to both. There are no trick questions, " +
-      "and your first impression is what we want.";
-    var rules = [
+      "and your first impression is what we want." +
+      (DATA.minutes ? " It should take about " + DATA.minutes + " minutes, and you can stop whenever you like: " +
+        "every answer is saved as you give it." : "");
+    var rules = alone ? [
+      "Some words are just as normal in " + R + " as in " + D + ". Mark those as normal in both.",
+      "If a word is unclear on its own, you can show a sentence that uses it."
+    ] : [
       "Judge the highlighted word and its spelling, not the sentence around it.",
       "A " + R + " sentence can contain words that are just as normal in " + D + ". Mark those as normal in both."
     ];
+    if (DATA.names_note) rules.unshift(DATA.names_note);
     if (DATA.spelling_note) rules.push(DATA.spelling_note);
     $("rules").textContent = "";
     rules.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; $("rules").appendChild(li); });
@@ -258,7 +270,10 @@ textarea {
     $("answered").textContent = done + " answered";
     $("bar").style.width = (100 * done / n) + "%";
     var word = it.text.slice(it.start, it.end);
+    exShown = false;
     $("sentence").hidden = MODE === "alone"; $("lonewrap").hidden = MODE !== "alone";
+    $("exrow").hidden = MODE !== "alone";
+    $("sentence").classList.toggle("example", MODE === "alone");
     var s = $("sentence"), m = document.createElement("mark");
     s.textContent = ""; m.textContent = word;
     s.append(it.text.slice(0, it.start), m, it.text.slice(it.end));
@@ -274,7 +289,7 @@ textarea {
   function send(id) {
     var a = state.answers[id], stamp = a.ts, tag = id + "|" + stamp;
     if (inflight[tag]) return inflight[tag];
-    inflight[tag] = post({ type: "answer", item: id, answer: a.a, ms: a.ms, ts: a.ts, mode: MODE }).then(function (r) {
+    inflight[tag] = post({ type: "answer", item: id, answer: a.a, ms: a.ms, ts: a.ts, mode: MODE, example: !!a.ex }).then(function (r) {
       if (r && r.ok && state.answers[id] && state.answers[id].ts === stamp) { state.sent[id] = true; save(); }
     }).catch(function () { /* stays unsent; retried later */ }).then(function () { delete inflight[tag]; });
     return inflight[tag];
@@ -292,7 +307,7 @@ textarea {
   }
   function pick(key) {
     var id = order[pos];
-    state.answers[id] = { a: key, ms: Math.round(performance.now() - shownAt), ts: new Date().toISOString() };
+    state.answers[id] = { a: key, ms: Math.round(performance.now() - shownAt), ts: new Date().toISOString(), ex: exShown };
     delete state.sent[id];
     save(); retryUnsent();
     var i, next = -1;
@@ -345,7 +360,9 @@ textarea {
       return post({ type: "hello" }).then(function (h) {
         if (!h || !h.ok) { fail("This link is not valid. Please check it with the person who invited you.", false); return; }
         load();
-        order = shuffled(d.items.map(function (it) { return it.id; }), PAIR + ":" + CODE);
+        var qm = qs.get("mode"), ids = d.items.map(function (it) { return it.id; });
+        MODE = (qm === "alone" || qm === "sentence") ? qm : (d.mode === "alone" ? "alone" : "sentence");
+        order = d.order === "fixed" ? ids : shuffled(ids, PAIR + ":" + CODE);
         setupTexts();
         if (!state.profile) show("s-intro"); else startTask();
       }, function () { fail("The server could not be reached. Check your connection and try again.", true); });
@@ -364,6 +381,7 @@ textarea {
   $("prev").addEventListener("click", function () { if (pos > 0) { pos--; render(); } });
   $("next").addEventListener("click", function () { if (pos < order.length - 1) { pos++; render(); } });
   $("finish").addEventListener("click", finish);
+  $("exbtn").addEventListener("click", function () { exShown = true; $("sentence").hidden = false; $("exrow").hidden = true; });
   $("review").addEventListener("click", function () { pos = 0; show("s-task"); render(); });
   $("resend").addEventListener("click", function () { $("done-msg").textContent = "Sending your answers…"; flush(); });
   $("copy").addEventListener("click", function () {

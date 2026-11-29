@@ -2,103 +2,550 @@
  "pair": "szl",
  "r_name": "Silesian",
  "d_name": "Polish",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
  "spelling_note": "Silesian is written in several spellings. If you know the word but would spell it differently, still count it as Silesian.",
  "items": [
   {
    "id": "szl-01",
-   "text": "Bezzałogowy ôrbiter miesiōnczkowy Chandrayaan-1 wyciep swoja sonda Moon Impact Probe (MIP), kero gzuła po powiyrzchni Miesiōnczka z wartkościōm 1,5 kilōmetra na sekunda (3000 mil na godzina) i z powodzyniym wylōndowała w bliżu połedniowego bieguna Miesiōnczka.",
-   "start": 195,
-   "end": 206
+   "text": "Ale prymier John Howard pedzioł, iże gezec to było ino zabezpieczynie ôbiektōw lazarytu przed ôbniżyniym jejich wertu ôd regyrōnku Tasmanije, bez donie ekstra 45 milijōnōw AUD$.",
+   "start": 152,
+   "end": 158
   },
   {
    "id": "szl-02",
-   "text": "Jednak obecnie istnieją uznani artyści graffiti, imprezy związane z graffiti, a nawet „legalne” ściany. W tym kontekście obrazy graffiti często przypominają dzieła sztuki, a nie nieczytelne wyrazy.",
-   "start": 121,
-   "end": 127
+   "text": "Zgodzōmy sie z ôświadczyniym USOC, iże interesa ôd naszych szportowcōw i klubōw, a tyż jejich szportu, mogōm być lepij spiyrane bez kōntynuowanie z prawymi pōmianami w naszyj ôrganizacyji, a niy cofanie licyncyji.",
+   "start": 87,
+   "end": 93
   },
   {
    "id": "szl-03",
+   "text": "Dr Ehud Ur, profesōr medycyny na Uniwerzytecie Dalhousie w Halifax we Nowy Szkocyji i szef wydziału klinicznego i naukowego Kanadyjskigo Stowarziszynio Diabetykōw ôstrzyg, iże podszukowania sōm jeszcze we wczasnym stadium.",
+   "start": 172,
+   "end": 175
+  },
+  {
+   "id": "szl-04",
+   "text": "USA Gymnastics i amerykański Komitet Olimpijski mają ten sam cel – zapewnić maksymalny poziom bezpieczeństwa w gimnastyce i innych sportach, aby sportowcy mogli spełniać swoje marzenia w środowisku, które jest bezpieczne, pozytywne i silne.",
+   "start": 48,
+   "end": 52
+  },
+  {
+   "id": "szl-05",
+   "text": "Okazało się, że Słońce działa tak samo jak inne gwiazdy: aktywność wszystkich gwiazd w układzie jest napędzana wyłącznie przez ich luminację i rotację, nic więcej.",
+   "start": 156,
+   "end": 162
+  },
+  {
+   "id": "szl-06",
+   "text": "„Środowisko termiczne nie jest tu tak stabilne jak w dużych jaskiniach na Ziemi, gdzie często utrzymuje się w miarę stała temperatura, ale wynika to z tego, że mamy tu do czynienia z głębokimi otworami” – powiedział Glen Cushing z zespołu astrogeologii w agencji naukowo-badawczej United States Geological Survey (USGS) i z Uniwersytetu Północnej Arizony w Flagstaff.",
+   "start": 87,
+   "end": 93
+  },
+  {
+   "id": "szl-07",
+   "text": "Chocioż poziōm wody po potopie dźwignie sie ino ô pora stōp, byamtry majōm nadzieja, iże styknie to do ôdbudowy zniszczōnych pioszczystych łach w dole rzyki.",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": "szl-08",
+   "text": "Poproszony o komentarz Miller powiedział: „Podczas przesłuchania Mike dużo mówił… Tak naprawdę nie słyszałem, co mówi, bo się przygotowywałem”.",
+   "start": 43,
+   "end": 50
+  },
+  {
+   "id": "szl-09",
+   "text": "Ta teoria mówi, że większość ciemnej materii otacza galaktykę jak pewnego rodzaju aureola, złożona z wielu małych cząsteczek.",
+   "start": 19,
+   "end": 28
+  },
+  {
+   "id": "szl-10",
+   "text": "Poproszōny ô kōmyntorz, Miller pedzioł: \"Mike srogo godo w czasie przesuchanio...jo sie rychtowołch, tōż niy barzo słyszołch, co godo\".",
+   "start": 101,
+   "end": 104
+  },
+  {
+   "id": "szl-11",
+   "text": "Hned na plac wkroczyli funkcjōnariusze wyposażyni we sprzynt do tumiynio zburzek i ôbezwładniyli heresztantōw gasym łzawiōncym.",
+   "start": 8,
+   "end": 12
+  },
+  {
+   "id": "szl-12",
+   "text": "Jedyn z koktajlōw przeciwciał, ZMapp, poczōntkowo pokozoł sie ôbiecujōncy w terynie, ale formalne podszukowania wykozały, iże ôn prziniōs mynij korziści w zapobiyganiu śmierci aniżeli sie spodziywano.",
+   "start": 176,
+   "end": 183
+  },
+  {
+   "id": "szl-13",
+   "text": "Struktura piōr sugeruje, iże ône niy były używane we flugu, ale radszyj do regulacyje tymperatury abo parady. Badocze zasugerowali, iże choć je to ôgōn ôd modego dinozaura, prōbka przedstawio upierzynie majoryntnego stworzynio, a niy puch ôd piskloka.",
+   "start": 29,
+   "end": 32
+  },
+  {
+   "id": "szl-14",
+   "text": "Siminoff pedzioł, iże przedej wzrōs po jego 2013 pojawiyniu sie we ôdcinku Shark Tank, kaj panel programu ôdkozoł financowanio startupu.",
+   "start": 87,
+   "end": 90
+  },
+  {
+   "id": "szl-15",
+   "text": "Irytacyjo społeczności dokludziyła do teroźnych wysiyłkōw zmierzajōncych do ôbrobiynio polityki tykajōncyj treści seksualnych dlo strōny, kero trzimie milijōny ofyn licyncjōnowanych elymyntōw.",
+   "start": 138,
+   "end": 142
+  },
+  {
+   "id": "szl-16",
+   "text": "Tak jak część ekspertów jest sceptyczny co do tego, czy cukrzycę da się wyleczyć; zauważa, że te ustalenia są bez znaczenia dla osób, którze już chorują na cukrzycę typu 1.",
+   "start": 107,
+   "end": 109
+  },
+  {
+   "id": "szl-17",
+   "text": "Bōmba autowo zdetōnowano na kōmyńdzie policyje w Gaziantep w Turcyji wczorej rano zabiyła dwōch policyjōnōw i raniyła bez dwadziścia inkszych ôsōb.",
+   "start": 142,
+   "end": 146
+  },
+  {
+   "id": "szl-18",
+   "text": "Dwie śpiywki z filmu, Audition (The Fools Who Dream) i City of Stars, dostały nōminacyje w kategoryji nojlepszo śpiywka ôryginalno. Sztudio Lionsgate dostało 26 nōminacyji - wiyncyj aniżeli jake ino inksze sztudio.",
+   "start": 174,
+   "end": 181
+  },
+  {
+   "id": "szl-19",
+   "text": "Podobnie jak niykere inksze eksperty, je sceptyczny co do tego, eli cukrzica idzie wyleczyć i doziyro, iże te ôdkrycia niy majōm znaczynio do ludzi, co już majōm cukrzica zorty 1.",
+   "start": 21,
+   "end": 27
+  },
+  {
+   "id": "szl-20",
+   "text": "W poniedziałek Sara Denius, stała sekretarz Komitetu Noblowskiego ds. Literatury przy Szwedzkiej Akademii, w czasie programu radiowego w szwedzkim Sveriges Radio, podała publicznie informację, iż komisja zaprzestała już prób nawiązania bezpośredniego kontaktu z Bobem Dylanem w kwestii zdobycia przez niego Literackiej Nagrody Nobla w roku 2016.",
+   "start": 81,
+   "end": 85
+  },
+  {
+   "id": "szl-21",
+   "text": "W pyńdziałek Sara Danius, stało sekretarka Kōmitetu Noblowskigo dlo literatury w Akadymiji Szwedzkij, publicznie roznajmiyła w czasie audycyje radyjowyj w Sveriges Radio we Szwecyji, iże kōmitet, kej niy mōg poinformować Boba Dylana bezpostrzednio ô wygranyj Nadgrodzie Nobla 2016 w dōmynie literatury, zrezygnowoł z wysiyłkōw, coby dotrzeć dō niego.",
+   "start": 64,
+   "end": 67
+  },
+  {
+   "id": "szl-22",
+   "text": "Istnieje jedna eksperymentalna szczepionka, która wydaje się być w stanie obniżyć śmiertelność z powodu zakażenia wirusem Ebola, jednak do tej pory nie wykazano jednoznacznie, aby jakiekolwiek leki nadawały się do leczenia trwającej infekcji.",
+   "start": 139,
+   "end": 142
+  },
+  {
+   "id": "szl-23",
+   "text": "Sztyrnoście szkōł na Hawajach położōnych na wybrzyżu abo w jego bliżu było zawartych bez cołko strzoda, mimo że ôstrzeżynia ôstały sniesiōne.",
+   "start": 124,
+   "end": 130
+  },
+  {
+   "id": "szl-24",
    "text": "Korpus Inżynieryjny Stanów Zjednoczonych ustalił, że jeśli spadnie jeszcze 6 cali deszczu, uszkodzone wcześniej wały przeciwpowodziowe mogą zostać zerwane.",
    "start": 53,
    "end": 58
   },
   {
-   "id": "szl-04",
-   "text": "Zwykle mają specjalne oferty obejmujące posiłki, napoje i rozrywkę, aby zapewnić gościom dobry nastrój i zatrzymać ich u siebie.",
-   "start": 29,
-   "end": 39
+   "id": "szl-25",
+   "text": "USA Gymnastics i amerykański Komitet Olimpijski mają ten sam cel – zapewnić maksymalny poziom bezpieczeństwa w gimnastyce i innych sportach, aby sportowcy mogli spełniać swoje marzenia w środowisku, które jest bezpieczne, pozytywne i silne.",
+   "start": 124,
+   "end": 130
   },
   {
-   "id": "szl-05",
-   "text": "Według strony TMZ z rozrywkowymi aktualnościami fotograf zatrzymał swój pojazd po drugiej stronie bulwaru Sepulveda i próbował fotografować policyjne zatrzymanie, potem przeszedł przez ulicę, by kontynuować – przez co funkcjonariusz Kalifornijskiego Patrolu Autostradowego postanowił wstrzymać ruch, aby nakazać mu powrót, i to dwukrotnie.",
-   "start": 7,
-   "end": 13
+   "id": "szl-26",
+   "text": "Tak jak część ekspertów jest sceptyczny co do tego, czy cukrzycę da się wyleczyć; zauważa, że te ustalenia są bez znaczenia dla osób, którze już chorują na cukrzycę typu 1.",
+   "start": 128,
+   "end": 132
   },
   {
-   "id": "szl-06",
-   "text": "Ludzie walili w szyby krzesłami, ale okna wykonane były z nietłukącego się szkła.",
-   "start": 75,
-   "end": 80
+   "id": "szl-27",
+   "text": "W pyńdziałek Sara Danius, stało sekretarka Kōmitetu Noblowskigo dlo literatury w Akadymiji Szwedzkij, publicznie roznajmiyła w czasie audycyje radyjowyj w Sveriges Radio we Szwecyji, iże kōmitet, kej niy mōg poinformować Boba Dylana bezpostrzednio ô wygranyj Nadgrodzie Nobla 2016 w dōmynie literatury, zrezygnowoł z wysiyłkōw, coby dotrzeć dō niego.",
+   "start": 328,
+   "end": 332
   },
   {
-   "id": "szl-07",
-   "text": "Joga kundalini sprawia, że energia kundalini (czyli energia oświecenia) budzi się przez praktykowanie asanów, ćwiczenia oddechowe, mantry i wizualizacje.",
-   "start": 60,
-   "end": 70
-  },
-  {
-   "id": "szl-08",
-   "text": "Roznajmiynie to prziszło po telefōnicznyj godce Trumpa z prezydyntym Turcyje Recepym Tayyipym Erdoğanym.",
-   "start": 28,
-   "end": 41
-  },
-  {
-   "id": "szl-09",
-   "text": "Ludzie ze tōm zortōm medykowanio majōm medykowanie logiczne, poradzōm spamiyntać mustry, rozwiōnzować problymy i robić nad testami naukowymi.",
-   "start": 51,
-   "end": 59
-  },
-  {
-   "id": "szl-10",
-   "text": "Pragliwość i egoizm dycki bydōm z nami i to je natura spōłproce, iże kedy wiynkszość korzisto, dycki bydzie wiyncyj do zyskanio w krōtkim czasie, bez egoistyczne fungowanie",
-   "start": 162,
-   "end": 172
-  },
-  {
-   "id": "szl-11",
-   "text": "Kawaleria jest formacją wojskową złożoną ze zbrojnych jeźdźców konnych. Siodło nie zostało jeszcze wtedy wynalezione, więc asyryjscy kawalerzyści dosiadali swych koni na oklep.",
+   "id": "szl-28",
+   "text": "Nie określił wysokości redukcji, mówiąc, że będzie ona zależeć od produkcji gospodarczej Chin.",
    "start": 44,
-   "end": 53
+   "end": 50
   },
   {
-   "id": "szl-12",
-   "text": "Przikłady aktywności na placu to gōn, wyndkarstwo, fotografijo, ôbserwacyjo ptokōw, zwiydzanie parkōw i sztudiyrowanie informacyje ô ekosystymie.",
-   "start": 64,
-   "end": 75
+   "id": "szl-29",
+   "text": "Debata wywołały kōntrowersyje naôbkoło wydatkōw na pōmoc i ôdbudowa w nastympstwie huraganu Katrina, kere niykerzi fiskalni kōnserwatysty do wicu nazwali \"nowoôrleańskim układym Busha\".",
+   "start": 101,
+   "end": 105
   },
   {
-   "id": "szl-13",
-   "text": "Ôstrzego ôn, iże żodyn niy może zarynczyć, iże jaki ino spōsōb działanio w Iraku strzimie wojny plymiynne, rosnōncy gwołt abo zesuwanie sie w kerōnku chaosu.",
-   "start": 56,
-   "end": 62
+   "id": "szl-30",
+   "text": "W związku z tym, że pióra dinozaura nie mają dobrze rozwiniętego trzonu, zwanego stosiną, lecz mają inne cechy piór – promienie i promyki – naukowcy wywnioskowali, że stosina prawdopodobnie była późniejszym etapem ewolucyjnym niż te pozostałe cechy.",
+   "start": 100,
+   "end": 104
   },
   {
-   "id": "szl-14",
-   "text": "Przykładami są: kontrola i planowanie, umiejętność odpowiadania na stwierdzenia i pytania klientów, a także rozpoznawanie charakteru pisma, głosu oraz twarzy.",
-   "start": 67,
-   "end": 79
+   "id": "szl-31",
+   "text": "USA Gymnastics i amerykański Komitet Olimpijski mają ten sam cel – zapewnić maksymalny poziom bezpieczeństwa w gimnastyce i innych sportach, aby sportowcy mogli spełniać swoje marzenia w środowisku, które jest bezpieczne, pozytywne i silne.",
+   "start": 53,
+   "end": 56
   },
   {
-   "id": "szl-15",
-   "text": "Paryżanie majōm reputacyjo egocyntrykōw, niyuprzyjmych i aroganckich.",
-   "start": 16,
+   "id": "szl-32",
+   "text": "Lokalne władze ostrzegają osoby zamieszkałe w okolicy zakładu, zalecając, by pozostać w domach, wyłączyć klimatyzację i nie pić wody z kranu.",
+   "start": 26,
+   "end": 31
+  },
+  {
+   "id": "szl-33",
+   "text": "Z późniejszych raportów wynikało, że do samolotu dotarła informacja o zagrożeniu bombowym, więc zawrócił do Afganistanu i zszedł do lądowania w Kandaharze.",
+   "start": 91,
+   "end": 95
+  },
+  {
+   "id": "szl-34",
+   "text": "USA Gymnastics i USOC majōm tyn sōm cyl - uczyniynie szportu gimnastycznego i inkszych tak bezpiecznym, jak to ino możliwe dlo szportowcōw, coby podōnżali za swojimi marzyniami w bezpiecznym, pozytywnym i zmocniōnym strzodowisku.",
+   "start": 78,
+   "end": 86
+  },
+  {
+   "id": "szl-35",
+   "text": "Wynik analizy wykresu bydzie ôpublikowany na publicznyj strōnie necowyj.",
+   "start": 22,
+   "end": 28
+  },
+  {
+   "id": "szl-36",
+   "text": "Prędkości standardu 802.11n są o wiele wyższe niż w poprzednich wersjach standardu, a poziom maksymalnej teoretycznej przepustowości wynosi 600 Mb/s.",
+   "start": 33,
+   "end": 38
+  },
+  {
+   "id": "szl-37",
+   "text": "Zastępca generalnego inspektora D K Arya rzekł: „Aresztowaliśmy pięciu ludzi, którzy zgwałcili Szwajcarkę, odzyskaliśmy jej komórkę oraz laptop”.",
+   "start": 78,
+   "end": 84
+  },
+  {
+   "id": "szl-38",
+   "text": "W Rzymie zainstalowano kilka dużych ekranów telewizyjnych, co umożliwiło ludziom oglądanie ceremonii.",
+   "start": 23,
+   "end": 28
+  },
+  {
+   "id": "szl-39",
+   "text": "Ring doszedł także do ugody w procesie z ADT Corporation, konkurencyjną firmą z sektora zabezpieczeń.",
+   "start": 13,
+   "end": 18
+  },
+  {
+   "id": "szl-40",
+   "text": "\"Jejich zachowanie termiczne niy ma tak sztabilne jak srogich grot na Ziymi, kere czynsto utrzimujōm doś stało tymperatura, ale je zgodliwe z tym, iże sōm to głymboke dziury w ziymi,\" pedzioł Glen Cushing z Zespołu Astrogeologije United States Geological Survey (USGS) jak tyż z Northern Arizona University z siedzibōm w Flagstaff w Arizonie.",
+   "start": 82,
+   "end": 89
+  },
+  {
+   "id": "szl-41",
+   "text": "To potwierdza, że niektóre dinozaury miały pióra, co jest popularną teorią, ale także dostarcza takich szczegółów, jak kolor i trójwymiarowy układ, czego nie można uzyskać ze skamielin.",
+   "start": 158,
+   "end": 163
+  },
+  {
+   "id": "szl-42",
+   "text": "Teoryjo ta godo, iże wiynkszość ciymnyj materyje naôbkoło galaktyki je w choćby halo i skłodo sie z mocy małych tajleczek.",
+   "start": 21,
+   "end": 31
+  },
+  {
+   "id": "szl-43",
+   "text": ". Wyuczyni twiyrdzōm, iże upierzynie ôd tego zwiyrzyńcia było kasztanowo-brōnotne na wiyrchu z bladōm abo karotynoidowōm farbōm pod spodkym.",
+   "start": 102,
+   "end": 105
+  },
+  {
+   "id": "szl-44",
+   "text": "Administratōr Commons Adam Cuerden wyraziōł swoja frustracyjo skirz wychrōniyń, kedy ôzprawioł z Wikinews w zeszłym miesiōncu.",
+   "start": 80,
+   "end": 84
+  },
+  {
+   "id": "szl-45",
+   "text": "Tak jak część ekspertów jest sceptyczny co do tego, czy cukrzycę da się wyleczyć; zauważa, że te ustalenia są bez znaczenia dla osób, którze już chorują na cukrzycę typu 1.",
+   "start": 124,
+   "end": 127
+  },
+  {
+   "id": "szl-46",
+   "text": "Podobnie jak niykere inksze eksperty, je sceptyczny co do tego, eli cukrzica idzie wyleczyć i doziyro, iże te ôdkrycia niy majōm znaczynio do ludzi, co już majōm cukrzica zorty 1.",
+   "start": 13,
+   "end": 20
+  },
+  {
+   "id": "szl-47",
+   "text": "W czasie wyborów w 1976 roku był doradcą Cartera w kwestiach polityki zagranicznej, później zajmował stanowisko doradcy ds. bezpieczeństwa narodowego w latach 1977–1981, przejmując pałeczkę od Henry'ego Kissingera.",
+   "start": 190,
+   "end": 192
+  },
+  {
+   "id": "szl-48",
+   "text": "Dr Ehud Ur, profesōr medycyny na Uniwerzytecie Dalhousie w Halifax we Nowy Szkocyji i szef wydziału klinicznego i naukowego Kanadyjskigo Stowarziszynio Diabetykōw ôstrzyg, iże podszukowania sōm jeszcze we wczasnym stadium.",
+   "start": 190,
+   "end": 193
+  },
+  {
+   "id": "szl-49",
+   "text": "Wczaśnij prezes Ring, Jamie Siminoff, skozoł, iże fyrma napoczła sie, kej jego zwōnek do dźwiyrzi niy bōł słyszalny z jego sklepu w garażu.",
+   "start": 102,
+   "end": 105
+  },
+  {
+   "id": "szl-50",
+   "text": "Satelity, co ôba ważyły bez 1000 funtōw i leciały kole 17500 mil na godzina, strzasły sie 491 mil nad Ziymiōm.",
+   "start": 50,
+   "end": 54
+  },
+  {
+   "id": "szl-51",
+   "text": "To potwierdza, że niektóre dinozaury miały pióra, co jest popularną teorią, ale także dostarcza takich szczegółów, jak kolor i trójwymiarowy układ, czego nie można uzyskać ze skamielin.",
+   "start": 18,
    "end": 26
   },
   {
-   "id": "szl-16",
-   "text": "Skuli religijnego znaczynio miasta, a w ôsobliwości mocy placōw w przestrzyństwie Starego Miasta, Jerozolima je jednym z głownych ôstrzodkōw turystycznych w Izraelu.",
-   "start": 157,
-   "end": 164
+   "id": "szl-52",
+   "text": "Dustin „Goldust” Runnels skōmyntowoł, co „Luna była tak samo szalōno jak jo… może nawet barzij… przaja jij i byda za niōm tynsknić… mōm nadzieja, co je w lepszym miyjscu”.",
+   "start": 88,
+   "end": 94
+  },
+  {
+   "id": "szl-53",
+   "text": "Według naukowców upierzenie tego zwierzęcia było kasztanowe na wierzchu, a pod spodem jasne lub w kolorze karotenu.",
+   "start": 92,
+   "end": 95
+  },
+  {
+   "id": "szl-54",
+   "text": "Dzielnica 9th Ward, gdzie woda sięgnęła poziomu 20 stóp podczas huraganu Katrina, jest teraz zalana po pas, ponieważ nie wytrzymał pobliski wał przeciwpowodziowy.",
+   "start": 20,
+   "end": 25
+  },
+  {
+   "id": "szl-55",
+   "text": "Po wtorkowym 25-minutowym spotkaniu w Kancelarii Premiera z Jackiem Laytonem, liderem Nowej Partii Demokratycznej (NDP), Premier Stephen Harper zgodził się przekazać rządową ustawę o ochronie powietrza do oceny przez zespół poselski przed jej drugim czytaniem.",
+   "start": 239,
+   "end": 242
+  },
+  {
+   "id": "szl-56",
+   "text": "Duvall, co je żyniaty i mo dwōjka majoryntnych dzieci, niy wywar srogszego wrażynio na Millerze, co ś nim ta historyjo była zwiōnzano.",
+   "start": 24,
+   "end": 26
+  },
+  {
+   "id": "szl-57",
+   "text": "USA Gymnastics i USOC majōm tyn sōm cyl - uczyniynie szportu gimnastycznego i inkszych tak bezpiecznym, jak to ino możliwe dlo szportowcōw, coby podōnżali za swojimi marzyniami w bezpiecznym, pozytywnym i zmocniōnym strzodowisku.",
+   "start": 28,
+   "end": 31
+  },
+  {
+   "id": "szl-58",
+   "text": "Korpus Inżynieryjny Stanów Zjednoczonych ustalił, że jeśli spadnie jeszcze 6 cali deszczu, uszkodzone wcześniej wały przeciwpowodziowe mogą zostać zerwane.",
+   "start": 135,
+   "end": 139
+  },
+  {
+   "id": "szl-59",
+   "text": "„Mamy teraz myszy w wieku 4 miesięcy, które miały cukrzycę, ale zostały z niej wyleczone” – dodał.",
+   "start": 38,
+   "end": 43
+  },
+  {
+   "id": "szl-60",
+   "text": "Dr Malar Balasubramanian, lat 29, został odnaleziony w Blue Ash w Ohio, na przedmieściach około 15 mil na północ od Cincinnati, gdzie leżał na ziemi obok drogi, w podkoszulku i bieliźnie, najwyraźniej pod mocnym wpływem leków.",
+   "start": 143,
+   "end": 148
+  },
+  {
+   "id": "szl-61",
+   "text": "Zgodzōmy sie z ôświadczyniym USOC, iże interesa ôd naszych szportowcōw i klubōw, a tyż jejich szportu, mogōm być lepij spiyrane bez kōntynuowanie z prawymi pōmianami w naszyj ôrganizacyji, a niy cofanie licyncyji.",
+   "start": 103,
+   "end": 108
+  },
+  {
+   "id": "szl-62",
+   "text": "Dr Malar Balasubramanian, lat 29, został odnaleziony w Blue Ash w Ohio, na przedmieściach około 15 mil na północ od Cincinnati, gdzie leżał na ziemi obok drogi, w podkoszulku i bieliźnie, najwyraźniej pod mocnym wpływem leków.",
+   "start": 90,
+   "end": 95
+  },
+  {
+   "id": "szl-63",
+   "text": "Dzielnica 9th Ward, gdzie woda sięgnęła poziomu 20 stóp podczas huraganu Katrina, jest teraz zalana po pas, ponieważ nie wytrzymał pobliski wał przeciwpowodziowy.",
+   "start": 108,
+   "end": 116
+  },
+  {
+   "id": "szl-64",
+   "text": "Ôstoł ôkradziōny ôd piratōw, napadniynty w Tybecie ôd ściykłego psa, uciyk przed małżyństwym w Nepalu i ôstoł heresztowany w Indyji.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "szl-65",
+   "text": "Baba Shyam zaserwowano 108 talerzy Chhappan Bhog (w hinduizmie, 56 różnych zdatnych do spożycia produktów, np. słodycze, owoce, orzechy, potrawy itd., które ofiarowuje się bóstwu).",
+   "start": 107,
+   "end": 109
+  },
+  {
+   "id": "szl-66",
+   "text": "Tak jak część ekspertów jest sceptyczny co do tego, czy cukrzycę da się wyleczyć; zauważa, że te ustalenia są bez znaczenia dla osób, którze już chorują na cukrzycę typu 1.",
+   "start": 24,
+   "end": 28
+  },
+  {
+   "id": "szl-67",
+   "text": "USA Gymnastics i USOC majōm tyn sōm cyl - uczyniynie szportu gimnastycznego i inkszych tak bezpiecznym, jak to ino możliwe dlo szportowcōw, coby podōnżali za swojimi marzyniami w bezpiecznym, pozytywnym i zmocniōnym strzodowisku.",
+   "start": 111,
+   "end": 114
+  },
+  {
+   "id": "szl-68",
+   "text": "Pani Kirchner obwieściła swój zamiar ubiegania się o fotel prezydencki w Teatro Argentino, tym samym miejscu, w którym w 2005 roku rozpoczęła kampanię w wyborach do Senatu jako członkini delegacji prowincji Buenos Aires.",
+   "start": 101,
+   "end": 108
+  },
+  {
+   "id": "szl-69",
+   "text": "Budowa piór wskazuje, że nie służyły do latania, ale do regulowania temperatury albo na pokaz. W opinii naukowców jest to upierzenie dorosłego osobnika, a nie pisklaka, mimo że ogon należał do młodego dinozaura.",
+   "start": 80,
+   "end": 84
+  },
+  {
+   "id": "szl-70",
+   "text": "Pedzioł, że zbudowoł zwōnek WiFi do dźwiyrzi.",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": "szl-71",
+   "text": "Według naukowców upierzenie tego zwierzęcia było kasztanowe na wierzchu, a pod spodem jasne lub w kolorze karotenu.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "id": "szl-72",
+   "text": "Jamie Siminoff, będący dyrektorem generalnym Ring, wcześniej zwrócił uwagę, że firma rozpoczęła działalność, gdy jego dzwonek u drzwi nie był słyszalny ze sklepu w warsztacie.",
+   "start": 109,
+   "end": 112
+  },
+  {
+   "id": "szl-73",
+   "text": "Zgodzōmy sie z ôświadczyniym USOC, iże interesa ôd naszych szportowcōw i klubōw, a tyż jejich szportu, mogōm być lepij spiyrane bez kōntynuowanie z prawymi pōmianami w naszyj ôrganizacyji, a niy cofanie licyncyji.",
+   "start": 48,
+   "end": 50
+  },
+  {
+   "id": "szl-74",
+   "text": "W pyńdziałek Sara Danius, stało sekretarka Kōmitetu Noblowskigo dlo literatury w Akadymiji Szwedzkij, publicznie roznajmiyła w czasie audycyje radyjowyj w Sveriges Radio we Szwecyji, iże kōmitet, kej niy mōg poinformować Boba Dylana bezpostrzednio ô wygranyj Nadgrodzie Nobla 2016 w dōmynie literatury, zrezygnowoł z wysiyłkōw, coby dotrzeć dō niego.",
+   "start": 196,
+   "end": 199
+  },
+  {
+   "id": "szl-75",
+   "text": "\"Mōmy teroz 4-miesiynczne myszy, co niy majōm cukrzice, a wczaśnij były cukrzikami\" - przidoł.",
+   "start": 36,
+   "end": 39
+  },
+  {
+   "id": "szl-76",
+   "text": "Uczyni padajōm, że eksplozyjo skuli strzaśniyńcio była ôgrōmno.",
+   "start": 30,
+   "end": 35
+  },
+  {
+   "id": "szl-77",
+   "text": "Jednak po stracie bramki kapitana Indie zaliczyły tylko 36 biegów, tracąc 7 bramek do zakończenia inningsu.",
+   "start": 50,
+   "end": 55
+  },
+  {
+   "id": "szl-78",
+   "text": "W roztōmajtych placach w Rzimie zainstalowano pora srogich ekranōw telewizyjnych, coby ludzie mogli ôglōndać cerymōnijo.",
+   "start": 46,
+   "end": 50
+  },
+  {
+   "id": "szl-79",
+   "text": "Ale po stracie hauptmana Indyje zrobiyły ino 36 lotań przi stracyniu 7 fōrtek do kōńca inningōw.",
+   "start": 54,
+   "end": 58
+  },
+  {
+   "id": "szl-80",
+   "text": "W oświadczeniu stwierdzono, że Turcja przejęłaby również nadzór nad pojmanymi bojownikami ISIS, którym państwa europejskie odmówiły repatriacji.",
+   "start": 49,
+   "end": 56
+  },
+  {
+   "id": "szl-81",
+   "text": "Profesōr Pamela Ferguson z University of Dundee godo, co „dziynnikorze wydajōm sie iść po ciynkij lyniji, jeźli publikujōm zdjyńcia podyjrzanych itp.”.",
+   "start": 106,
+   "end": 111
+  },
+  {
+   "id": "szl-82",
+   "text": "Istnieje jedna eksperymentalna szczepionka, która wydaje się być w stanie obniżyć śmiertelność z powodu zakażenia wirusem Ebola, jednak do tej pory nie wykazano jednoznacznie, aby jakiekolwiek leki nadawały się do leczenia trwającej infekcji.",
+   "start": 44,
+   "end": 49
+  },
+  {
+   "id": "szl-83",
+   "text": "Pōniywoż piōra ôd dinozaurōw niy majōm dobrze rozwiniyntego wału zwanego rachis, ale majōm inksze cechy piōr - prōmiynie - badocze wywnioskowali, iże rachis bōł prowdopodobnie niyskorniyjszōm etapōm ewolucyje aniżeli te inksze cechy.",
+   "start": 0,
+   "end": 8
+  },
+  {
+   "id": "szl-84",
+   "text": "Toalety znane były również w starożytnym Egipcie, Persji i Chinach. W cywilizacji rzymskiej toalety przynależały czasem do publicznych łaźni, w których mężczyźni i kobiety przebywali wspólnie.",
+   "start": 144,
+   "end": 151
+  },
+  {
+   "id": "szl-85",
+   "text": "Danius powiedziała: „Teraz nic nie robimy. Zadzwoniłam do jego najbliższego współpracownika, wysłałam mu e-maile i otrzymałam bardzo miłe odpowiedzi. Na razie to z pewnością wystarczy”.",
+   "start": 126,
+   "end": 132
+  },
+  {
+   "id": "szl-86",
+   "text": "Dr Ehud Ur, będący profesorem medycyny na Uniwersytecie Dalhousie w Halifaxie w Nowej Szkocji oraz przewodniczącym oddziału klinicznego i naukowego Kanadyjskiego Stowarzyszenia Cukrzycy, przestrzegł, iż badania nadal dopiero się zaczynają.",
+   "start": 94,
+   "end": 98
+  },
+  {
+   "id": "szl-87",
+   "text": "Ring załatwiōł tyż sprawa gyrichtowo z kōnkuryncyjnōm fyrmōm ôchrōniarskōm, ADT Corporation.",
+   "start": 15,
+   "end": 18
+  },
+  {
+   "id": "szl-88",
+   "text": "\"Mōmy teroz 4-miesiynczne myszy, co niy majōm cukrzice, a wczaśnij były cukrzikami\" - przidoł.",
+   "start": 40,
+   "end": 45
+  },
+  {
+   "id": "szl-89",
+   "text": "Jego tysiyncznōm brifmarkōm bōł szumny \"Wielke czyny krōlōw szwedzkich\" autorstwa Davida Klöckera Ehrenstrahla z 2000 roku, kery ôstoł wpisany do Ksiyngi Rekordōw Guinnessa.",
+   "start": 124,
+   "end": 128
+  },
+  {
+   "id": "szl-90",
+   "text": "Policja twierdzi, że kierowca pojazdu, który potrącił fotografa, raczej nie usłyszy zarzutów.",
+   "start": 39,
+   "end": 44
   }
  ]
 }

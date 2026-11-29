@@ -125,9 +125,9 @@ textarea {
   <section class="card" id="s-task" hidden>
     <div class="meta"><span id="count"></span><span id="answered"></span></div>
     <div class="bar"><i id="bar"></i></div>
-    <p class="lonewrap" id="lonewrap" hidden><span class="lone" id="lone"></span></p>
+    <p class="lonewrap" id="lonewrap" hidden><span class="lone" id="lone" dir="auto"></span></p>
     <div class="row exrow" id="exrow" hidden><button type="button" class="btn" id="exbtn">Show an example sentence</button></div>
-    <p class="sentence" id="sentence"></p>
+    <p class="sentence" id="sentence" dir="auto"></p>
     <p class="question" id="question"></p>
     <div class="answers" id="answers"></div>
     <div class="nav">
@@ -246,7 +246,7 @@ textarea {
       });
     });
     ANSWERS = [
-      { key: "R", label: R + " only", hint: "You would not expect it in standard " + D },
+      { key: "R", label: R + " only", hint: "You would not expect it in " + (/^standard\b/i.test(D) ? "" : "standard ") + D },
       { key: "D", label: D + " only", hint: "You would not expect it in " + R + " writing" },
       { key: "B", label: "Normal in both", hint: "Same word, same spelling" },
       { key: "N", label: "Neither", hint: "A name, a foreign word, or not a word of either" },

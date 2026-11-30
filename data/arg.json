@@ -1,0 +1,551 @@
+{
+ "pair": "arg",
+ "r_name": "Aragonese",
+ "d_name": "Spanish",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Aragonese is written in several spellings. Think of Aragonese as it is usually written today; small spelling differences do not matter.",
+ "items": [
+  {
+   "id": "arg-01",
+   "text": "Hu incentivó a los estaus en vías de desenrollo a «evitar lo tradicional camín de contaminar primero y fer limpieza dimpués».",
+   "start": 103,
+   "end": 106
+  },
+  {
+   "id": "arg-02",
+   "text": "El Teatro Argentino fue el lugar donde la señora Kirchner anunció su intención de candidatearse como presidenta; este es el mismo sitio donde inició su campaña para el senado en el año 2005, en representación de la provincia de Buenos Aires.",
+   "start": 33,
+   "end": 38
+  },
+  {
+   "id": "arg-03",
+   "text": "Dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado, denominado raquis, pero sí presenta otros rasgos de las plumas (cerdas y bárbulas), los investigadores llegaron a la conclusión de que es probable que el raquis sea el resultado de un desarrollo evolutivo posterior de estas otras características.",
+   "start": 298,
+   "end": 303
+  },
+  {
+   "id": "arg-04",
+   "text": "Según los especialistas, este animal tiene un plumaje de color castaño en la zona superior y una tonalidad pálida o carotenoide en la parte de abajo.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "arg-05",
+   "text": "Le dio la bienvenida el vice primer ministro de Singapur, Wong Kan Seng, y debatió asuntos comerciales y de terrorismo con jefe de estado, Lee Hsien Loong.",
+   "start": 131,
+   "end": 137
+  },
+  {
+   "id": "arg-06",
+   "text": "Turquía asumiría, amás, la vichilancia d'os militants de l'ISIS capturaus, a qui las nacions europeas, seguntes lo comunicau, han refusau la repatriación.",
+   "start": 18,
+   "end": 22
+  },
+  {
+   "id": "arg-07",
+   "text": "En muchas otras ciudades italianas, así como en todo el mundo, en particular en Polonia, se llevaron a cabo montajes parecidos que vieron muchísimas personas.",
+   "start": 48,
+   "end": 52
+  },
+  {
+   "id": "arg-08",
+   "text": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+   "start": 56,
+   "end": 59
+  },
+  {
+   "id": "arg-09",
+   "text": "Siminoff declaró que las ventas se dispararon luego de su aparición en un episodio de Shark Tank en el año 2013, en el que el panel del programa televisivo se negó a financiar la puesta en marcha de la compañía.",
+   "start": 103,
+   "end": 106
+  },
+  {
+   "id": "arg-10",
+   "text": "Lo luns, Sara Danius, secretaria permanent d'o Comité d'o Nobel de Literatura de l'Academia Sueca, anunció publicament en Suecia, en un programa radiofonico de Sveriges Radio, que lo comité, en no poder contactar dreitament con Bob Dylan pa comunicar-le lo premio en Literatura 2016, heba abandonau los suyos esfuerzos per comunicar-se con él.",
+   "start": 284,
+   "end": 288
+  },
+  {
+   "id": "arg-11",
+   "text": "Danius declaró: «Agora mesmo no somos fendo cosa. He gritau y ninviau correus electronicos a lo suyo asistent mas cercano y he recibiu contestacions muito amables. Per agora, ixo ye prou».",
+   "start": 175,
+   "end": 178
+  },
+  {
+   "id": "arg-12",
+   "text": "Además, tuvo participación en al grabado de billetes para muchos estados, siendo los ejemplos más recientes de su labor los retratos del primer ministro visibles en el anverso de los nuevos billetes de 5 y 100 dólares canadienses.",
+   "start": 58,
+   "end": 64
+  },
+  {
+   "id": "arg-13",
+   "text": "Dos cancions d'a cinta estioron nominadas a millor canción orichinal: Audición (Los fatos que soneyan) y Ciudat d'estrelas. Lo estudio Lionsgate estió nominau 26 vegadas, superando a cualsequier atro estudio.",
+   "start": 183,
+   "end": 194
+  },
+  {
+   "id": "arg-14",
+   "text": "Dos cancions d'a cinta estioron nominadas a millor canción orichinal: Audición (Los fatos que soneyan) y Ciudat d'estrelas. Lo estudio Lionsgate estió nominau 26 vegadas, superando a cualsequier atro estudio.",
+   "start": 105,
+   "end": 111
+  },
+  {
+   "id": "arg-15",
+   "text": "Ring tamién alcanzó un acuerdo chudicial en o pleito con a empresa de seguranza d'a competencia, ADT Corporation.",
+   "start": 5,
+   "end": 11
+  },
+  {
+   "id": "arg-16",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 97,
+   "end": 102
+  },
+  {
+   "id": "arg-17",
+   "text": "Seguntes estimacions feitas per lo Cuerpo d'Enchenyers d'os Estaus Unius, dica 6 pulgadas de pluya podrían filtrar-se per los diques danyaus previament.",
+   "start": 74,
+   "end": 78
+  },
+  {
+   "id": "arg-18",
+   "text": "Igual como atros especialistas, ye esceptico sobre si la diabetis tiene cura y sinyala que estes descubrimientos no son relevants pa personas que ya tienen diabetis de tipo 1.",
+   "start": 32,
+   "end": 34
+  },
+  {
+   "id": "arg-19",
+   "text": "La estructura que presenta el plumaje sugiere que su función no estaba relacionada con el vuelo, sino que las usaban para regular la temperatura o como indicador de la misma. Los investigadores sostienen que, aunque se trata de la cola de un dinosaurio joven, la muestra analizada presenta rasgos del plumaje de un adulto y no de un polluelo.",
+   "start": 209,
+   "end": 215
+  },
+  {
+   "id": "arg-20",
+   "text": "Duvall, que está casado y tiene dos hijos adultos, no causó una buena impresión a Miller, que fue a quien le relató la historia.",
+   "start": 12,
+   "end": 16
+  },
+  {
+   "id": "arg-21",
+   "text": "En os anyos 60, Brzezinski treballó pa John F. Kennedy en o puesto d'asesor y, posteriorment, pa lo gubierno de Lyndon B. Johnson.",
+   "start": 3,
+   "end": 5
+  },
+  {
+   "id": "arg-22",
+   "text": "En demandar-le un comentario, Miller dició: «Mike fabla muito mientres l'audiencia… Yera aprestando-me, asinas que en verdat no podié ascuitar lo que deciba».",
+   "start": 62,
+   "end": 70
+  },
+  {
+   "id": "arg-23",
+   "text": "Ring también llegó a un acuerdo en el litigio con la compañía de seguridad de la competencia, ADT Corporation.",
+   "start": 5,
+   "end": 12
+  },
+  {
+   "id": "arg-24",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 34,
+   "end": 36
+  },
+  {
+   "id": "arg-25",
+   "text": "En os anyos 60, Brzezinski treballó pa John F. Kennedy en o puesto d'asesor y, posteriorment, pa lo gubierno de Lyndon B. Johnson.",
+   "start": 6,
+   "end": 11
+  },
+  {
+   "id": "arg-26",
+   "text": "La investigación encara se troba en a suya etapa inicial, seguntes ha advertiu lo Dr. Ehud Ur, docent en o grau de medicina d'a Universidat de Dalhousie, en Halifax, Nueva Escocia, y director d'a división clinica y cientifica de l'Asociación Canadiense de Diabetis.",
+   "start": 38,
+   "end": 42
+  },
+  {
+   "id": "arg-27",
+   "text": "Gosling y Stone fueron nominados como Mejor Actor y Mejor Actriz, respectivamente.",
+   "start": 16,
+   "end": 22
+  },
+  {
+   "id": "arg-28",
+   "text": "Advierte que dengún no puede garantizar que bella acción iraquí en este punto aconseguirá aturar la luita sectaria, la creixent violencia u una deriva enta lo caos.",
+   "start": 151,
+   "end": 155
+  },
+  {
+   "id": "arg-29",
+   "text": "Además de confirmar que al menos algunos dinosaurios eran plumíferos, una teoría ya generalizada, también ofrece datos específicos que los fósiles por lo general no ofrecen, como su color y su estructura tridimensional.",
+   "start": 154,
+   "end": 161
+  },
+  {
+   "id": "arg-30",
+   "text": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+   "start": 288,
+   "end": 293
+  },
+  {
+   "id": "arg-31",
+   "text": "USA Gymnastics respalda a una investigación independiente que puede esclarecer de qué modo el abuso de la proporción que los sobrevivientes de Larry Nassa describieron con tanto coraje pudo haber pasado sin ser visto por tanto tiempo y acepta cualquier cambio necesario y adecuado.",
+   "start": 243,
+   "end": 252
+  },
+  {
+   "id": "arg-32",
+   "text": "USA Gymnastics respalda la nota del Comité Olímpico de los Estados Unidos y reconoce que resulta imperioso que la familia olímpica fomente un entorno seguro para todos nuestros deportistas.",
+   "start": 162,
+   "end": 167
+  },
+  {
+   "id": "arg-33",
+   "text": "Danius declaró: «Agora mesmo no somos fendo cosa. He gritau y ninviau correus electronicos a lo suyo asistent mas cercano y he recibiu contestacions muito amables. Per agora, ixo ye prou».",
+   "start": 23,
+   "end": 28
+  },
+  {
+   "id": "arg-34",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 142,
+   "end": 149
+  },
+  {
+   "id": "arg-35",
+   "text": "Las velocidades del estándar 802.11n son mucho más altas que las alcanzadas por los que lo precedieron, con un rendimiento teórico máximo de 600 Mbps.",
+   "start": 41,
+   "end": 46
+  },
+  {
+   "id": "arg-36",
+   "text": "Hu incentivó a los estados en vías de desarrollo a «no volver al tradicional camino de contaminar primero y hacer limpieza después».",
+   "start": 108,
+   "end": 113
+  },
+  {
+   "id": "arg-37",
+   "text": "Al igual que otros especialistas, es escéptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1.",
+   "start": 13,
+   "end": 18
+  },
+  {
+   "id": "arg-38",
+   "text": "Como lo plumache d'os dinosauros no tien un eixe bien desenrollau, denominau raquis, pero sí tien atros treitos d'as plumas (barbas y barbulas), los investigadors concluyen que ye probable que lo raquis sía lo resultau d'un desenrollo evolutivo posterior a estas atras caracteristicas.",
+   "start": 263,
+   "end": 268
+  },
+  {
+   "id": "arg-39",
+   "text": "Fueron dos las nominadas a mejor canción original: Audición (Los tontos que sueñan) y Ciudad de estrellas. El estudio Lionsgate fue nominado 26 veces, superando a cualquier otro estudio.",
+   "start": 86,
+   "end": 92
+  },
+  {
+   "id": "arg-40",
+   "text": "Asesoró a Carter en materia de politica exterior en as eleccions de 1976. Posteriorment, treballó como asesor de seguranza nacional (ASN) entre 1977 y 1981, dimpués d'Henry Kissinger.",
+   "start": 52,
+   "end": 54
+  },
+  {
+   "id": "arg-41",
+   "text": "El lunes, Sara Danius, secretaria permanente del Comité por el Nobel de Literatura de la Academia Sueca, declaró públicamente en un programa radiofónico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comité había abandonado sus esfuerzos por comunicarse con él.",
+   "start": 305,
+   "end": 308
+  },
+  {
+   "id": "arg-42",
+   "text": "Siminoff ha dito que las ventas se disparoron dimpués d'a suya aparición en un episodio de Shark Tank en 2013, an que la dirección d'o programa refusó financiar la empresa emerchent.",
+   "start": 46,
+   "end": 53
+  },
+  {
+   "id": "arg-43",
+   "text": "Seguntes los especialistas, este animal tien un plumache de color marrón castanya en o cobalto y una tonalidat clara u carotenoide en o cobaixo.",
+   "start": 40,
+   "end": 44
+  },
+  {
+   "id": "arg-44",
+   "text": "Además de confirmar que al menos algunos dinosaurios eran plumíferos, una teoría ya generalizada, también ofrece datos específicos que los fósiles por lo general no ofrecen, como su color y su estructura tridimensional.",
+   "start": 33,
+   "end": 40
+  },
+  {
+   "id": "arg-45",
+   "text": "Durante los años 60, Brzezinski trabajó para John F. Kennedy en el puesto de asesor y, posteriormente, para el gobierno de Lyndon B. Johnson.",
+   "start": 12,
+   "end": 16
+  },
+  {
+   "id": "arg-46",
+   "text": "Encara que ha estau un treballo mas que mas teorico, lo programa se redactó con a finalidat de simular las observacions feitas d'a galaxia de Sachitario.",
+   "start": 14,
+   "end": 19
+  },
+  {
+   "id": "arg-47",
+   "text": "Antes, lo director executivo de Ring, Jamie Siminoff, heba dito que la empresa s'heba iniciau cuan lo timbre suyo no se sentiba dende la suya botiga ta lo garache.",
+   "start": 128,
+   "end": 133
+  },
+  {
+   "id": "arg-48",
+   "text": "Según estimaciones realizadas por el Cuerpo de Ingenieros de los Estados Unidos, hasta 6 pulgadas de lluvia podrían filtrarse por los diques anteriormente dañados.",
+   "start": 81,
+   "end": 86
+  },
+  {
+   "id": "arg-49",
+   "text": "Amás, participó en o gravau de billez pa muitos estaus, estando los eixemplos mas recients d'a suya fayena los retratos d'o primer ministro visibles en l'anverso d'os nuevos billez de 5 y 100 dólars canadienses.",
+   "start": 41,
+   "end": 47
+  },
+  {
+   "id": "arg-50",
+   "text": "Hu incentivó a los estados en vías de desarrollo a «no volver al tradicional camino de contaminar primero y hacer limpieza después».",
+   "start": 123,
+   "end": 130
+  },
+  {
+   "id": "arg-51",
+   "text": "Amás de confirmar que a lo menos cualques dinosauros yeran plumifers, una teoría ya cheneralizada, tamién ofreixe datos especificos que los fósils per un regular no ofreixen, como la suya color y la suya estructura tridimensional.",
+   "start": 33,
+   "end": 41
+  },
+  {
+   "id": "arg-52",
+   "text": "En l'asayo PALM, la función de Zmapp estió de control, ye dicir, que los cientificos l'emplegoron como base y acomparoron con él los atros tres tratamientos.",
+   "start": 37,
+   "end": 42
+  },
+  {
+   "id": "arg-53",
+   "text": "Antes, lo director executivo de Ring, Jamie Siminoff, heba dito que la empresa s'heba iniciau cuan lo timbre suyo no se sentiba dende la suya botiga ta lo garache.",
+   "start": 149,
+   "end": 151
+  },
+  {
+   "id": "arg-54",
+   "text": "El epicentro del sismo se localizó cerca de 20 km (15 mi) al nornoreste de Dillon y a casi 65 km (40 mi) al sur de Butte.",
+   "start": 86,
+   "end": 90
+  },
+  {
+   "id": "arg-55",
+   "text": "Lo luns, Sara Danius, secretaria permanent d'o Comité d'o Nobel de Literatura de l'Academia Sueca, anunció publicament en Suecia, en un programa radiofonico de Sveriges Radio, que lo comité, en no poder contactar dreitament con Bob Dylan pa comunicar-le lo premio en Literatura 2016, heba abandonau los suyos esfuerzos per comunicar-se con él.",
+   "start": 319,
+   "end": 322
+  },
+  {
+   "id": "arg-56",
+   "text": "Esto permitirá a los jugadores controlar las acciones y los movimientos en los videojuegos, a través del movimiento del dispositivo por el aire.",
+   "start": 94,
+   "end": 100
+  },
+  {
+   "id": "arg-57",
+   "text": "Gosling y Stone fueron nominados como Mejor Actor y Mejor Actriz, respectivamente.",
+   "start": 38,
+   "end": 43
+  },
+  {
+   "id": "arg-58",
+   "text": "Los expertos arriboron a la conclusión de que las materias foscas s'afectan entre ellas d'a mesma manera que lo fa la materia regular.",
+   "start": 112,
+   "end": 114
+  },
+  {
+   "id": "arg-59",
+   "text": "Manimenos, lo primer ministro John Howard afirmó que lo solo obchectivo d'a lei estió protecher las instalacions de l'hespital d'a degradación per parte d'o gubierno de Tasmania, atorgando 45 millons mas de dólars australianos.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "id": "arg-60",
+   "text": "Danius declaró: «Actualmente no estamos haciendo nada. Llamé y envié correos electrónicos a su asistente más cercano y recibí contestaciones muy cordiales. Por el momento, eso es sin dudas suficiente».",
+   "start": 141,
+   "end": 144
+  },
+  {
+   "id": "arg-61",
+   "text": "Lo luns, Sara Danius, secretaria permanent d'o Comité d'o Nobel de Literatura de l'Academia Sueca, anunció publicament en Suecia, en un programa radiofonico de Sveriges Radio, que lo comité, en no poder contactar dreitament con Bob Dylan pa comunicar-le lo premio en Literatura 2016, heba abandonau los suyos esfuerzos per comunicar-se con él.",
+   "start": 303,
+   "end": 308
+  },
+  {
+   "id": "arg-62",
+   "text": "La calidad y el nivel de detalle de su labor son tan reconocidos que se ha vuelto uno de los pocos «nombres familiares» entre los filatelistas. Hay personas que se especializan en recopilar su obra.",
+   "start": 144,
+   "end": 147
+  },
+  {
+   "id": "arg-63",
+   "text": "Encara que s'amostroron enrobinadas cuentra las suyas chirmanas d'o sud, Sudáfrica amilloró a mesura que abanzó lo torneyo.",
+   "start": 68,
+   "end": 71
+  },
+  {
+   "id": "arg-64",
+   "text": "Debido al desborde del dique que está cerca del Noveno Distrito, el agua llega hasta la cintura actualmente en ese lugar, que ya había sufrido inundaciones de hasta 20 pies a causa del huracán Katrina.",
+   "start": 68,
+   "end": 72
+  },
+  {
+   "id": "arg-65",
+   "text": "No obstante, el conductor sufrió lesiones graves en su cabeza.",
+   "start": 3,
+   "end": 11
+  },
+  {
+   "id": "arg-66",
+   "text": "Robin Uthappa obtenió la mayor puntuación en dentradas: 70 corridas con nomás 41 bolas, conectando 11 cuatres y 2 seises.",
+   "start": 72,
+   "end": 77
+  },
+  {
+   "id": "arg-67",
+   "text": "Fueron dos las nominadas a mejor canción original: Audición (Los tontos que sueñan) y Ciudad de estrellas. El estudio Lionsgate fue nominado 26 veces, superando a cualquier otro estudio.",
+   "start": 173,
+   "end": 177
+  },
+  {
+   "id": "arg-68",
+   "text": "Con anterioridad, el director ejecutivo de Ring, Jamie Siminoff, mencionó que la compañía había iniciado a raíz de que el timbre de su entrada no podía oírse desde la tienda que tenía montada en su garaje.",
+   "start": 158,
+   "end": 163
+  },
+  {
+   "id": "arg-69",
+   "text": "A menor numero de Rossby, menor ye l'actividat d'a estrela en relación con as suyas inversions magneticas.",
+   "start": 78,
+   "end": 83
+  },
+  {
+   "id": "arg-70",
+   "text": "Durante los años 60, Brzezinski trabajó para John F. Kennedy en el puesto de asesor y, posteriormente, para el gobierno de Lyndon B. Johnson.",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": "arg-71",
+   "text": "Danius declaró: «Agora mesmo no somos fendo cosa. He gritau y ninviau correus electronicos a lo suyo asistent mas cercano y he recibiu contestacions muito amables. Per agora, ixo ye prou».",
+   "start": 149,
+   "end": 154
+  },
+  {
+   "id": "arg-72",
+   "text": "Igual como atros especialistas, ye esceptico sobre si la diabetis tiene cura y sinyala que estes descubrimientos no son relevants pa personas que ya tienen diabetis de tipo 1.",
+   "start": 11,
+   "end": 16
+  },
+  {
+   "id": "arg-73",
+   "text": "La calidat y lo nivel de detalle d'a suya fayena son tan reconoixius que s'ha convertiu en un d'os pocos «nombres familiars» entre los filatelistas. I hai personas que s'especializan en recopilar la suya obra.",
+   "start": 151,
+   "end": 154
+  },
+  {
+   "id": "arg-74",
+   "text": "Al día de hoy no se ha demostrado a ciencia cierta que algún fármaco sea adecuado para tratar la infección existente causada por ébola, aun cuando existe una vacuna experimental que pareciera ser capaz de disminuir la mortalidad causada por esa enfermedad.",
+   "start": 136,
+   "end": 139
+  },
+  {
+   "id": "arg-75",
+   "text": "Turquía asumiría, además, la vigilancia de los militantes del ISIS que fueron capturados, a quienes las naciones europeas, conforme indica el comunicado, les denegó su repatriación.",
+   "start": 18,
+   "end": 24
+  },
+  {
+   "id": "arg-76",
+   "text": "Hacia fines del año 2017, Siminoff hizo una aparición en el canal de compras televisadas QVC.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "arg-77",
+   "text": "L'obchectivo d'a USA Gymnastics y la USOC ye lo mesmo: aconseguir que la chimnasia y atros esportes sían tan seguros como sía posible pa que los atletas aconsigan los suyos suenios en un entorno protechiu, positivo y potenciau.",
+   "start": 122,
+   "end": 125
+  },
+  {
+   "id": "arg-78",
+   "text": "De acuerdo a los informes, estaba en sus veintes. Bieber manifestó en un comunicado: «[si bien] no estuve presente ni directamente involucrado en este terrible accidente, mis pensamientos y plegarias están con los familiares de la víctima».",
+   "start": 200,
+   "end": 205
+  },
+  {
+   "id": "arg-79",
+   "text": "Siminoff ha dito que las ventas se disparoron dimpués d'a suya aparición en un episodio de Shark Tank en 2013, an que la dirección d'o programa refusó financiar la empresa emerchent.",
+   "start": 111,
+   "end": 113
+  },
+  {
+   "id": "arg-80",
+   "text": "La investigación encara se troba en a suya etapa inicial, seguntes ha advertiu lo Dr. Ehud Ur, docent en o grau de medicina d'a Universidat de Dalhousie, en Halifax, Nueva Escocia, y director d'a división clinica y cientifica de l'Asociación Canadiense de Diabetis.",
+   "start": 17,
+   "end": 23
+  },
+  {
+   "id": "arg-81",
+   "text": "En primeras, Zmapp, un cóctel d'anticuerpos, tenió un prometedor resultau de campo, pero los estudios formals contrimostroron que yera menos beneficioso d'o que s'esperaba pa privar la muerte.",
+   "start": 130,
+   "end": 134
+  },
+  {
+   "id": "arg-82",
+   "text": "La investigación encara se troba en a suya etapa inicial, seguntes ha advertiu lo Dr. Ehud Ur, docent en o grau de medicina d'a Universidat de Dalhousie, en Halifax, Nueva Escocia, y director d'a división clinica y cientifica de l'Asociación Canadiense de Diabetis.",
+   "start": 58,
+   "end": 66
+  },
+  {
+   "id": "arg-83",
+   "text": "Al día de hoy no se ha demostrado a ciencia cierta que algún fármaco sea adecuado para tratar la infección existente causada por ébola, aun cuando existe una vacuna experimental que pareciera ser capaz de disminuir la mortalidad causada por esa enfermedad.",
+   "start": 140,
+   "end": 146
+  },
+  {
+   "id": "arg-84",
+   "text": "Antes, lo director executivo de Ring, Jamie Siminoff, heba dito que la empresa s'heba iniciau cuan lo timbre suyo no se sentiba dende la suya botiga ta lo garache.",
+   "start": 94,
+   "end": 98
+  },
+  {
+   "id": "arg-85",
+   "text": "Las apreciacions d'os expertos indican que, tot y que se trata d'a coda d'un dinosauro de curta edat, la muestra amuestra lo plumache d'un adulto mas que no lo d'un pollet.",
+   "start": 44,
+   "end": 47
+  },
+  {
+   "id": "arg-86",
+   "text": "Turquía asumiría, amás, la vichilancia d'os militants de l'ISIS capturaus, a qui las nacions europeas, seguntes lo comunicau, han refusau la repatriación.",
+   "start": 77,
+   "end": 80
+  },
+  {
+   "id": "arg-87",
+   "text": "La cuestión que orichinó lo debat estió la controversia alredol d'o presupuesto destinau a l'aduya y reconstrucción posteriors a l'huracán Katrina, una mesura que cualques conservadors fiscals etiquetoron en tono de chanza como l'«Alcuerdo de Nueva Orleans de Bush».",
+   "start": 56,
+   "end": 63
+  },
+  {
+   "id": "arg-88",
+   "text": "Esto hará posible su compatibilidad con versiones anteriores de 802.11a, 802.11b y 802.11g; ello en la medida en que la estación base tenga radios duales.",
+   "start": 92,
+   "end": 96
+  },
+  {
+   "id": "arg-89",
+   "text": "Varios habitantes de Biskek culparon a los manifestantes del sur por el desenfreno.",
+   "start": 61,
+   "end": 64
+  },
+  {
+   "id": "arg-90",
+   "text": "USA Gymnastics refirma la nota d'o Comité Olimpico d'os Estaus Unius y reconoixe que resulta necesario que la familia olimpica fomente un entorno seguro pa toz los nuestros esportistas.",
+   "start": 156,
+   "end": 159
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "pair": "srd",
+ "r_name": "Sardinian",
+ "d_name": "Italian",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Sardinian is written in several varieties and spellings (for example Logudorese, Campidanese, or the common standard LSC). Count a word as Sardinian if it is normal in any of them; small spelling differences do not matter.",
+ "items": [
+  {
+   "id": "srd-01",
+   "text": "Se da un lato sembra che ci sia un vaccino sperimentale in grado di ridurre la mortalità da Ebola, dall'altro non è stato trovato ancora nessun farmaco che si sia chiaramente dimostrato adatto al trattamento dell'infezione esistente.",
+   "start": 28,
+   "end": 31
+  },
+  {
+   "id": "srd-02",
+   "text": "Nello studio PALM, ZMapp è stato usato come mezzo di controllo, ovvero gli scienziati lo hanno impiegato come riferimento e messo a confronto con le altre tre terapie.",
+   "start": 71,
+   "end": 74
+  },
+  {
+   "id": "srd-03",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 37,
+   "end": 41
+  },
+  {
+   "id": "srd-04",
+   "text": "Danius ha dischiarato: \"Ora come ora non stiamo facendo niente. Ho telefonato e inviato e-mail al suo più stretto collaboratore, che mi ha risposto in modo molto gentile. Per il momento, basta e avanza\".",
+   "start": 156,
+   "end": 161
+  },
+  {
+   "id": "srd-05",
+   "text": "Siminoff ha dichiarato che le vendite sono incrementate dopo la sua comparsa nel 2013 in un episodio di Shark Tank, in cui la giuria del programma si è rifiutata di finanziare la startup.",
+   "start": 119,
+   "end": 122
+  },
+  {
+   "id": "srd-06",
+   "text": "At agiuntu chi “no lis diant dèpere pedire, de cada manera, de respetare òbligos chi propassant s’istadu de isvilupu, responsabilidade e capatzidades issoro.”",
+   "start": 47,
+   "end": 51
+  },
+  {
+   "id": "srd-07",
+   "text": "Gosling e Stone ant retzidu nóminas pro s’Atore e s’Atora mezus.",
+   "start": 16,
+   "end": 19
+  },
+  {
+   "id": "srd-08",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 62,
+   "end": 64
+  },
+  {
+   "id": "srd-09",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 113,
+   "end": 117
+  },
+  {
+   "id": "srd-10",
+   "text": "Usa Gymnastics suportat sa lìtera de su Comitadu Olìmpicu de sos Istados Unidos e cunfirmat su bisòngiu assolutu de sa famìglia olìmpica de promòvere un’ambiente seguru pro totu sos atletas nostros.",
+   "start": 173,
+   "end": 177
+  },
+  {
+   "id": "srd-11",
+   "text": "Comente cunsighèntzia, sos artistas pipant cànnabis in su palcu, e fintzas su teatru incoràgiat a su pùblicu a s’unire.",
+   "start": 67,
+   "end": 74
+  },
+  {
+   "id": "srd-12",
+   "text": "Prus bassu est su nùmeru de Rossby, prus pagu ativa est s’istedda rispetu a sas furriadas magnèticas.",
+   "start": 41,
+   "end": 45
+  },
+  {
+   "id": "srd-13",
+   "text": "Sa sennora Kirchner at annuntziadu sa boluntade sua de si candidare a presidenta in su Teatru de Argentina, su matessi logu in ue aiat cumintzadu sa campagna de su 2005 pro su Senadu comente parte de sa delegatzione de sa provìntzia de Buenos Aires.",
+   "start": 119,
+   "end": 123
+  },
+  {
+   "id": "srd-14",
+   "text": "Semus de acordu cun sa decraratzione de s’USOC Unidos chi sos interessos de atletas e iscuadras nostras, e s’isport issoro, si diant podent amparare mègius andende fache a unu càmbiu de importu in intro de s’organizatzione nostra, prus che cun sa detzertificatzione.",
+   "start": 116,
+   "end": 122
+  },
+  {
+   "id": "srd-15",
+   "text": "Se da un lato sembra che ci sia un vaccino sperimentale in grado di ridurre la mortalità da Ebola, dall'altro non è stato trovato ancora nessun farmaco che si sia chiaramente dimostrato adatto al trattamento dell'infezione esistente.",
+   "start": 116,
+   "end": 121
+  },
+  {
+   "id": "srd-16",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 138,
+   "end": 140
+  },
+  {
+   "id": "srd-17",
+   "text": "Semus de acordu cun sa decraratzione de s’USOC Unidos chi sos interessos de atletas e iscuadras nostras, e s’isport issoro, si diant podent amparare mègius andende fache a unu càmbiu de importu in intro de s’organizatzione nostra, prus che cun sa detzertificatzione.",
+   "start": 133,
+   "end": 139
+  },
+  {
+   "id": "srd-18",
+   "text": "Due brani del film, Audition (The Fools Who Dream) e City of Stars, hanno avuto le nomination come migliore canzone originale. Lo studio con il maggior numero di nomination è stato Lionsgate, che ne ha ricevute 26.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "srd-19",
+   "text": "Un cocktail di anticorpi, ZMapp, si è inizialmente mostrato promettente sul campo, ma studi formali hanno rivelato un'efficacia inferiore rispetto a quella sperata nella prevenzione dei decessi.",
+   "start": 164,
+   "end": 169
+  },
+  {
+   "id": "srd-20",
+   "text": "La USA Gymnastics appoggia la lettera del Comitato Olimpico degli Stati Uniti e riconosce l'assoluta necessità da parte della comunità olimpica di adoperarsi per creare un ambiente sicuro per tutti i suoi atleti.",
+   "start": 66,
+   "end": 71
+  },
+  {
+   "id": "srd-21",
+   "text": "Più il numero di Rossby è basso, minore è l'attività della stella rispetto alle inversioni magnetiche.",
+   "start": 75,
+   "end": 79
+  },
+  {
+   "id": "srd-22",
+   "text": "Segundu s’ùltimu bulletinu, sas leturas de su livellu de su mare ant inditadu chi si fiat generadu unu tsunami. Bi fiat carchi atividade tzerta de tsunami registrada acanta de Pago Pago e Niue.",
+   "start": 112,
+   "end": 114
+  },
+  {
+   "id": "srd-23",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 5,
+   "end": 10
+  },
+  {
+   "id": "srd-24",
+   "text": "Danius at naradu “Como non semus faghende nudda. Apo mutidu e imbiadu messàgios a su collaboradore prus acanta a issu e retzidu rispostas amistostas. Pro como, giai bastat gasi.”",
+   "start": 10,
+   "end": 16
+  },
+  {
+   "id": "srd-25",
+   "text": "Siminoff ha dichiarato che le vendite sono incrementate dopo la sua comparsa nel 2013 in un episodio di Shark Tank, in cui la giuria del programma si è rifiutata di finanziare la startup.",
+   "start": 27,
+   "end": 29
+  },
+  {
+   "id": "srd-26",
+   "text": "In su protzessu PALM, ZMapp est serbidu comente controllu, ca in sos istùdios fiat impreadu comente lìnia base e cunfrontadu cun sos àteros tres tratamentos.",
+   "start": 59,
+   "end": 61
+  },
+  {
+   "id": "srd-27",
+   "text": "Ring at abertu puru una càusa cun sa cumpangia de seguresa cuncurrente, sa ADT Corporation.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "srd-28",
+   "text": "Durante sos annos ‘60, Brzezinski aiat traballadu pro John F. Kennedy comente cussigeri e a pustis pro s’amministratzione de Lyndon B. Johnson.",
+   "start": 92,
+   "end": 98
+  },
+  {
+   "id": "srd-29",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 11,
+   "end": 15
+  },
+  {
+   "id": "srd-30",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "id": "srd-31",
+   "text": "In antis, su CEO de Ring, Jamie Siminoff, at annotadu chi sa dita aiat cumintzadu cando su campaneddu non si podiat intèndere dae sa butega sua in su garage.",
+   "start": 82,
+   "end": 87
+  },
+  {
+   "id": "srd-32",
+   "text": "Glen Cushing del team di astrogeologi dell'agenzia geologica statunitense (USGS) e della Northern Arizona University di Flagstaff, in Arizona, ha dichiarato: \"Il loro comportamento termico non è costante come quello delle grandi grotte terrestri, che spesso mantengono una temperatura relativamente stabile, ma è coerente con il fatto che si tratta di profondi buchi nel terreno\".",
+   "start": 251,
+   "end": 257
+  },
+  {
+   "id": "srd-33",
+   "text": "Cristina Fernandez de Kirchner, attuale senatrice e first lady argentina, ieri sera ha annunciato la sua candidatura presidenziale a La Plata, città che sorge a 50 chilometri (31 miglia) da Buenos Aires.",
+   "start": 143,
+   "end": 148
+  },
+  {
+   "id": "srd-34",
+   "text": "Su dibàtidu est cumintzadu dae sa controvèrsia subra de s’ispesa pro s’agiudu e sa ricostrutzione a pustis de s’Uraganu Katrina; su chi carchi pùblicu ministeru cunservadore at etichetadu, in manera irònica, “Bush’s New Orleans Deal”.",
+   "start": 136,
+   "end": 142
+  },
+  {
+   "id": "srd-35",
+   "text": "Sicomente sas pinnas de sos dinosàuros non tenent unu ràchide isvilupadu meda, ma tenent àteras partes de pinnas - barbas e barbigheddas - sos chircadores ant resonadu ca su ràchide forsis est istadu un’isvilupu de s’evolutzione essidu prus a tardu de custos àteros elementos.",
+   "start": 73,
+   "end": 77
+  },
+  {
+   "id": "srd-36",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 29,
+   "end": 35
+  },
+  {
+   "id": "srd-37",
+   "text": "Ring at abertu puru una càusa cun sa cumpangia de seguresa cuncurrente, sa ADT Corporation.",
+   "start": 30,
+   "end": 33
+  },
+  {
+   "id": "srd-38",
+   "text": "Lunis, Sara Danius, segretària permanente de sa Commissione Nobel pro sa Literadura in s’Acadèmia Isvedesa, at annuntziadu durante unu programma ràdiu in Sveriges Radio in Isvètzia chi sa commissione, chi non resesset a cuntatare a Bob Dylan subra de sa vitòria de su Prèmiu Nobel pro sa Literadura in su 2016, at ismitidu de s’isfortzare a proare.",
+   "start": 131,
+   "end": 134
+  },
+  {
+   "id": "srd-39",
+   "text": "Ring ha inoltre raggiunto un accordo transattivo con la società concorrente di servizi di sicurezza, la ADT Corporation.",
+   "start": 49,
+   "end": 52
+  },
+  {
+   "id": "srd-40",
+   "text": "USA Gymnastics suportat un’indàgine indipendente chi potzat fàghere lughe subra de comente s’abusu de sa proportzione descrita in manera coragiosa dae sos subrabìvidos de Larry Nassar potzat èssere istadu cuadu pro unu tempus gasi longu e imbrassat totu sos càmbios netzessàrios e pretzisos.",
+   "start": 219,
+   "end": 225
+  },
+  {
+   "id": "srd-41",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 80,
+   "end": 82
+  },
+  {
+   "id": "srd-42",
+   "text": "Concordiamo con quanto affermato dall'USOC, ovvero che gli interessi dei nostri atleti e dei nostri club, e del loro sport, possono essere meglio serviti portando avanti un cambiamento significativo all'interno della nostra organizzazione, e non con la decertificazione.",
+   "start": 112,
+   "end": 116
+  },
+  {
+   "id": "srd-43",
+   "text": "“Como tenimus sòrighes de bator meses non diabèticos chi in antis fiant diabèticos”, at annantu.",
+   "start": 66,
+   "end": 71
+  },
+  {
+   "id": "srd-44",
+   "text": "La USA Gymnastics appoggia la lettera del Comitato Olimpico degli Stati Uniti e riconosce l'assoluta necessità da parte della comunità olimpica di adoperarsi per creare un ambiente sicuro per tutti i suoi atleti.",
+   "start": 60,
+   "end": 65
+  },
+  {
+   "id": "srd-45",
+   "text": "“Como tenimus sòrighes de bator meses non diabèticos chi in antis fiant diabèticos”, at annantu.",
+   "start": 60,
+   "end": 65
+  },
+  {
+   "id": "srd-46",
+   "text": "Ammonestat ca Nemos podet garantire chi cale si siat pianu de atzione in Iraq a custu puntu at a firmare sa gherra de parte, sa violèntzia creschente, o s’istrisinada fache a su caos.",
+   "start": 20,
+   "end": 25
+  },
+  {
+   "id": "srd-47",
+   "text": "Comente àteras pessones espertas, issu tenet dudas subra de chi su diabete si podat curare, annotende chi custas chircas non serbint pro pessones chi tenent giai su diabete de Tipu 1.",
+   "start": 51,
+   "end": 56
+  },
+  {
+   "id": "srd-48",
+   "text": "Durante sos annos ‘60, Brzezinski aiat traballadu pro John F. Kennedy comente cussigeri e a pustis pro s’amministratzione de Lyndon B. Johnson.",
+   "start": 12,
+   "end": 17
+  },
+  {
+   "id": "srd-49",
+   "text": "USA Gymnastics suportat un’indàgine indipendente chi potzat fàghere lughe subra de comente s’abusu de sa proportzione descrita in manera coragiosa dae sos subrabìvidos de Larry Nassar potzat èssere istadu cuadu pro unu tempus gasi longu e imbrassat totu sos càmbios netzessàrios e pretzisos.",
+   "start": 130,
+   "end": 136
+  },
+  {
+   "id": "srd-50",
+   "text": "Siccome il piumaggio del dinosauro non è dotato della struttura di base, il cosiddetto rachide, ma ha invece altre caratteristiche tipiche delle piume, barbe e barbule, i ricercatori hanno concluso che il rachide sia probabilmente il risultato di uno sviluppo evolutivo successivo a tali caratteristiche.",
+   "start": 247,
+   "end": 250
+  },
+  {
+   "id": "srd-51",
+   "text": "In precedenza, Jamie Siminoff, amministratore delegato di Ring, ha sottolineato che la società era nata quando ancora non poteva sentire il campanello dal suo negozio in garage.",
+   "start": 104,
+   "end": 110
+  },
+  {
+   "id": "srd-52",
+   "text": "Sa Turchia diat pigare in càrrigu puru su controllu de sos cumbatentes ISIS cassados chi, comente narat sa decraratzione, sas natziones Europeas ant refudadu de torrare a mandare a domo.",
+   "start": 11,
+   "end": 15
+  },
+  {
+   "id": "srd-53",
+   "text": "Comente àteras pessones espertas, issu tenet dudas subra de chi su diabete si podat curare, annotende chi custas chircas non serbint pro pessones chi tenent giai su diabete de Tipu 1.",
+   "start": 133,
+   "end": 136
+  },
+  {
+   "id": "srd-54",
+   "text": "Comente àteras pessones espertas, issu tenet dudas subra de chi su diabete si podat curare, annotende chi custas chircas non serbint pro pessones chi tenent giai su diabete de Tipu 1.",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "id": "srd-55",
+   "text": "In antis, su CEO de Ring, Jamie Siminoff, at annotadu chi sa dita aiat cumintzadu cando su campaneddu non si podiat intèndere dae sa butega sua in su garage.",
+   "start": 126,
+   "end": 129
+  },
+  {
+   "id": "srd-56",
+   "text": "In antis, su CEO de Ring, Jamie Siminoff, at annotadu chi sa dita aiat cumintzadu cando su campaneddu non si podiat intèndere dae sa butega sua in su garage.",
+   "start": 66,
+   "end": 70
+  },
+  {
+   "id": "srd-57",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 113,
+   "end": 118
+  },
+  {
+   "id": "srd-58",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 70,
+   "end": 73
+  },
+  {
+   "id": "srd-59",
+   "text": "Nella serata di domenica, il presidente degli Stati Uniti Donald Trump, ha fornito una dichiarazione attraverso il suo addetto stampa, in cui annunciava il ritiro delle truppe americane dalla Siria.",
+   "start": 186,
+   "end": 191
+  },
+  {
+   "id": "srd-60",
+   "text": "Lo standard 802.11n può operare sia nella banda dei 2.4Ghz che in quella dei 5.0Ghz.",
+   "start": 20,
+   "end": 23
+  },
+  {
+   "id": "srd-61",
+   "text": "Custa teoria narat chi sa majoria de sa matèria oscura a fùrriu de una galàssia est in una genia de alone, e est fata de medas partigheddas.",
+   "start": 121,
+   "end": 126
+  },
+  {
+   "id": "srd-62",
+   "text": "Mentras unu vatzinu isperimentale paret chi resessat a menguare sa mortalidade pro Èbola, finas a como, no est istadu cumproadu a craru chi peruna droga podat èssere impreada pro tratare s’infetzione esistente.",
+   "start": 159,
+   "end": 165
+  },
+  {
+   "id": "srd-63",
+   "text": ". Secondo quanto affermano gli scienziati, il piumaggio di questo animale era marrone castano nella parte superiore, con una colorazione pallida o carotenoide nella parte inferiore.",
+   "start": 2,
+   "end": 9
+  },
+  {
+   "id": "srd-64",
+   "text": "La segretaria permanente del Comitato per il Nobel per la letteratura dell'Accademia svedese, Sara Danius, nel corso di un programma radiofonico andato in onda lunedì sulla radio svedese Sveriges Radio, ha annunciato pubblicamente che il Comitato ha rinunciato a contattare Bob Dylan, non riuscendo a raggiungerlo direttamente per comunicargli la vittoria del Nobel per la letteratura 2016.",
+   "start": 167,
+   "end": 172
+  },
+  {
+   "id": "srd-65",
+   "text": "La USA Gymnastics ha promosso un'indagine indipendente per capire come sia stato possibile che un abuso delle dimensioni descritte con tanto coraggio da chi è riuscito a sopravvivere a Larry Nassar sia rimasto nascosto per così tanto tempo, ed è disposta ad implementare qualunque cambiamento necessario o adeguato.",
+   "start": 104,
+   "end": 109
+  },
+  {
+   "id": "srd-66",
+   "text": "USA Gymnastics suportat un’indàgine indipendente chi potzat fàghere lughe subra de comente s’abusu de sa proportzione descrita in manera coragiosa dae sos subrabìvidos de Larry Nassar potzat èssere istadu cuadu pro unu tempus gasi longu e imbrassat totu sos càmbios netzessàrios e pretzisos.",
+   "start": 60,
+   "end": 67
+  },
+  {
+   "id": "srd-67",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 129,
+   "end": 132
+  },
+  {
+   "id": "srd-68",
+   "text": "La Turchia, dice il comunicato, subentrerebbe anche nella custodia dei combattenti dell'ISIS prigionieri, che su rifiuto delle nazioni europee non sono stati rimpatriati.",
+   "start": 46,
+   "end": 51
+  },
+  {
+   "id": "srd-69",
+   "text": "Mentras unu vatzinu isperimentale paret chi resessat a menguare sa mortalidade pro Èbola, finas a como, no est istadu cumproadu a craru chi peruna droga podat èssere impreada pro tratare s’infetzione esistente.",
+   "start": 111,
+   "end": 117
+  },
+  {
+   "id": "srd-70",
+   "text": "Siminoff ha dichiarato che le vendite sono incrementate dopo la sua comparsa nel 2013 in un episodio di Shark Tank, in cui la giuria del programma si è rifiutata di finanziare la startup.",
+   "start": 56,
+   "end": 60
+  },
+  {
+   "id": "srd-71",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 14,
+   "end": 16
+  },
+  {
+   "id": "srd-72",
+   "text": "Danius at naradu “Como non semus faghende nudda. Apo mutidu e imbiadu messàgios a su collaboradore prus acanta a issu e retzidu rispostas amistostas. Pro como, giai bastat gasi.”",
+   "start": 99,
+   "end": 103
+  },
+  {
+   "id": "srd-73",
+   "text": "Danius ha dischiarato: \"Ora come ora non stiamo facendo niente. Ho telefonato e inviato e-mail al suo più stretto collaboratore, che mi ha risposto in modo molto gentile. Per il momento, basta e avanza\".",
+   "start": 151,
+   "end": 155
+  },
+  {
+   "id": "srd-74",
+   "text": "In su protzessu PALM, ZMapp est serbidu comente controllu, ca in sos istùdios fiat impreadu comente lìnia base e cunfrontadu cun sos àteros tres tratamentos.",
+   "start": 65,
+   "end": 68
+  },
+  {
+   "id": "srd-75",
+   "text": "Concordiamo con quanto affermato dall'USOC, ovvero che gli interessi dei nostri atleti e dei nostri club, e del loro sport, possono essere meglio serviti portando avanti un cambiamento significativo all'interno della nostra organizzazione, e non con la decertificazione.",
+   "start": 124,
+   "end": 131
+  },
+  {
+   "id": "srd-76",
+   "text": "“Como tenimus sòrighes de bator meses non diabèticos chi in antis fiant diabèticos”, at annantu.",
+   "start": 85,
+   "end": 87
+  },
+  {
+   "id": "srd-77",
+   "text": "Siminoff at naradu chi sas bèndidas sunt crèschidas dae cando est aparèssidu in su 2013 in un’episòdiu de Shark Tank in ue su comitadu de su programma aiat refudadu de finantziare s’impresa.",
+   "start": 23,
+   "end": 26
+  },
+  {
+   "id": "srd-78",
+   "text": "In su protzessu PALM, ZMapp est serbidu comente controllu, ca in sos istùdios fiat impreadu comente lìnia base e cunfrontadu cun sos àteros tres tratamentos.",
+   "start": 78,
+   "end": 82
+  },
+  {
+   "id": "srd-79",
+   "text": "Custu non cunfirmat solu chi sos dinosàuros a su mancu teniant pinnas, una teoria giai isparghinada, ma frunit puru detàllios chi sos fòssiles de sòlitu non podent frunire, comente su colore e sa cumpositzione a tres dimensiones.",
+   "start": 0,
+   "end": 5
+  },
+  {
+   "id": "srd-80",
+   "text": "Un cocktail di anticorpi, ZMapp, si è inizialmente mostrato promettente sul campo, ma studi formali hanno rivelato un'efficacia inferiore rispetto a quella sperata nella prevenzione dei decessi.",
+   "start": 182,
+   "end": 185
+  },
+  {
+   "id": "srd-81",
+   "text": "Siminoff at naradu chi sas bèndidas sunt crèschidas dae cando est aparèssidu in su 2013 in un’episòdiu de Shark Tank in ue su comitadu de su programma aiat refudadu de finantziare s’impresa.",
+   "start": 36,
+   "end": 40
+  },
+  {
+   "id": "srd-82",
+   "text": "Nel corso degli anni '60, Brzezinski fu il consigliere di John F. Kennedy e successivamente dell'amministrazione Lyndon B. Johnson.",
+   "start": 16,
+   "end": 20
+  },
+  {
+   "id": "srd-83",
+   "text": "Siminoff at naradu chi sas bèndidas sunt crèschidas dae cando est aparèssidu in su 2013 in un’episòdiu de Shark Tank in ue su comitadu de su programma aiat refudadu de finantziare s’impresa.",
+   "start": 120,
+   "end": 122
+  },
+  {
+   "id": "srd-84",
+   "text": "La segretaria permanente del Comitato per il Nobel per la letteratura dell'Accademia svedese, Sara Danius, nel corso di un programma radiofonico andato in onda lunedì sulla radio svedese Sveriges Radio, ha annunciato pubblicamente che il Comitato ha rinunciato a contattare Bob Dylan, non riuscendo a raggiungerlo direttamente per comunicargli la vittoria del Nobel per la letteratura 2016.",
+   "start": 107,
+   "end": 110
+  },
+  {
+   "id": "srd-85",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 216,
+   "end": 221
+  },
+  {
+   "id": "srd-86",
+   "text": "Duas cantzones de su film, Audition (The fools who dream) e City of Stars, ant retzidu nòminas pro sa mègius cantzone originale. Lionsgate studio at retzidu 26 nòminas - prus de cale si siat àteru istùdiu.",
+   "start": 186,
+   "end": 190
+  },
+  {
+   "id": "srd-87",
+   "text": "S’istrutura de sas pinnas inditat ca non fiant impreadas pro bolare ma prus che àteru pro regulare sa temperatura o pro fàghere mustra. Sos chircadores ant inditadu chi, mancari custa siat sa cola de unu dinosàuru giòvanu, su campione mustrat pinnas de mannu e non de pilloneddu.",
+   "start": 170,
+   "end": 177
+  },
+  {
+   "id": "srd-88",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 69,
+   "end": 73
+  },
+  {
+   "id": "srd-89",
+   "text": "Usa Gymnastics suportat sa lìtera de su Comitadu Olìmpicu de sos Istados Unidos e cunfirmat su bisòngiu assolutu de sa famìglia olìmpica de promòvere un’ambiente seguru pro totu sos atletas nostros.",
+   "start": 65,
+   "end": 72
+  },
+  {
+   "id": "srd-90",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 74,
+   "end": 77
+  }
+ ]
+}

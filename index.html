@@ -159,6 +159,7 @@ textarea {
 (function () {
   "use strict";
   var ENDPOINT = (window.ANNOTATION_ENDPOINT || "").trim();
+  var SEND_TIMEOUT = Number(window.ANNOTATION_SEND_TIMEOUT) || 20000, END_TRIES = 3;
   var qs = new URLSearchParams(location.search);
   var PAIR = (qs.get("pair") || "").toLowerCase();
   var CODE = (qs.get("a") || "").trim().toUpperCase();
@@ -186,10 +187,14 @@ textarea {
   function post(payload) {
     if (!ENDPOINT) return Promise.resolve({ ok: true, preview: true });
     payload.code = CODE; payload.pair = PAIR;
-    return fetch(ENDPOINT, {
-      method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload),
-      keepalive: true
-    }).then(function (r) { return r.json(); });
+    // A request that gets no reply in time is given up, so that it counts as failed and is sent again.
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function () { ctl.abort(); }, SEND_TIMEOUT) : 0;
+    var opts = { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload),
+                 keepalive: true };
+    if (ctl) opts.signal = ctl.signal;
+    return fetch(ENDPOINT, opts).then(function (r) { return r.json(); })
+      .then(function (v) { clearTimeout(timer); return v; }, function (e) { clearTimeout(timer); throw e; });
   }
   function rng(seed) {
     var h = 2166136261, i;
@@ -333,10 +338,18 @@ textarea {
       $("fallback").hidden = false;
     }
   }
-  function flush() {
+  // On the last screen, what is still unsent is tried a few times before the page asks the person for help.
+  function flush(tries) {
+    tries = tries || 1;
     var jobs = unsent().map(send);
     if (state.profile && !state.profileSent) jobs.push(sendProfile());
-    return Promise.all(jobs).then(updateDone);
+    return Promise.all(jobs).then(function () {
+      var left = unsent().length + (state.profile && !state.profileSent ? 1 : 0);
+      if (ENDPOINT && left && tries < END_TRIES) {
+        return new Promise(function (go) { setTimeout(go, 1500); }).then(function () { return flush(tries + 1); });
+      }
+      updateDone();
+    });
   }
   function finish() { show("s-done"); $("done-msg").textContent = "Sending your answers…"; $("fallback").hidden = true; flush(); }
   function startTask() {

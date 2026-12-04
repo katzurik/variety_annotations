@@ -1,0 +1,551 @@
+{
+ "pair": "fur",
+ "r_name": "Friulian",
+ "d_name": "Italian",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Friulian is written in several spellings. Think of Friulian as it is usually written today; small spelling differences do not matter.",
+ "items": [
+  {
+   "id": "fur-01",
+   "text": "Nel corso degli anni '60, Brzezinski fu il consigliere di John F. Kennedy e successivamente dell'amministrazione Lyndon B. Johnson.",
+   "start": 16,
+   "end": 20
+  },
+  {
+   "id": "fur-02",
+   "text": "\"Cumò o vin surîs di 4 mês che no son diabetichis che une volte a jerin diabetichis,\" al à zontât.",
+   "start": 54,
+   "end": 57
+  },
+  {
+   "id": "fur-03",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 74,
+   "end": 77
+  },
+  {
+   "id": "fur-04",
+   "text": "Danius e à dit: \"Cumò no stin fasint nuie. O ai clamât e mandât emails ai siei colaboradôrs plui strets che mi àn rispuindût cun grande cortesie. Dal sigûr, par cumò al baste cussì.\"",
+   "start": 125,
+   "end": 128
+  },
+  {
+   "id": "fur-05",
+   "text": "Daûr Siminoff, lis venditis a son aumentadis dopo de sô partecipazion tal 2013 a un episodi di Vascje dai Scuâi dulà che la jurie dal spetacul i veve dineât il finanziament pe startup.",
+   "start": 53,
+   "end": 55
+  },
+  {
+   "id": "fur-06",
+   "text": "In passât l’aministradôr delegât di Ring, Jamie Siminoff, al veve evidenziât che la aziende e veve scomençât cuant che te buteghe tal so garage no si sintive il campanel de puarte.",
+   "start": 61,
+   "end": 65
+  },
+  {
+   "id": "fur-07",
+   "text": "Tal principi une misture di anticuarps, ZMapp, e someave prometente in chest cjamp, ma dai studiis formâi a àn mostrât che e veve mancul benefici di chel che si voleve inte prevenzion de muart.",
+   "start": 71,
+   "end": 76
+  },
+  {
+   "id": "fur-08",
+   "text": "Ancje se al somee che une vacine sperimentâl e puedi ridusi la mortalitât di Ebola, fin cumò nol è stât dimostrât in mût clâr che cualchi farmac al puedi curâ la infezion za scomençade.",
+   "start": 130,
+   "end": 137
+  },
+  {
+   "id": "fur-09",
+   "text": "Più il numero di Rossby è basso, minore è l'attività della stella rispetto alle inversioni magnetiche.",
+   "start": 75,
+   "end": 79
+  },
+  {
+   "id": "fur-10",
+   "text": "Nella serata di domenica, il presidente degli Stati Uniti Donald Trump, ha fornito una dichiarazione attraverso il suo addetto stampa, in cui annunciava il ritiro delle truppe americane dalla Siria.",
+   "start": 186,
+   "end": 191
+  },
+  {
+   "id": "fur-11",
+   "text": "Tu âs di jessi salde intal refudâ i oms, e no sta vê pôre di mantignî la posizion (diferencis culturâls o no, nol vûl dî che al vadi ben!).",
+   "start": 0,
+   "end": 2
+  },
+  {
+   "id": "fur-12",
+   "text": "La USA Gymnastics ha promosso un'indagine indipendente per capire come sia stato possibile che un abuso delle dimensioni descritte con tanto coraggio da chi è riuscito a sopravvivere a Larry Nassar sia rimasto nascosto per così tanto tempo, ed è disposta ad implementare qualunque cambiamento necessario o adeguato.",
+   "start": 104,
+   "end": 109
+  },
+  {
+   "id": "fur-13",
+   "text": "La iritazion de comunitât e à menât ai sfuarçs corints di scrivi une normative rispiet ai contignûts sessuâi dal sît, che al à dentri milions di contignûts mediatics cun licence vierte.",
+   "start": 127,
+   "end": 133
+  },
+  {
+   "id": "fur-14",
+   "text": "La segretaria permanente del Comitato per il Nobel per la letteratura dell'Accademia svedese, Sara Danius, nel corso di un programma radiofonico andato in onda lunedì sulla radio svedese Sveriges Radio, ha annunciato pubblicamente che il Comitato ha rinunciato a contattare Bob Dylan, non riuscendo a raggiungerlo direttamente per comunicargli la vittoria del Nobel per la letteratura 2016.",
+   "start": 107,
+   "end": 110
+  },
+  {
+   "id": "fur-15",
+   "text": "Concordiamo con quanto affermato dall'USOC, ovvero che gli interessi dei nostri atleti e dei nostri club, e del loro sport, possono essere meglio serviti portando avanti un cambiamento significativo all'interno della nostra organizzazione, e non con la decertificazione.",
+   "start": 112,
+   "end": 116
+  },
+  {
+   "id": "fur-16",
+   "text": "Dilunc ducj i agns 60 dal Nûfcent, Brzezinski al à lavorât par John F. Kennedy come conseîr e dopo inte aministrazion di Lyndon B. Johnson.",
+   "start": 14,
+   "end": 18
+  },
+  {
+   "id": "fur-17",
+   "text": "Lunis Sara Danius, segretarie permanente dal comitât Nobel par la Leterature te Academie svedese, e à comunicât al public vie par un program radio su Sveriges Radio in Svezie che il comitât, che nol rivave a contatâ Bob Dylan in mût diret par comunicâi la vincite dal premi Nobel pe Leterature 2016, al à fermât di cirî di contatâlu.",
+   "start": 59,
+   "end": 62
+  },
+  {
+   "id": "fur-18",
+   "text": "Se da un lato sembra che ci sia un vaccino sperimentale in grado di ridurre la mortalità da Ebola, dall'altro non è stato trovato ancora nessun farmaco che si sia chiaramente dimostrato adatto al trattamento dell'infezione esistente.",
+   "start": 25,
+   "end": 27
+  },
+  {
+   "id": "fur-19",
+   "text": "Glen Cushing del team di astrogeologi dell'agenzia geologica statunitense (USGS) e della Northern Arizona University di Flagstaff, in Arizona, ha dichiarato: \"Il loro comportamento termico non è costante come quello delle grandi grotte terrestri, che spesso mantengono una temperatura relativamente stabile, ma è coerente con il fatto che si tratta di profondi buchi nel terreno\".",
+   "start": 251,
+   "end": 257
+  },
+  {
+   "id": "fur-20",
+   "text": "O concuardìn cu la declarazion dal Comitât olimpic american che i interès dai nestris atletis e associazions, e dai lôr sports, a puedin jessi tutelâts miôr puartant indevant cambiaments significatîfs inte nestre organizazion, invezit che fasint pierdi la certificazion.",
+   "start": 130,
+   "end": 136
+  },
+  {
+   "id": "fur-21",
+   "text": "Lo standard 802.11n può operare sia nella banda dei 2.4Ghz che in quella dei 5.0Ghz.",
+   "start": 20,
+   "end": 23
+  },
+  {
+   "id": "fur-22",
+   "text": "Il Dot. Ehud Ur, professôr di medisine ae universitât di Dalhousie a Halifax, in Nova Scotia, e president de division cliniche e sientifiche de Associazion canadese dal diabete, al à prevignût che la ricercje e je ancjemò tal prin stadi.",
+   "start": 222,
+   "end": 225
+  },
+  {
+   "id": "fur-23",
+   "text": "Ae fin dal 2017 Siminoff al è comparît intal canâl televisîf di venditis QVC.",
+   "start": 39,
+   "end": 44
+  },
+  {
+   "id": "fur-24",
+   "text": "Daûr Siminoff, lis venditis a son aumentadis dopo de sô partecipazion tal 2013 a un episodi di Vascje dai Scuâi dulà che la jurie dal spetacul i veve dineât il finanziament pe startup.",
+   "start": 15,
+   "end": 18
+  },
+  {
+   "id": "fur-25",
+   "text": "La Associazion di gjinastiche dai Stâts Unîts e sosten une investigazion indipendente che e podarès fâ lûs su cemût che un abûs des proporzions descrivudis in mût cussì coragjôs di chei che a son scjampâts a Larry Nassar al puedi jessi restât scuindût cussì a lunc, e e acete ducj i cambiaments adats e necessaris.",
+   "start": 100,
+   "end": 102
+  },
+  {
+   "id": "fur-26",
+   "text": "Un cocktail di anticorpi, ZMapp, si è inizialmente mostrato promettente sul campo, ma studi formali hanno rivelato un'efficacia inferiore rispetto a quella sperata nella prevenzione dei decessi.",
+   "start": 182,
+   "end": 185
+  },
+  {
+   "id": "fur-27",
+   "text": "La Associazion di gjinastiche dai Stâts Unîts e sosten la letare dal Comitât olimpic american e e acete la necessitât totâl di bande de famee olimpiche di promovi un ambient sigûr par ducj i nestris atletis.",
+   "start": 34,
+   "end": 39
+  },
+  {
+   "id": "fur-28",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 216,
+   "end": 221
+  },
+  {
+   "id": "fur-29",
+   "text": "E dîs che nissun al pues garantî che cualchi azion in Irak a chest pont e puedi fâ finî la vuere jenfri lis fazions, la violence in cressite o une derive viers il caos.",
+   "start": 20,
+   "end": 24
+  },
+  {
+   "id": "fur-30",
+   "text": "Lo studio è ancora in fase iniziale, come dichiarato cautelativamente dal dottor Ehud Ur, professore di medicina alla Dalhousie University di Halifax, Nuova Scozia, e direttore del dipartimento clinico e scientifico della Canadian Diabetes Association.",
+   "start": 113,
+   "end": 117
+  },
+  {
+   "id": "fur-31",
+   "text": "Ancje se al somee che une vacine sperimentâl e puedi ridusi la mortalitât di Ebola, fin cumò nol è stât dimostrât in mût clâr che cualchi farmac al puedi curâ la infezion za scomençade.",
+   "start": 99,
+   "end": 103
+  },
+  {
+   "id": "fur-32",
+   "text": "L'effetto cercato dal team doveva essere provocato dalle forze mareali tra la materia oscura di questa galassia e la materia oscura della Via Lattea.",
+   "start": 96,
+   "end": 102
+  },
+  {
+   "id": "fur-33",
+   "text": "Il Dot. Ehud Ur, professôr di medisine ae universitât di Dalhousie a Halifax, in Nova Scotia, e president de division cliniche e sientifiche de Associazion canadese dal diabete, al à prevignût che la ricercje e je ancjemò tal prin stadi.",
+   "start": 226,
+   "end": 230
+  },
+  {
+   "id": "fur-34",
+   "text": "Dut câs, dopo di vê pierdût il wicket dal cjapitani, la Indie e à fat nome 36 azions, pierdint 7 wickets par rivâ insom dai innings.",
+   "start": 17,
+   "end": 19
+  },
+  {
+   "id": "fur-35",
+   "text": "Siccome il piumaggio del dinosauro non è dotato della struttura di base, il cosiddetto rachide, ma ha invece altre caratteristiche tipiche delle piume, barbe e barbule, i ricercatori hanno concluso che il rachide sia probabilmente il risultato di uno sviluppo evolutivo successivo a tali caratteristiche.",
+   "start": 247,
+   "end": 250
+  },
+  {
+   "id": "fur-36",
+   "text": "Al à ancje dit che \"dut câs no si varès di domandâi di cjapâ sù oblics che a vadin masse indenant rispiet al lôr nivel di disvilup, responsabilitât e capacitât.\"",
+   "start": 20,
+   "end": 23
+  },
+  {
+   "id": "fur-37",
+   "text": ". Secondo quanto affermano gli scienziati, il piumaggio di questo animale era marrone castano nella parte superiore, con una colorazione pallida o carotenoide nella parte inferiore.",
+   "start": 2,
+   "end": 9
+  },
+  {
+   "id": "fur-38",
+   "text": "Il lavôr fat al jere pe plui part teoric, ma il program al è stât scrit par simulâ lis osservazions fatis de galassie dal Sagjitari.",
+   "start": 29,
+   "end": 33
+  },
+  {
+   "id": "fur-39",
+   "text": "Se da un lato sembra che ci sia un vaccino sperimentale in grado di ridurre la mortalità da Ebola, dall'altro non è stato trovato ancora nessun farmaco che si sia chiaramente dimostrato adatto al trattamento dell'infezione esistente.",
+   "start": 28,
+   "end": 31
+  },
+  {
+   "id": "fur-40",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 113,
+   "end": 118
+  },
+  {
+   "id": "fur-41",
+   "text": "Lunis Sara Danius, segretarie permanente dal comitât Nobel par la Leterature te Academie svedese, e à comunicât al public vie par un program radio su Sveriges Radio in Svezie che il comitât, che nol rivave a contatâ Bob Dylan in mût diret par comunicâi la vincite dal premi Nobel pe Leterature 2016, al à fermât di cirî di contatâlu.",
+   "start": 195,
+   "end": 198
+  },
+  {
+   "id": "fur-42",
+   "text": "La USA Gymnastics appoggia la lettera del Comitato Olimpico degli Stati Uniti e riconosce l'assoluta necessità da parte della comunità olimpica di adoperarsi per creare un ambiente sicuro per tutti i suoi atleti.",
+   "start": 66,
+   "end": 71
+  },
+  {
+   "id": "fur-43",
+   "text": "Danius ha dischiarato: \"Ora come ora non stiamo facendo niente. Ho telefonato e inviato e-mail al suo più stretto collaboratore, che mi ha risposto in modo molto gentile. Per il momento, basta e avanza\".",
+   "start": 98,
+   "end": 101
+  },
+  {
+   "id": "fur-44",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 80,
+   "end": 82
+  },
+  {
+   "id": "fur-45",
+   "text": "Al à ancje dit che \"dut câs no si varès di domandâi di cjapâ sù oblics che a vadin masse indenant rispiet al lôr nivel di disvilup, responsabilitât e capacitât.\"",
+   "start": 24,
+   "end": 27
+  },
+  {
+   "id": "fur-46",
+   "text": "Lis velocitâts dal 802.11n a son une vore plui altis dai siei predecessôrs cuntun flus teoretic massim di 600Mbit/s.",
+   "start": 37,
+   "end": 41
+  },
+  {
+   "id": "fur-47",
+   "text": "Danius e à dit: \"Cumò no stin fasint nuie. O ai clamât e mandât emails ai siei colaboradôrs plui strets che mi àn rispuindût cun grande cortesie. Dal sigûr, par cumò al baste cussì.\"",
+   "start": 92,
+   "end": 96
+  },
+  {
+   "id": "fur-48",
+   "text": "Nella serata di domenica, il presidente degli Stati Uniti Donald Trump, ha fornito una dichiarazione attraverso il suo addetto stampa, in cui annunciava il ritiro delle truppe americane dalla Siria.",
+   "start": 83,
+   "end": 86
+  },
+  {
+   "id": "fur-49",
+   "text": "O concuardìn cu la declarazion dal Comitât olimpic american che i interès dai nestris atletis e associazions, e dai lôr sports, a puedin jessi tutelâts miôr puartant indevant cambiaments significatîfs inte nestre organizazion, invezit che fasint pierdi la certificazion.",
+   "start": 137,
+   "end": 142
+  },
+  {
+   "id": "fur-50",
+   "text": "Siminoff ha dichiarato che le vendite sono incrementate dopo la sua comparsa nel 2013 in un episodio di Shark Tank, in cui la giuria del programma si è rifiutata di finanziare la startup.",
+   "start": 64,
+   "end": 67
+  },
+  {
+   "id": "fur-51",
+   "text": "Come altris esperts, al è setic rispiet al fat che il diabete si puedi curâ, e al à evidenziât che chescj risultâts no àn rilêf pes personis che a àn za il diabete di tip 1.",
+   "start": 119,
+   "end": 121
+  },
+  {
+   "id": "fur-52",
+   "text": "La USA Gymnastics appoggia la lettera del Comitato Olimpico degli Stati Uniti e riconosce l'assoluta necessità da parte della comunità olimpica di adoperarsi per creare un ambiente sicuro per tutti i suoi atleti.",
+   "start": 114,
+   "end": 119
+  },
+  {
+   "id": "fur-53",
+   "text": "La USA Gymnastics appoggia la lettera del Comitato Olimpico degli Stati Uniti e riconosce l'assoluta necessità da parte della comunità olimpica di adoperarsi per creare un ambiente sicuro per tutti i suoi atleti.",
+   "start": 60,
+   "end": 65
+  },
+  {
+   "id": "fur-54",
+   "text": "Un cocktail di anticorpi, ZMapp, si è inizialmente mostrato promettente sul campo, ma studi formali hanno rivelato un'efficacia inferiore rispetto a quella sperata nella prevenzione dei decessi.",
+   "start": 164,
+   "end": 169
+  },
+  {
+   "id": "fur-55",
+   "text": "Concordiamo con quanto affermato dall'USOC, ovvero che gli interessi dei nostri atleti e dei nostri club, e del loro sport, possono essere meglio serviti portando avanti un cambiamento significativo all'interno della nostra organizzazione, e non con la decertificazione.",
+   "start": 132,
+   "end": 138
+  },
+  {
+   "id": "fur-56",
+   "text": "I storics a àn criticât lis politichis passadis dal FBI parcè che a concentravin lis risorsis sui câs facii di risolvi, soredut câs di machinis robadis, cul intent di alçâ il tas di sucès de agjenzie.",
+   "start": 153,
+   "end": 156
+  },
+  {
+   "id": "fur-57",
+   "text": "Il Dot. Ehud Ur, professôr di medisine ae universitât di Dalhousie a Halifax, in Nova Scotia, e president de division cliniche e sientifiche de Associazion canadese dal diabete, al à prevignût che la ricercje e je ancjemò tal prin stadi.",
+   "start": 39,
+   "end": 41
+  },
+  {
+   "id": "fur-58",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 11,
+   "end": 15
+  },
+  {
+   "id": "fur-59",
+   "text": "Daûr Siminoff, lis venditis a son aumentadis dopo de sô partecipazion tal 2013 a un episodi di Vascje dai Scuâi dulà che la jurie dal spetacul i veve dineât il finanziament pe startup.",
+   "start": 112,
+   "end": 116
+  },
+  {
+   "id": "fur-60",
+   "text": "La Associazion di gjinastiche dai Stâts Unîts e sosten une investigazion indipendente che e podarès fâ lûs su cemût che un abûs des proporzions descrivudis in mût cussì coragjôs di chei che a son scjampâts a Larry Nassar al puedi jessi restât scuindût cussì a lunc, e e acete ducj i cambiaments adats e necessaris.",
+   "start": 128,
+   "end": 131
+  },
+  {
+   "id": "fur-61",
+   "text": "In precedenza, Jamie Siminoff, amministratore delegato di Ring, ha sottolineato che la società era nata quando ancora non poteva sentire il campanello dal suo negozio in garage.",
+   "start": 104,
+   "end": 110
+  },
+  {
+   "id": "fur-62",
+   "text": "Lunis Sara Danius, segretarie permanente dal comitât Nobel par la Leterature te Academie svedese, e à comunicât al public vie par un program radio su Sveriges Radio in Svezie che il comitât, che nol rivave a contatâ Bob Dylan in mût diret par comunicâi la vincite dal premi Nobel pe Leterature 2016, al à fermât di cirî di contatâlu.",
+   "start": 280,
+   "end": 282
+  },
+  {
+   "id": "fur-63",
+   "text": "La segretaria permanente del Comitato per il Nobel per la letteratura dell'Accademia svedese, Sara Danius, nel corso di un programma radiofonico andato in onda lunedì sulla radio svedese Sveriges Radio, ha annunciato pubblicamente che il Comitato ha rinunciato a contattare Bob Dylan, non riuscendo a raggiungerlo direttamente per comunicargli la vittoria del Nobel per la letteratura 2016.",
+   "start": 167,
+   "end": 172
+  },
+  {
+   "id": "fur-64",
+   "text": "Danius ha dischiarato: \"Ora come ora non stiamo facendo niente. Ho telefonato e inviato e-mail al suo più stretto collaboratore, che mi ha risposto in modo molto gentile. Per il momento, basta e avanza\".",
+   "start": 156,
+   "end": 161
+  },
+  {
+   "id": "fur-65",
+   "text": "Lunis Sara Danius, segretarie permanente dal comitât Nobel par la Leterature te Academie svedese, e à comunicât al public vie par un program radio su Sveriges Radio in Svezie che il comitât, che nol rivave a contatâ Bob Dylan in mût diret par comunicâi la vincite dal premi Nobel pe Leterature 2016, al à fermât di cirî di contatâlu.",
+   "start": 229,
+   "end": 232
+  },
+  {
+   "id": "fur-66",
+   "text": "La discussione è stata scatenata da polemiche sulla spesa per gli aiuti e la ricostruzione in seguito all'uragano Katrina, che alcuni conservatori fiscali, scherzando, hanno etichettato come \"il New Deal di Bush per New Orleans\".",
+   "start": 17,
+   "end": 22
+  },
+  {
+   "id": "fur-67",
+   "text": "Come altris esperts, al è setic rispiet al fat che il diabete si puedi curâ, e al à evidenziât che chescj risultâts no àn rilêf pes personis che a àn za il diabete di tip 1.",
+   "start": 5,
+   "end": 11
+  },
+  {
+   "id": "fur-68",
+   "text": "I sienziâts a disin che il plumaç di cheste bestie al jere maron cjastine parsore cuntun sot clâr o ben cun pigments carotenoits.",
+   "start": 54,
+   "end": 58
+  },
+  {
+   "id": "fur-69",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "id": "fur-70",
+   "text": "In passât l’aministradôr delegât di Ring, Jamie Siminoff, al veve evidenziât che la aziende e veve scomençât cuant che te buteghe tal so garage no si sintive il campanel de puarte.",
+   "start": 109,
+   "end": 114
+  },
+  {
+   "id": "fur-71",
+   "text": "Come altri esperti, è scettico circa la possibilità di curare il diabete, sottolineando che questi risultati non hanno rilevanza per chi è già affetto dal diabete di tipo 1.",
+   "start": 129,
+   "end": 132
+  },
+  {
+   "id": "fur-72",
+   "text": "Nello studio PALM, ZMapp è stato usato come mezzo di controllo, ovvero gli scienziati lo hanno impiegato come riferimento e messo a confronto con le altre tre terapie.",
+   "start": 71,
+   "end": 74
+  },
+  {
+   "id": "fur-73",
+   "text": "Se da un lato sembra che ci sia un vaccino sperimentale in grado di ridurre la mortalità da Ebola, dall'altro non è stato trovato ancora nessun farmaco che si sia chiaramente dimostrato adatto al trattamento dell'infezione esistente.",
+   "start": 116,
+   "end": 121
+  },
+  {
+   "id": "fur-74",
+   "text": "Due brani del film, Audition (The Fools Who Dream) e City of Stars, hanno avuto le nomination come migliore canzone originale. Lo studio con il maggior numero di nomination è stato Lionsgate, che ne ha ricevute 26.",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "id": "fur-75",
+   "text": "\"Cumò o vin surîs di 4 mês che no son diabetichis che une volte a jerin diabetichis,\" al à zontât.",
+   "start": 34,
+   "end": 37
+  },
+  {
+   "id": "fur-76",
+   "text": "\"Abbiamo topi di quattro mesi che prima erano diabetici e ora non lo sono più\", ha aggiunto.",
+   "start": 34,
+   "end": 39
+  },
+  {
+   "id": "fur-77",
+   "text": "In precedenza, Jamie Siminoff, amministratore delegato di Ring, ha sottolineato che la società era nata quando ancora non poteva sentire il campanello dal suo negozio in garage.",
+   "start": 95,
+   "end": 98
+  },
+  {
+   "id": "fur-78",
+   "text": "Cristina Fernandez de Kirchner, attuale senatrice e first lady argentina, ieri sera ha annunciato la sua candidatura presidenziale a La Plata, città che sorge a 50 chilometri (31 miglia) da Buenos Aires.",
+   "start": 143,
+   "end": 148
+  },
+  {
+   "id": "fur-79",
+   "text": "Concordiamo con quanto affermato dall'USOC, ovvero che gli interessi dei nostri atleti e dei nostri club, e del loro sport, possono essere meglio serviti portando avanti un cambiamento significativo all'interno della nostra organizzazione, e non con la decertificazione.",
+   "start": 124,
+   "end": 131
+  },
+  {
+   "id": "fur-80",
+   "text": "Durante il suo viaggio, Iwasaki è finito nei guai in diverse occasioni.",
+   "start": 41,
+   "end": 44
+  },
+  {
+   "id": "fur-81",
+   "text": "\"Cumò o vin surîs di 4 mês che no son diabetichis che une volte a jerin diabetichis,\" al à zontât.",
+   "start": 66,
+   "end": 71
+  },
+  {
+   "id": "fur-82",
+   "text": "Tal principi une misture di anticuarps, ZMapp, e someave prometente in chest cjamp, ma dai studiis formâi a àn mostrât che e veve mancul benefici di chel che si voleve inte prevenzion de muart.",
+   "start": 168,
+   "end": 172
+  },
+  {
+   "id": "fur-83",
+   "text": "Ring al à ancje patizât une cause cuntune aziende di sigurece concorinte, la ADT Corporation.",
+   "start": 10,
+   "end": 15
+  },
+  {
+   "id": "fur-84",
+   "text": "Questo non solo conferma che alcuni dinosauri avevano le piume, una teoria già ampiamente diffusa, ma fornisce dettagli maggiori rispetto ai fossili, come il colore e l'arrangiamento tridimensionale.",
+   "start": 29,
+   "end": 35
+  },
+  {
+   "id": "fur-85",
+   "text": "Il Dot. Ehud Ur, professôr di medisine ae universitât di Dalhousie a Halifax, in Nova Scotia, e president de division cliniche e sientifiche de Associazion canadese dal diabete, al à prevignût che la ricercje e je ancjemò tal prin stadi.",
+   "start": 211,
+   "end": 213
+  },
+  {
+   "id": "fur-86",
+   "text": "Inte sperimentazion PALM, ZMapp e à fat di control, o sei i sienziâts la àn doprade come riferiment e la àn paragonade cu lis altris trê curis.",
+   "start": 119,
+   "end": 121
+  },
+  {
+   "id": "fur-87",
+   "text": "La Turchia, dice il comunicato, subentrerebbe anche nella custodia dei combattenti dell'ISIS prigionieri, che su rifiuto delle nazioni europee non sono stati rimpatriati.",
+   "start": 46,
+   "end": 51
+  },
+  {
+   "id": "fur-88",
+   "text": "La Associazion di gjinastiche dai Stâts Unîts e sosten la letare dal Comitât olimpic american e e acete la necessitât totâl di bande de famee olimpiche di promovi un ambient sigûr par ducj i nestris atletis.",
+   "start": 184,
+   "end": 188
+  },
+  {
+   "id": "fur-89",
+   "text": "O concuardìn cu la declarazion dal Comitât olimpic american che i interès dai nestris atletis e associazions, e dai lôr sports, a puedin jessi tutelâts miôr puartant indevant cambiaments significatîfs inte nestre organizazion, invezit che fasint pierdi la certificazion.",
+   "start": 116,
+   "end": 119
+  },
+  {
+   "id": "fur-90",
+   "text": "Danius ha dischiarato: \"Ora come ora non stiamo facendo niente. Ho telefonato e inviato e-mail al suo più stretto collaboratore, che mi ha risposto in modo molto gentile. Per il momento, basta e avanza\".",
+   "start": 151,
+   "end": 155
+  }
+ ]
+}

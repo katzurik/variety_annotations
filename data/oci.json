@@ -1,0 +1,551 @@
+{
+ "pair": "oci",
+ "r_name": "Occitan",
+ "d_name": "Catalan",
+ "mode": "alone",
+ "order": "fixed",
+ "minutes": 10,
+ "spelling_note": "Occitan is written in several dialects and spellings (for example Languedocian or Gascon). Count a word as Occitan if it is normal in any of them; small spelling differences do not matter.",
+ "items": [
+  {
+   "id": "oci-01",
+   "text": "De cantaires famoses a travèrs del país presentèron de bhajans, o de cants religioses, als pès de Shri Shyam.",
+   "start": 23,
+   "end": 30
+  },
+  {
+   "id": "oci-02",
+   "text": "Al llarg dels anys 60, Brzezinski va treballar com a assessor de John F. Kennedy, i després ho va fer a l'administració de Lyndon B. Johnson.",
+   "start": 14,
+   "end": 18
+  },
+  {
+   "id": "oci-03",
+   "text": "El govern també ha promès molts milions de vials de vaccí per l'encefalitis. Aquests vials ajudaran les agències sanitàries a preparar-se per l'any que ve.",
+   "start": 142,
+   "end": 147
+  },
+  {
+   "id": "oci-04",
+   "text": "USA Gymnastics i la USOC tenen el mateix objectiu: fer que la gimnàstica, i altres esports, siguin tan segurs com sigui possible perquè els atletes puguin perseguir els seus somnis en un entorn segur, positiu i empoderat.",
+   "start": 169,
+   "end": 173
+  },
+  {
+   "id": "oci-05",
+   "text": "Dilluns, Sara Danius, secretària permanent del Comitè del Nobel per la Literatura de l'Acadèmia Sueca, va anunciar públicament a Suècia en un programa de ràdio a la Sveriges Radio que el comitè havia cessat els esforços per localitzar Bob Dylan després de no aconseguir posar-se en contacte directe amb ell arran de la seva victòria del Premi Nobel de la Literatura 2016.",
+   "start": 194,
+   "end": 199
+  },
+  {
+   "id": "oci-06",
+   "text": "Dilluns, Sara Danius, secretària permanent del Comitè del Nobel per la Literatura de l'Acadèmia Sueca, va anunciar públicament a Suècia en un programa de ràdio a la Sveriges Radio que el comitè havia cessat els esforços per localitzar Bob Dylan després de no aconseguir posar-se en contacte directe amb ell arran de la seva victòria del Premi Nobel de la Literatura 2016.",
+   "start": 207,
+   "end": 210
+  },
+  {
+   "id": "oci-07",
+   "text": "Lo Dr. Ehud Ur, professor de medecina a l'Universitat Dalhousie a Halifax, Nòva Escòcia e director de la division clinica e scientifica de l'Associacion Canadiana del Diabèta metèt en garda que la recerca es encara a sos primièrs jorns.",
+   "start": 217,
+   "end": 220
+  },
+  {
+   "id": "oci-08",
+   "text": "Lor comportament termic es pas tan constant coma dins las grandas caunas de la Tèrra que sovent mantenon una temperatura pro constanta, mas es coerent amb lo fach que sián de clòts prigonds dins lo sòl\", diguèt Glen Cushing, de l'equipa d'astrogeologia de l'American Geological Survey (USGS) e de la Northern Arizona University situada a Flagstaff, en Arizòna.",
+   "start": 89,
+   "end": 95
+  },
+  {
+   "id": "oci-09",
+   "text": "\"Avèm ara de mirguetas de 4 meses que son pas pus diabeticas e qu’èran diabeticas abans,\" apondèt.",
+   "start": 66,
+   "end": 70
+  },
+  {
+   "id": "oci-10",
+   "text": "Hu ha encoratjat els països en vies de desenvolupament \"a evitar l'antic camí de contaminar primer i netejar després\".",
+   "start": 21,
+   "end": 27
+  },
+  {
+   "id": "oci-11",
+   "text": "Tot i que una vacuna experimental sembla que podria reduir la mortalitat de l'Ebola, fins ara, no s'ha pogut demostrar de forma clara que hi hagi medicaments adients per a tractar la infecció existent.",
+   "start": 138,
+   "end": 140
+  },
+  {
+   "id": "oci-12",
+   "text": "El seu treball té una qualitat i detalls tan reconeixibles que és un dels pocs \"noms coneguts\" entre els filatèlics. N'hi ha alguns que s'especialitzen a col·leccionar només les seves obres.",
+   "start": 15,
+   "end": 17
+  },
+  {
+   "id": "oci-13",
+   "text": "Un coctèl d'anticòrses, ZMapp, s'èra mostrat inicialament prometedor sul terrenh, mas d'estudis formals indiquèron qu'aviá mens d'avantatges que çò previst per evitar la mòrt.",
+   "start": 82,
+   "end": 85
+  },
+  {
+   "id": "oci-14",
+   "text": "Coma cèrtes expèrts, es sceptic a prepaus de la possibilitat de garir lo diabèta, en tot notant qu'aquestes resultats an pas cap de pertinéncia per las personas qu'an ja lo diabèta de tipe 1.",
+   "start": 0,
+   "end": 4
+  },
+  {
+   "id": "oci-15",
+   "text": "Es van organitzar muntatges similars, que van ser visualitzats per molta gent, en moltes altres ciutats d'Itàlia i en la resta del món, sobretot a Polònia.",
+   "start": 131,
+   "end": 134
+  },
+  {
+   "id": "oci-16",
+   "text": "El govern també ha promès molts milions de vials de vaccí per l'encefalitis. Aquests vials ajudaran les agències sanitàries a preparar-se per l'any que ve.",
+   "start": 26,
+   "end": 31
+  },
+  {
+   "id": "oci-17",
+   "text": "Ara tenim ratolins de quatre mesos que no són diabètics, tot i que solien ser-ho, va afegir.",
+   "start": 74,
+   "end": 77
+  },
+  {
+   "id": "oci-18",
+   "text": "Ara tenim ratolins de quatre mesos que no són diabètics, tot i que solien ser-ho, va afegir.",
+   "start": 78,
+   "end": 80
+  },
+  {
+   "id": "oci-19",
+   "text": "L'Institut haitian per la justícia e la democracia a fach referéncia a d'estudis independents que suggerisson que lo batalhon nepalés de manten de la patz de l'ONU portèt la malautiá a Haití sens o saber.",
+   "start": 191,
+   "end": 195
+  },
+  {
+   "id": "oci-20",
+   "text": "Aquesta teoria afirma que la màger part de la matéria fosca a l’entorn d’una galaxia es situada a l’entorn d’una galaxia dins una mena de corona, e es facha de fòrça particulas pichonas.",
+   "start": 29,
+   "end": 34
+  },
+  {
+   "id": "oci-21",
+   "text": "USA Gymnastics dóna suport a la carta del Comitè Olímpic dels Estats Units i reconeix la necessitat absoluta de la família olímpica de promoure un entorn segur per a tots els nostres atletes.",
+   "start": 166,
+   "end": 170
+  },
+  {
+   "id": "oci-22",
+   "text": "Apondèt que \"lor deuriam pas demandar, pasmens, d'assumir d’obligacions que van mai enlà de lor estadi de desvolopament, de lors responsibilitat e capacitats.\"",
+   "start": 39,
+   "end": 46
+  },
+  {
+   "id": "oci-23",
+   "text": "Dilluns, Sara Danius, secretària permanent del Comitè del Nobel per la Literatura de l'Acadèmia Sueca, va anunciar públicament a Suècia en un programa de ràdio a la Sveriges Radio que el comitè havia cessat els esforços per localitzar Bob Dylan després de no aconseguir posar-se en contacte directe amb ell arran de la seva victòria del Premi Nobel de la Literatura 2016.",
+   "start": 319,
+   "end": 323
+  },
+  {
+   "id": "oci-24",
+   "text": "D'istorians an criticat las politicas passadas del FBI per aver centrat sas ressorças sus de cases que son de bon resòlvre, particularament los cases de veituras raubadas, amb la tòca de far créisser lo taus de reüssida de l'agéncia.",
+   "start": 59,
+   "end": 63
+  },
+  {
+   "id": "oci-25",
+   "text": "En la prova clínica experimental de PALM, ZMapp es va fer servir com a control i hi van comparar els altres tres tractaments.",
+   "start": 101,
+   "end": 107
+  },
+  {
+   "id": "oci-26",
+   "text": "Hi havia tanta gent present que no tots van aconseguir accedir al funeral a la Plaça de Sant Pere.",
+   "start": 15,
+   "end": 19
+  },
+  {
+   "id": "oci-27",
+   "text": "Anteriorament, lo PDG de Ring, Jamie Siminoff, faguèt remarcar que la companhiá comencèt quand son esquirolet se podiá pas ausir dempuèi sa botiga dins son garatge.",
+   "start": 89,
+   "end": 94
+  },
+  {
+   "id": "oci-28",
+   "text": "Anteriorament, lo PDG de Ring, Jamie Siminoff, faguèt remarcar que la companhiá comencèt quand son esquirolet se podiá pas ausir dempuèi sa botiga dins son garatge.",
+   "start": 129,
+   "end": 136
+  },
+  {
+   "id": "oci-29",
+   "text": "Comparteix l'escepticisme d'altres experts sobre la possibilitat de curar la diabetis, i assenyala que aquests resultats no tenen rellevància en persones que ja tenen diabetis de tipus 1.",
+   "start": 43,
+   "end": 48
+  },
+  {
+   "id": "oci-30",
+   "text": "Los scientifics poguèron conclure que la matièra fosca afècta d'autra matèria fosca del meteis biais que la matèria normala o fa.",
+   "start": 95,
+   "end": 100
+  },
+  {
+   "id": "oci-31",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 88,
+   "end": 91
+  },
+  {
+   "id": "oci-32",
+   "text": "Duvall, casat amb dos fills adults, no va fer una gran impressió a Millar, a qui contava la història.",
+   "start": 50,
+   "end": 54
+  },
+  {
+   "id": "oci-33",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 174,
+   "end": 176
+  },
+  {
+   "id": "oci-34",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 144,
+   "end": 148
+  },
+  {
+   "id": "oci-35",
+   "text": "En la prova clínica experimental de PALM, ZMapp es va fer servir com a control i hi van comparar els altres tres tractaments.",
+   "start": 54,
+   "end": 57
+  },
+  {
+   "id": "oci-36",
+   "text": "Alèrta Degun pòt pas garantir que tota mena de plan d’accion en Iraq a aqueste ponch arrestarà la guèrra sectària, la violéncia creissenta, o una lisada cap al caòs.",
+   "start": 47,
+   "end": 51
+  },
+  {
+   "id": "oci-37",
+   "text": "Aquesta teoria diu que la majoria de la matèria obscura al voltant d'una galàxia es troba ubicada al voltant d'una galàxia en una mena d'halo, i està formada per moltes partícules minúscules.",
+   "start": 26,
+   "end": 33
+  },
+  {
+   "id": "oci-38",
+   "text": "Això no només confirma que almenys alguns dinosaures tenien plomes, una teoria ja molt estesa, sinó que ofereix detalls que els fòssils normalment no poden oferir, com ara el color i la disposició tridimensional.",
+   "start": 8,
+   "end": 13
+  },
+  {
+   "id": "oci-39",
+   "text": "En 1956 Słania s'installèt en Suècia, ont comencèt a trabalhar tres ans mai tard per la pòsta suedesa e venguèt lor gravaire principal.",
+   "start": 38,
+   "end": 41
+  },
+  {
+   "id": "oci-40",
+   "text": "Hu encoratgèt los païses en desvolopament \"a evitar lo camin ancian de polluir primièr e netejar puèi.\"",
+   "start": 18,
+   "end": 24
+  },
+  {
+   "id": "oci-41",
+   "text": "Alèrta Degun pòt pas garantir que tota mena de plan d’accion en Iraq a aqueste ponch arrestarà la guèrra sectària, la violéncia creissenta, o una lisada cap al caòs.",
+   "start": 71,
+   "end": 78
+  },
+  {
+   "id": "oci-42",
+   "text": "Tot i que una vacuna experimental sembla que podria reduir la mortalitat de l'Ebola, fins ara, no s'ha pogut demostrar de forma clara que hi hagi medicaments adients per a tractar la infecció existent.",
+   "start": 98,
+   "end": 102
+  },
+  {
+   "id": "oci-43",
+   "text": "Aquò confirma pas sonque lo fach qu’almens d’unes dinosaures avián de plumas, una teoria ja generalizada, mas nos fornís de detalhs que los fossils generalament pòdon pas donar, coma sas colors e sas disposicions tridimensionalas.",
+   "start": 0,
+   "end": 4
+  },
+  {
+   "id": "oci-44",
+   "text": "USA Gymnastics e l’USOC an lo meteis objectiu — far que l’espòrt qu'es la gimnastica, e d’autres, venga tan segur coma es possible per tal que los atlètas pòscan seguir sos sòmis dins una environa segura, positiva e que los enfortisca.",
+   "start": 65,
+   "end": 70
+  },
+  {
+   "id": "oci-45",
+   "text": "La Sra. Kirchner va anunciar la seva intenció de presentar-se a la presidència al Teatre de l'Argentina, el mateix lloc on va engegar la campanya al Senat de 2005 com a membre de la delegació provincial de Buenos Aires.",
+   "start": 115,
+   "end": 119
+  },
+  {
+   "id": "oci-46",
+   "text": "El seu comportament tèrmic no és estable com les grans coves a la Terra, que sovint tenen una temperatura força constant, però és coherent amb la hipòtesi que siguin profunds clots al terra, va dir Glen Cushing de l'equip d'astrogeologia United States Geological Survey (USGS) i de la Northern Arizona University ubicada a Flagstaff, a Arizona.",
+   "start": 77,
+   "end": 83
+  },
+  {
+   "id": "oci-47",
+   "text": "Hu encoratgèt los païses en desvolopament \"a evitar lo camin ancian de polluir primièr e netejar puèi.\"",
+   "start": 79,
+   "end": 86
+  },
+  {
+   "id": "oci-48",
+   "text": "Lo Dr. Malar Balasubramanian, qu'a 29 ans, foguèt trobat a Blue Ash, Ohio, una banlèga a aproximativament 15 milas al nòrd de Cincinnati, jasent sul sòl al costat de la rota portant un camiset e de sotavestits dins un estat aparentament fòrtament medicamentós.",
+   "start": 118,
+   "end": 122
+  },
+  {
+   "id": "oci-49",
+   "text": "Coma cèrtes expèrts, es sceptic a prepaus de la possibilitat de garir lo diabèta, en tot notant qu'aquestes resultats an pas cap de pertinéncia per las personas qu'an ja lo diabèta de tipe 1.",
+   "start": 152,
+   "end": 160
+  },
+  {
+   "id": "oci-50",
+   "text": "Dins mantas autras vilas d’Itàlia e dins la rèsta del mond, particularament en Polonha, d'installacions similaras foguèron fachas, las qualas foguèron vistas per un grand nombre de personas.",
+   "start": 54,
+   "end": 58
+  },
+  {
+   "id": "oci-51",
+   "text": "Diluns, Sara Danius, la secretària permanenta del Comitat Nobel de Literatura de l'Acadèmia Suedesa, anoncièt publicament durant un programa de ràdio sus Sveriges Radio en Suècia que lo comitat, incapable de jónher Bob Dylan dirèctament a prepaus del fach qu'aviá ganhat lo Prèmi Nobel de Literatura de 2016, aviá abandonat sos esfòrces per intrar en contacte amb el.",
+   "start": 150,
+   "end": 153
+  },
+  {
+   "id": "oci-52",
+   "text": "Anteriorament, lo PDG de Ring, Jamie Siminoff, faguèt remarcar que la companhiá comencèt quand son esquirolet se podiá pas ausir dempuèi sa botiga dins son garatge.",
+   "start": 137,
+   "end": 139
+  },
+  {
+   "id": "oci-53",
+   "text": "USA Gymnastics i la USOC tenen el mateix objectiu: fer que la gimnàstica, i altres esports, siguin tan segurs com sigui possible perquè els atletes puguin perseguir els seus somnis en un entorn segur, positiu i empoderat.",
+   "start": 129,
+   "end": 135
+  },
+  {
+   "id": "oci-54",
+   "text": "Un còctel d'anticossos anomenat ZMapp al principi semblava prometedor, però estudis formals van indicar que tenia menys beneficis dels desitjats per a prevenir la mort.",
+   "start": 71,
+   "end": 75
+  },
+  {
+   "id": "oci-55",
+   "text": ". Los scientifics dison que lo plumatge d'aqueste animal èra castanh-marron en cima amb una part inferiora palla o de color carotenoïda.",
+   "start": 57,
+   "end": 60
+  },
+  {
+   "id": "oci-56",
+   "text": "Sèm d’acòrdi amb lo comunicat de l’USOC que los interèsses de nòstres atlètas e clubs, e lor espòrt, pòdon èsser servits melhor en anant endavant amb de cambiaments significatius al sen de nòstra organizacion, puslèu que de descertificacion.",
+   "start": 89,
+   "end": 92
+  },
+  {
+   "id": "oci-57",
+   "text": "\"Avèm ara de mirguetas de 4 meses que son pas pus diabeticas e qu’èran diabeticas abans,\" apondèt.",
+   "start": 63,
+   "end": 65
+  },
+  {
+   "id": "oci-58",
+   "text": "USA Gymnastics e l’USOC an lo meteis objectiu — far que l’espòrt qu'es la gimnastica, e d’autres, venga tan segur coma es possible per tal que los atlètas pòscan seguir sos sòmis dins una environa segura, positiva e que los enfortisca.",
+   "start": 48,
+   "end": 51
+  },
+  {
+   "id": "oci-59",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 10,
+   "end": 13
+  },
+  {
+   "id": "oci-60",
+   "text": "Ring també ha iniciat un litigi amb l'empresa de seguretat de la competència, l'ADT Corporation.",
+   "start": 5,
+   "end": 10
+  },
+  {
+   "id": "oci-61",
+   "text": "Comparteix l'escepticisme d'altres experts sobre la possibilitat de curar la diabetis, i assenyala que aquests resultats no tenen rellevància en persones que ja tenen diabetis de tipus 1.",
+   "start": 124,
+   "end": 129
+  },
+  {
+   "id": "oci-62",
+   "text": "Els científics van poder concloure que la matèria fosca afecta a una altre matèria fosca de la mateixa manera que la matèria regular.",
+   "start": 103,
+   "end": 109
+  },
+  {
+   "id": "oci-63",
+   "text": "Dins l'ensag PALM, ZMapp serviguèt de contraròtle, çò que vòl dire que los scientifics l’emplegavan coma referéncia e comparavan los tres autres tractaments a el.",
+   "start": 138,
+   "end": 144
+  },
+  {
+   "id": "oci-64",
+   "text": "Això no només confirma que almenys alguns dinosaures tenien plomes, una teoria ja molt estesa, sinó que ofereix detalls que els fòssils normalment no poden oferir, com ara el color i la disposició tridimensional.",
+   "start": 150,
+   "end": 155
+  },
+  {
+   "id": "oci-65",
+   "text": "Lo debat foguèt generat per la controvèrsia a prepaus de las despensas sus l'ajuda de socors e la reconstruccion après l'auragan Katrina; que qualques conservadors fiscals an batejat amb umor lo \"New Orleans Deal de Bush.\"",
+   "start": 142,
+   "end": 150
+  },
+  {
+   "id": "oci-66",
+   "text": "Ara tenim ratolins de quatre mesos que no són diabètics, tot i que solien ser-ho, va afegir.",
+   "start": 42,
+   "end": 45
+  },
+  {
+   "id": "oci-67",
+   "text": "Siminoff diguèt que las vendas explosèron aprèp son aparicion en 2013 dins un episòdi de Shark Tank que los animadors del programa refusèron de finançar sa start-up.",
+   "start": 42,
+   "end": 47
+  },
+  {
+   "id": "oci-68",
+   "text": "USA Gymnastics dona son supòrt a una enquèsta independenta que pòt portar lutz sus cossí una violéncia de la proporcion descricha talament coratjosament per las subreviventas de Larry Nassar poguèt demorar indetectada pendent tant de temps e accèpta vivament totes los cambiaments necites e apropriats.",
+   "start": 63,
+   "end": 66
+  },
+  {
+   "id": "oci-69",
+   "text": "Anteriorment, el director general de Ring, Jamie Siminoff, havia comentat que l'empresa va començar quan el seu timbre no se sentia des de la seva botiga al garatge.",
+   "start": 100,
+   "end": 104
+  },
+  {
+   "id": "oci-70",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 169,
+   "end": 173
+  },
+  {
+   "id": "oci-71",
+   "text": "Dilluns, Sara Danius, secretària permanent del Comitè del Nobel per la Literatura de l'Acadèmia Sueca, va anunciar públicament a Suècia en un programa de ràdio a la Sveriges Radio que el comitè havia cessat els esforços per localitzar Bob Dylan després de no aconseguir posar-se en contacte directe amb ell arran de la seva victòria del Premi Nobel de la Literatura 2016.",
+   "start": 245,
+   "end": 252
+  },
+  {
+   "id": "oci-72",
+   "text": "Aquò confirma pas sonque lo fach qu’almens d’unes dinosaures avián de plumas, una teoria ja generalizada, mas nos fornís de detalhs que los fossils generalament pòdon pas donar, coma sas colors e sas disposicions tridimensionalas.",
+   "start": 183,
+   "end": 186
+  },
+  {
+   "id": "oci-73",
+   "text": "Aquò confirma pas sonque lo fach qu’almens d’unes dinosaures avián de plumas, una teoria ja generalizada, mas nos fornís de detalhs que los fossils generalament pòdon pas donar, coma sas colors e sas disposicions tridimensionalas.",
+   "start": 18,
+   "end": 24
+  },
+  {
+   "id": "oci-74",
+   "text": "Un coctèl d'anticòrses, ZMapp, s'èra mostrat inicialament prometedor sul terrenh, mas d'estudis formals indiquèron qu'aviá mens d'avantatges que çò previst per evitar la mòrt.",
+   "start": 145,
+   "end": 147
+  },
+  {
+   "id": "oci-75",
+   "text": "Danius va dir: \"Ara mateix no estem fent res. He trucat i enviat correus electrònics al seu col·laborador de més confiança i he rebut respostes molt amables. De moment, això és suficient.\"",
+   "start": 109,
+   "end": 112
+  },
+  {
+   "id": "oci-76",
+   "text": "La policia ha dit que el cos semblava haver estat allà durant aproximadament un dia.",
+   "start": 80,
+   "end": 83
+  },
+  {
+   "id": "oci-77",
+   "text": "Comparteix l'escepticisme d'altres experts sobre la possibilitat de curar la diabetis, i assenyala que aquests resultats no tenen rellevància en persones que ja tenen diabetis de tipus 1.",
+   "start": 145,
+   "end": 153
+  },
+  {
+   "id": "oci-78",
+   "text": "Sèm d’acòrdi amb lo comunicat de l’USOC que los interèsses de nòstres atlètas e clubs, e lor espòrt, pòdon èsser servits melhor en anant endavant amb de cambiaments significatius al sen de nòstra organizacion, puslèu que de descertificacion.",
+   "start": 107,
+   "end": 112
+  },
+  {
+   "id": "oci-79",
+   "text": "Lo nombre de personas presentas èra tan grand qu'èra pas possible per totas las gents d'aver accès a las funeralhas sus la Plaça Sant Pèire.",
+   "start": 80,
+   "end": 85
+  },
+  {
+   "id": "oci-80",
+   "text": "Els batedors de mitjana categoria, Sachin Tendulkar i Rahul Dravid, van jugar bé i establiren una col·laboració de cent carreres.",
+   "start": 78,
+   "end": 80
+  },
+  {
+   "id": "oci-81",
+   "text": "Divèrses ecrans de televisions grandasses foguèron installat a bon nombre d'endreches dins Roma per permetre a las gents de veire la ceremonia.",
+   "start": 42,
+   "end": 50
+  },
+  {
+   "id": "oci-82",
+   "text": "L'anóncia foguèt facha aprèp que Trump aguèsse una conversacion telefonica amb lo President turc Recep Tayyip Erdoğan.",
+   "start": 10,
+   "end": 16
+  },
+  {
+   "id": "oci-83",
+   "text": "Adverteix que no hi ha ningú que pugui garantir que cap acció a l'Iraq en aquest moment aconsegueixi aturar la guerra sectària, la violència creixent o una deriva caòtica.",
+   "start": 74,
+   "end": 80
+  },
+  {
+   "id": "oci-84",
+   "text": "Danius afirmèt: \"Ara meteis fasèm pas res. Ai telefonat e mandat d'emails a sos collaboradors mai pròches e ai recebut de responsas fòrça amicalas. Pel moment, es segurament pro.\"",
+   "start": 132,
+   "end": 137
+  },
+  {
+   "id": "oci-85",
+   "text": "Sèm d’acòrdi amb lo comunicat de l’USOC que los interèsses de nòstres atlètas e clubs, e lor espòrt, pòdon èsser servits melhor en anant endavant amb de cambiaments significatius al sen de nòstra organizacion, puslèu que de descertificacion.",
+   "start": 101,
+   "end": 106
+  },
+  {
+   "id": "oci-86",
+   "text": "Diluns, Sara Danius, la secretària permanenta del Comitat Nobel de Literatura de l'Acadèmia Suedesa, anoncièt publicament durant un programa de ràdio sus Sveriges Radio en Suècia que lo comitat, incapable de jónher Bob Dylan dirèctament a prepaus del fach qu'aviá ganhat lo Prèmi Nobel de Literatura de 2016, aviá abandonat sos esfòrces per intrar en contacte amb el.",
+   "start": 309,
+   "end": 313
+  },
+  {
+   "id": "oci-87",
+   "text": "Com a Conseller de Seguretat Nacional dels EUA, va ajudar Carter a tractar els afers diplomàtics mundials, així com la Pau de Camp David, 1978; normalitzar les relacions EUA-Xina cap a finals de la dècada de 1970; la Revolució Islàmica, que va portar a la Crisi dels ostatges a l'Iran, el 1979; i la invasió Soviètica d'Afganistan, el 1979.",
+   "start": 107,
+   "end": 111
+  },
+  {
+   "id": "oci-88",
+   "text": "Diluns, Sara Danius, la secretària permanenta del Comitat Nobel de Literatura de l'Acadèmia Suedesa, anoncièt publicament durant un programa de ràdio sus Sveriges Radio en Suècia que lo comitat, incapable de jónher Bob Dylan dirèctament a prepaus del fach qu'aviá ganhat lo Prèmi Nobel de Literatura de 2016, aviá abandonat sos esfòrces per intrar en contacte amb el.",
+   "start": 251,
+   "end": 255
+  },
+  {
+   "id": "oci-89",
+   "text": "El Dr. Ehud Ur, professor de medicina a la Dalhousie University a Halifaix, Nova Escòcia, i catedràtic de la divisió clínica i científica de la Canadian Diabetes Association, ha advertit que la investigació encara es troba en fase inicial.",
+   "start": 175,
+   "end": 177
+  },
+  {
+   "id": "oci-90",
+   "text": "Ring reglèt tanben una accion en justícia amb la societat concurrenta de seguretat, l’ADT Corporation.",
+   "start": 12,
+   "end": 18
+  }
+ ]
+}
